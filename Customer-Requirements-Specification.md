@@ -1,5 +1,6 @@
 # Changelog
-# Table of contens
+# Table of contents
+# Goal
 # Product Environment
 # Product Usage
 ## Buisiness Processes
