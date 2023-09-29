@@ -1,5 +1,8 @@
 # Welcome to the TINF22F_Team-1_AAS-Webclient wiki!
 ## About
+An asset administartion shell (AAS) provides and stores information about assets in the form of their digital twins. However, most AAS on the internet are technically orientated, which means that the user needs a lot of time to find information or navigate on the webpage.
+
+In the course of a graded project in the lecture "Software engineering" we got the task to think about how to enhance the usability of asset administration shells and develop the frontend of our own human-orientated asset administration shell.
 ## Requirements
 ## Designed and Developed by ...
 - Ilir Emini (Project Leader)
