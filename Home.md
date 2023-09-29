@@ -12,7 +12,7 @@ In the course of a graded project in the lecture "Software engineering" we got t
 - Searching for a specific asset by serial number or name
 - Filtering of the siplayed assets by properties
 - Error handling
-###Non-functional
+### Non-functional
 - Intuitiveness
 - Reliability
 - Efficiency
