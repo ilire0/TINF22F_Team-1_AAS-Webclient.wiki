@@ -4,9 +4,18 @@ An asset administartion shell (AAS) provides and stores information about assets
 
 In the course of a graded project in the lecture "Software engineering" we got the task to think about how to enhance the usability of asset administration shells and develop the frontend of our own human-orientated asset administration shell.
 ## Requirements
-- A PC
-- A Server
-- Data
+### Functional
+- Adding AASX-Servers via URL (including Server-Validation)
+- Removing AASX-Servers
+- Display of all digital twins of a selected server
+- Opening the detail view for any asset
+- Searching for a specific asset by serial number or name
+- Filtering of the siplayed assets by properties
+- Error handling
+###Non-functional
+- Intuitiveness
+- Reliability
+- Efficiency
 ## Designed and Developed by ...
 - Ilir Emini (Project Leader)
 - Lara Lorke (System Architect)
