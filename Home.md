@@ -1,3 +1,4 @@
-Welcome to the TINF22F_Team-1_AAS-Webclient wiki!
-
-Was passiert, wenn ich das hier mache?
+# Welcome to the TINF22F_Team-1_AAS-Webclient wiki!
+## About
+## Requirements
+## Designed and Developed by ...
