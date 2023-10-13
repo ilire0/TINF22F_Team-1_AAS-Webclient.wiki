@@ -4,7 +4,7 @@
 
 # Problems during the project
 
-At the beginning of the project, it was discovered that the server was not working, so we wrote to the Fraunhofer Institute on GitHub. We had to decide whether to work with the previous group's project, getting help from the Fraunhofer Institute with the server connection, or to start a new project.
+At the beginning of the project, it was discovered that the server was not working, so we wrote to the Fraunhofer Institute on GitHub. We had to decide whether to work with the previous group's project, or to work with the AAS-project of the Fraunhofer Institute.
 
 # Goals of the project
 
