@@ -8,12 +8,16 @@
 
 [3. Product Environment](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-environment)
 
-[4. Product Usage]
+[4. Product Usage](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-usage)
 
 [> 4.1 Businesses Processes]
+
 [> 4.2 Use Cases]
+
 [> 4.3 Requirements]
+
 [5. Product Data]
+
 [6. Other Product Characteristics]
 
 # Problems during the project
