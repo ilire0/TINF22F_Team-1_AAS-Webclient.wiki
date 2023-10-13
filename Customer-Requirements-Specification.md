@@ -10,11 +10,11 @@
  
 1. [Technical Functions](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-usage)
 
-      - [Business Processes]   
+      - [Business Processes](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#business-processes)
 
-         - [Use Cases]
+         - [Use Cases]()
 
-             - [Requirements]
+             - [Requirements]()
   
 5. [Not-Technical Functions](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-data)
 
