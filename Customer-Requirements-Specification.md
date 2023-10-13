@@ -9,7 +9,7 @@ Ziel des Projektes ist die Weiterentwicklung eines AAS Webclients. Es bestand sc
 Beim AAS (Asset Administation Shell) um eine Modellierung des sogenannten Digitalen Zwillings und ist bisher die wichtigste Werkzeug für die Industry 4.0. Ein Digitaler Zwilling ist die Abbildung eines meist physischen Objektes der Realität. Die Abbildung muss von den Äußeren Merkmalen mit dem physischen Objekt übereinstimmen. 
 
 # Product Usage
-## Buisiness Processes
+## Business Processes
 ## Use Cases
 ## Requirements
 # Product Data
