@@ -8,14 +8,14 @@
 
 1. [Product Environment](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-environment)
  
- -[Business Processes]   
-
-     - [Use Cases]
-
-        - [Requirements]
-  
 1. [Technical Functions](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-usage)
 
+      - [Business Processes]   
+
+         - [Use Cases]
+
+             - [Requirements]
+  
 5. [Not-Technical Functions](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-data)
 
 6. [Other Product Characteristics](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#other-product-characteristics)
