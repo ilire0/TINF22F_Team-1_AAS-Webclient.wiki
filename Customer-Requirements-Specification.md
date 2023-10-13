@@ -1,18 +1,18 @@
 # Changelog
 
-# Inhaltsverzeichnis
+# Table of contents
 
-# Probleme während des Projektes
+# Problems during the project
 
-Zu Beginn der des Projektes wurde festgestellt, dass der Server nicht funktioniert, weshalb wir auf GitHub das Fraunhofer Institut anschrieben. Wir mussten uns entscheiden, ob wir mit dem Projekt der Vorgängergruppe arbeiten sollten, indem wir von dem Fraunhofer Institut Hilfe bei der Serveranbindung erhalte sollten oder ein neues Projekt beginnen sollten.
+At the beginning of the project, it was discovered that the server was not working, so we wrote to the Fraunhofer Institute on GitHub. We had to decide whether to work with the previous group's project, getting help from the Fraunhofer Institute with the server connection, or to start a new project.
 
-# Ziele des Projektes
+# Goals of the project
 
-Ziel des Projektes ist die Weiterentwicklung eines AAS Webclients. Es bestand schon eine Vorgängergruppe, die an dem Projekt gearbeitet haben. Die Vorgängergruppe hat die wesentlichen Funktionen des Projektes wie Frontend und Backend bereitgestellt, jedoch weist der Client noch einige Mängel auf, die behoben werden müssen. Unter anderem sollte die Anwendung Benutzerfreundlicher gestalten werden, indem die Unterstützung von Server-Browsing und URL-Direktaufruf einzelner AAS möglich sein sollte. Zudem muss es möglich sein, im User-Modus nur die relevanten Informationen zu sehen. Des weiteren muss der Nameplate-Generator ausgebessert werden und das Submodell „Hierarchical Structures enabling Bills of Material“ sollte in der Anwendung unterstützt werden. Es sollte eine strukturierte Online-Benutzerdokumentation existieren (mit mkDocs). Die Anwendung sollte getestet werden gegen eine diverse AAS-Server-Infrastruktur. Zuletzt sollte die Anwendung benutzerfreundlich auf dem Host-System eingerichtet werden.
+The goal of the project is the further development of an AAS web client. There was already a predecessor group working on the project. The predecessor group provided the main features of the project such as frontend and backend, but the client still has some shortcomings that need to be addressed. Among other things, the application should be made more user-friendly by allowing support for server browsing and URL direct calls to individual AAS. In addition, it must be possible to see only the relevant information in user mode. Furthermore, the nameplate generator needs to be fixed and the submodel "Hierarchical Structures enabling Bills of Material" should be supported in the application. There should be a structured online user documentation (using mkDocs). The application should be tested against a diverse AAS server infrastructure. Lastly, the application should be set up in a user-friendly manner on the host system.
 
-# Produktumgebung
+# Product environment
 
-Beim AAS (Asset Administation Shell) um eine Modellierung des sogenannten Digitalen Zwillings und ist bisher die wichtigste Werkzeug für die Industry 4.0. Ein Digitaler Zwilling ist die Abbildung eines meist physischen Objektes der Realität. Die Abbildung muss von den Äußeren Merkmalen mit dem physischen Objekt übereinstimmen. Das Vorgängerprojekt basiert auf ein Projekt des Fraunhofer Instiuts.
+The AAS (Asset Administation Shell) is a model of the so-called digital twin and is so far the most important tool for Industry 4.0. A digital twin is the representation of a mostly physical object in reality. The image must match the physical object in terms of external characteristics. The predecessor project is based on a project of the Fraunhofer Institute.
 
 # Product Usage
 ## Business Processes
