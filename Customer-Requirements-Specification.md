@@ -1,6 +1,7 @@
 # Changelog
 
 # Inhaltsverzeichnis
+
 # Probleme während des Projektes
 
 Zu Beginn der des Projektes wurde festgestellt, dass der Server nicht funktioniert, weshalb wir auf GitHub das Fraunhofer Institut anschrieben. Wir mussten uns entscheiden, ob wir mit dem Projekt der Vorgängergruppe arbeiten sollten, indem wir von dem Fraunhofer Institut Hilfe bei der Serveranbindung erhalte sollten oder ein neues Projekt beginnen sollten.
