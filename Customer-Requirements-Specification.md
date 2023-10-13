@@ -10,11 +10,11 @@
 
 [4. Product Usage](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#product-usage)
 
-[> 4.1 Businesses Processes](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#business-processes)
+[4.1 Businesses Processes](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#business-processes)
 
-[> 4.2 Use Cases]
+[4.2 Use Cases]
 
-[> 4.3 Requirements]
+[4.3 Requirements]
 
 [5. Product Data]
 
