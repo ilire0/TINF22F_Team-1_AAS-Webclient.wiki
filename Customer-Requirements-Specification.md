@@ -2,6 +2,16 @@
 
 # Table of contents
 
+[1. Problems during the project](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#problems-during-the-project)
+[2. Goals of the project]
+[3. Product Environment]
+[4. Product Usage]
+[> 4.1 Businesses Processes]
+[> 4.2 Use Cases]
+[> 4.3 Requirements]
+[5. Product Data]
+[6. Other Product Characteristics]
+
 # Problems during the project
 
 At the beginning of the project, it was discovered that the server was not working, so we wrote to the Fraunhofer Institute on GitHub. We had to decide whether to work with the previous group's project, or to work with the AAS-project of the Fraunhofer Institute.
