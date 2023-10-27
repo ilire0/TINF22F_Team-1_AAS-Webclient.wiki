@@ -33,20 +33,19 @@ The goal of the project is the further development of an AAS web client. There w
 The AASPortal (Asset Administation Shell) is a model of the so-called digital twin and is so far the most important tool for Industry 4.0. A digital twin is the representation of a mostly physical object in reality. The image must match the physical object in terms of external characteristics. The predecessor project is based on a project of the Fraunhofer Institute.
 
 # Product Usage
-
 ## Business Processes
 ## Use Cases
 
 Following Use Cases are defined for the Improvements:
 
-###<Use Case 1> User is able to use and view the Dashboard
-## <Use Case 2> User is able to see statistics about the assets
-## <Use Case 3> User is able to switch to the language german
-## <Use Case 4> User is able to use more than two dashboards
-## <Use Case 5> Benutzer muss nicht aufwändig geschriebene Endpunkte schreiben
-## <Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons
-## <Use Case 7> User can see, how the assets are listed alphabetically
-## <Use Case 8> User is able to see more than one asset in the Function view
+<Use Case 1> User is able to use and view the Dashboard
+<Use Case 2> User is able to see statistics about the assets
+<Use Case 3> User is able to switch to the language german
+<Use Case 4> User is able to use more than two dashboards
+<Use Case 5> Benutzer muss nicht aufwändig geschriebene Endpunkte schreiben
+<Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons
+<Use Case 7> User can see, how the assets are listed alphabetically
+<Use Case 8> User is able to see more than one asset in the Function view
 
 ## Requirements
 # Product Data
