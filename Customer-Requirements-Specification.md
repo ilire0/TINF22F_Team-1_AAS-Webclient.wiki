@@ -48,9 +48,9 @@ We found two buttons in the project, which can't be selected. The function of th
 
 When the language is switched to German, not all sentences are translated well in the german language.
 
-**<Use Case 4> User is able to use more than two dashboards**
+**<Use Case 4> User can see the dashboard**
 
-**<Use Case 5> Benutzer muss nicht aufwändig geschriebene Endpunkte schreiben**
+**<Use Case 5> User doesen`t have to write Endpoints, if he wants to add a server**
 
 **<Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons**
 
