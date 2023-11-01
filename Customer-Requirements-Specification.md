@@ -38,7 +38,7 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 
 Following Use Cases are defined for the Improvements:
 
-**<Use Case 1> User is able to use and view the Dashboard**
+**<Use Case 1> User can see the Dashboard**
 
 **<Use Case 2> User is able to see statistics about the assets**
 
@@ -48,7 +48,7 @@ We found two buttons in the project, which can't be selected. The function of th
 
 When the language is switched to German, not all sentences are translated well in the german language.
 
-**<Use Case 4> User can see the dashboard**
+**<Use Case 4> User can use the dashboard**
 
 **<Use Case 5> User doesen`t have to write Endpoints, if he wants to add a server**
 
@@ -57,6 +57,8 @@ When the language is switched to German, not all sentences are translated well i
 **<Use Case 7> User can see, how the assets are listed alphabetically**
 
 **<Use Case 8> User is able to see more than one asset in the Function view**
+
+**<Use Case 9> User can download Assets**
 
 ## Requirements
 # Product Data
