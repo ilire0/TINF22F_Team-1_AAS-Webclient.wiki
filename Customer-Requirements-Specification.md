@@ -40,6 +40,8 @@ Following Use Cases are defined for the Improvements:
 
 **<Use Case 1> User can see the Dashboard**
 
+When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
+
 **<Use Case 2> User is able to see statistics about the assets**
 
 We found two buttons in the project, which can't be selected. The function of the buttons are unknown and not clear.
@@ -50,15 +52,25 @@ When the language is switched to German, not all sentences are translated well i
 
 **<Use Case 4> User can use the dashboard**
 
+The User has the possibility to add and delete Dashboards. 
+
 **<Use Case 5> User doesen`t have to write Endpoints, if he wants to add a server**
 
 **<Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons**
 
+If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted,
+
 **<Use Case 7> User can see, how the assets are listed alphabetically**
+
+The application doesen`t show the options name, just the pictures. So it is not always clear, which funtions the buttons have. The User is able to see the options functions by cursing with the mouse on it.
 
 **<Use Case 8> User is able to see more than one asset in the Function view**
 
+The application just show one selected Asset in the View Option. The User should be able to see more than one Asset on this view; the maximum should be twenty Assets.
+
 **<Use Case 9> User can download Assets**
+
+The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why teh download wasn`t successful with a short description in the UI.
 
 ## Requirements
 # Product Data
