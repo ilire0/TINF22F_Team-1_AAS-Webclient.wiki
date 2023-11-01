@@ -68,6 +68,15 @@ The application doesen`t show the options name, just the pictures. So it is not 
 
 The application just show one selected Asset in the View Option. The User should be able to see more than one Asset on this view; the maximum should be twenty Assets.
 
+
+
+
+
+
+
+
+
+
 **<Use Case 9> User can download Assets**
 
 The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why teh download wasn`t successful with a short description in the UI.
