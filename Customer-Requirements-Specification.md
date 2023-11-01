@@ -36,8 +36,6 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 ## Business Processes
 ## Use Cases
 
-![](https://1drv.ms/f/s!Aqhkz3dpxWx8guoEi7IuzmJaVkP4gA?e=jLIas7)
-
 Following Use Cases are defined for the Improvements:
 
 **<Use Case 1> User is able to use and view the Dashboard**
