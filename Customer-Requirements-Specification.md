@@ -67,19 +67,20 @@ When the language is switched to German, not all sentences are translated well i
 
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/75d7fd3a-5002-48a5-97d7-e274fdd61366)
-
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/dd96de07-b542-404c-9353-195d475414f8)
 
 
 
 **<Use Case 4> User can use the dashboard**
 
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/8db2e114-35e0-4f78-93d2-6bfaad50324e)
-
-
-
 The User has the possibility to add and delete Dashboards. 
+
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/fe92b53a-f9db-41ae-a2de-3be714cb434b)
+
+
+
 
 **<Use Case 5> User doesen`t have to write Endpoints, if he wants to add a server**
 
@@ -89,7 +90,8 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c3b9c2db-3140-41fa-a526-e67011d05c6f)
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/89d8c69f-2d68-445d-80c9-f6791e31cf76)
+
 
 
 
@@ -111,8 +113,7 @@ The application just show one selected Asset in the View Option. The User should
 
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7d622efc-d2ae-4afe-8b2b-96b8c1fd9adf)
-
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/e1bd343f-145e-49c6-ada5-bff1623043cd)
 
 
 
