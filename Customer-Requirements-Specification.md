@@ -129,7 +129,7 @@ The application just show one selected Asset in the View Option. The User should
 
 **<Use Case 9> User can download Assets**
 
-The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why teh download wasn`t successful with a short description in the UI.
+The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why t dheownload wasn`t successful with a short description in the UI.
 
 
 
@@ -141,5 +141,20 @@ The application always throws an error, when the user tries to download an asset
 
 
 ## Requirements
+
+
+#REQ1/ Server Validation/#
+
+#REQ2/ Visual Components to view Statistics/#
+
+#REQ3/ Dashboard/#
+
+#REQ4/ Automatic translation/#
+
+#REQ5/ Download Access/#
+
+#REQ6/ Sort by Alphabet/#
+
+
 # Product Data
 # Other Product Characteristics
