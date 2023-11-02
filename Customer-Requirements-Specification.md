@@ -50,7 +50,8 @@ When the Application runs and the user switches to the View Dashbaord, there is 
 
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/ad464776-448c-4053-9f14-f2f4e6a95c9e)
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/e8b8de0d-37f4-45f4-a195-66c958c94a45)
+
 
 
 
