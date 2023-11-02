@@ -143,17 +143,17 @@ The application always throws an error, when the user tries to download an asset
 ## Requirements
 
 
-#REQ1/ Server Validation/#
+## REQ1/ Server Validation/ ##
 
-#REQ2/ Visual Components to view Statistics/#
+## REQ2/ Visual Components to view Statistics/ ##
 
-#REQ3/ Dashboard/#
+## REQ3/ Dashboard/ ##
 
-#REQ4/ Automatic translation/#
+## REQ4/ Automatic translation/ ##
 
-#REQ5/ Download Access/#
+## REQ5/ Download Access/ ##
 
-#REQ6/ Sort by Alphabet/#
+## REQ6/ Sort by Alphabet/ ##
 
 
 # Product Data
