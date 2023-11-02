@@ -67,7 +67,9 @@ When the language is switched to German, not all sentences are translated well i
 
 
 
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/dd96de07-b542-404c-9353-195d475414f8)
+
 
 
 
@@ -77,7 +79,9 @@ The User has the possibility to add and delete Dashboards.
 
 
 
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/fe92b53a-f9db-41ae-a2de-3be714cb434b)
+
 
 
 
@@ -87,6 +91,7 @@ The User has the possibility to add and delete Dashboards.
 **<Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons**
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
+
 
 
 
@@ -102,6 +107,8 @@ The application doesen`t show the options name, just the pictures. So it is not 
 
 
 
+
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/183a46b7-844c-41c2-8964-256879de7966)
 
 
@@ -113,7 +120,10 @@ The application just show one selected Asset in the View Option. The User should
 
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/e1bd343f-145e-49c6-ada5-bff1623043cd)
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/71da1ca1-01eb-419b-9e80-58c31d360011)
+
 
 
 
@@ -124,7 +134,9 @@ The application always throws an error, when the user tries to download an asset
 
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/35d88418-7e91-4999-8d6f-e34d97c26718)
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/4ea608f7-0ed7-4a15-8c4a-48276d257da2)
+
+
 
 
 
