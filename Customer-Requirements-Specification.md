@@ -36,13 +36,16 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 ## Business Processes
 ## Use Cases
 
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/909203b6-89e4-4002-a1a9-ee19400541f0)
+
+--> Overview of six of the 9 Use Cases
+
 Following Use Cases are defined for the Improvements:
 
 **<Use Case 1> User can see the Dashboard**
 
 When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c3270835-9cdb-4cd9-aeaa-ac2e970d88bc)
 
 
 **<Use Case 2> User is able to see statistics about the assets**
@@ -52,12 +55,6 @@ We found two buttons in the project, which can't be selected. The function of th
 **<Use Case 3> User is able to switch to the language german**
 
 When the language is switched to German, not all sentences are translated well in the german language.
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d7dd6e37-58b8-4eb7-83a9-e18b24b5fdf5)
-
-
 
 **<Use Case 4> User can use the dashboard**
 
