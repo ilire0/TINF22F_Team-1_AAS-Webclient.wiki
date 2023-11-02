@@ -42,6 +42,9 @@ Following Use Cases are defined for the Improvements:
 
 When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c3270835-9cdb-4cd9-aeaa-ac2e970d88bc)
+
+
 **<Use Case 2> User is able to see statistics about the assets**
 
 We found two buttons in the project, which can't be selected. The function of the buttons are unknown and not clear.
