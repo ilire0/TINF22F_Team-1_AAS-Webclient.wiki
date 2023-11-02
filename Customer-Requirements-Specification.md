@@ -97,6 +97,13 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 The application doesen`t show the options name, just the pictures. So it is not always clear, which funtions the buttons have. The User is able to see the options functions by cursing with the mouse on it.
 
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/183a46b7-844c-41c2-8964-256879de7966)
+
+
+
+
 **<Use Case 8> User is able to see more than one asset in the Function view**
 
 The application just show one selected Asset in the View Option. The User should be able to see more than one Asset on this view; the maximum should be twenty Assets.
