@@ -53,11 +53,18 @@ We found two buttons in the project, which can't be selected. The function of th
 
 When the language is switched to German, not all sentences are translated well in the german language.
 
+
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d7dd6e37-58b8-4eb7-83a9-e18b24b5fdf5)
 
 
 
 **<Use Case 4> User can use the dashboard**
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/8db2e114-35e0-4f78-93d2-6bfaad50324e)
+
+
 
 The User has the possibility to add and delete Dashboards. 
 
