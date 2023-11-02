@@ -48,6 +48,14 @@ Following Use Cases are defined for the Improvements:
 When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
 
 
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/ad464776-448c-4053-9f14-f2f4e6a95c9e)
+
+
+
+
+
 **<Use Case 2> User is able to see statistics about the assets**
 
 We found two buttons in the project, which can't be selected. The function of the buttons are unknown and not clear.
@@ -55,6 +63,13 @@ We found two buttons in the project, which can't be selected. The function of th
 **<Use Case 3> User is able to switch to the language german**
 
 When the language is switched to German, not all sentences are translated well in the german language.
+
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/75d7fd3a-5002-48a5-97d7-e274fdd61366)
+
+
+
 
 **<Use Case 4> User can use the dashboard**
 
@@ -69,7 +84,14 @@ The User has the possibility to add and delete Dashboards.
 
 **<Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons**
 
-If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted,
+If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
+
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c3b9c2db-3140-41fa-a526-e67011d05c6f)
+
+
+
 
 **<Use Case 7> User can see, how the assets are listed alphabetically**
 
@@ -81,9 +103,7 @@ The application just show one selected Asset in the View Option. The User should
 
 
 
-
-
-
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7d622efc-d2ae-4afe-8b2b-96b8c1fd9adf)
 
 
 
@@ -91,6 +111,13 @@ The application just show one selected Asset in the View Option. The User should
 **<Use Case 9> User can download Assets**
 
 The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why teh download wasn`t successful with a short description in the UI.
+
+
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/35d88418-7e91-4999-8d6f-e34d97c26718)
+
+
 
 ## Requirements
 # Product Data
