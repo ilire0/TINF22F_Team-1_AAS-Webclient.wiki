@@ -155,6 +155,8 @@ The application always throws an error, when the user tries to download an asset
 
 ## REQ6/ Sort by Alphabet/ ##
 
+## REQ7/ Save the Assets/ ##
+
 
 # Product Data
 # Other Product Characteristics
