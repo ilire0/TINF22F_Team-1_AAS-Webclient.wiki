@@ -272,4 +272,19 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 
 # Product Data
+
+The endpoints are unique names for AAS-Container. These container can be AASX Server, OPC UA Server or AAS Registry. The mentioned servers deliver the data.
+
 # Other Product Characteristics
+
+** Usability **
+
+The Application is User friendly and has a comfort Design.
+
+** Adaptivity **
+
+The Application is adaptive in its formation.
+
+** Browsing **
+
+The Web page should work on every Browser.
