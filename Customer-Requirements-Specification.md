@@ -42,7 +42,7 @@ Following Use Cases are defined for the Improvements:
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
 
-User has no visible Dashboard.
+<sub> User has no visible Dashboard. </sub>
 
 **Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
 
@@ -77,7 +77,7 @@ Functions of the buttons are not clear.
 ### **<Use Case 3> User is able to switch to other languages**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
-Languages are mixed here.
+<sub> Languages are mixed here. </sub>
 
 **Use Case Objective:** The user should be provided with a holistic translation of the website.
 
@@ -95,7 +95,7 @@ Languages are mixed here.
 ### **<Use Case 4> User has clear instructions in the application**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
-Errors are not descripted clearly.
+<sub> Errors are not descripted clearly. </sub>
 
 **Use Case Objective:** Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while.
 
@@ -126,6 +126,11 @@ Errors are not descripted clearly.
 
 ### **<Use Case 6> User can select many assets at the same time**
 
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f7a4f9c7-c32a-45b4-844b-c33ab6e8a2a7)
+
+<sub> The User can only select the assets with clicking on the checkboxes. </sub>
+
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
 **Use Case Objective:** The Assets
@@ -142,6 +147,10 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### **<Use Case 7> User has a filter with many functions**
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
+
+<sub> The filter can only filter by name </sub>
+
 **Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
 
 **System Boundary:**
@@ -157,7 +166,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### **<Use Case 8> User can store many assets in the function view**
 
-**Use Case Objective:** More Assets, which were selected, can be seen in the section View.
+**Use Case Objective:** More Assets, which were selected, can be seen in the section View. It is not possible to store the assets.
 
 **System Boundary:**
 
@@ -172,7 +181,11 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### **<Use Case 9> User can download Assets**
 
-**Use Case Objective:** Der User soll AAS-Objekte einfach hoch- und herunterladen können.
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3da0fb39-ec8b-4a75-85d2-ce9c6c710335)
+
+<sub> Download of the Assets is not possible </sub>
+
+**Use Case Objective:** It should be possible to download the assets easily with a click of the button.
 
 **System Boundary:**
 
