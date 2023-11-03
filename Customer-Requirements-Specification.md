@@ -1,6 +1,9 @@
 # Changelog
 
-Made by Ümmühan Ay
+| Version |    Date    |    Author    | Comment |
+|-----------------------------------------------|
+|   1.0   | 03.11.23   | Ümmühan Ay   |  -      |
+
 
 # Table of contents
 
