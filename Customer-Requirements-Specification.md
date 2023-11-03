@@ -1,6 +1,6 @@
 # Changelog
 
-Made by Ümmühan ay
+Made by Ümmühan Ay
 
 # Table of contents
 
