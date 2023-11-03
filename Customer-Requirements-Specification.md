@@ -311,7 +311,7 @@ The user can call and get an asset by its URL.
 
 The QR-Code has to involve the correct product data and it should be possible to scan it.
 
-##REQ10/ Expert mode/Light mode/ ##
+## REQ10/ Expert mode/Light mode/ ##
 
 The user sees all information of the asset in the expert mode. In the light mode, the user only sees the relevant information.
 
