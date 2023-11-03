@@ -73,6 +73,10 @@ Following Use Cases are defined for the Improvements:
 <sub> Functions of the buttons are not clear. </sub>
 
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9cbaf295-7ada-4274-9667-e284b6af78de)
+
+<sub> how the user knows the function of the component </sub>
+
 **Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
 
 **System Boundary:** The application itself.
