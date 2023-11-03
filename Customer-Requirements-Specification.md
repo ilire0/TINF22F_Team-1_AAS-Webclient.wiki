@@ -266,26 +266,43 @@ Expert mode/light mode
 
 ## REQ1/ Dashboard/ ##
 
+The Dashboard should be shown on the Webpage.
 
 ## REQ2/ Visual Components/ ##
 
-## REQ3/ Automatic translation/ ##
+The functions of the Visual Components have to be clear for the user.
+
+## REQ3/ Correct Translation/ ##
+
+The web page should eb translated in the choosen language.
 
 ## REQ4/ Download Access/ ##
 
+The user is able to download the asset and he can decide, where he wants to download it.
+
 ## REQ5/ Filter(Year)and Sort by Alphabet ##
+
+The user can filter the assets by year and sort them by year and alphabetically.
 
 ## REQ6/ Dashboard Operations/ ##
 
+The user is able to use the dashboard Intuitively. The user can add and delete dashboards and can add new one and can change their names.
+
 ## REQ7/ Error handling/ ##
+
+The application shows the user correct error messages.
 
 ## REQ8/ Get AAS by URL-Call/ ##
 
+The user can call and get an asset by its URL.
+
 ## REQ9/ Nameplate-Generator/ ##
+
+The QR-Code has to involve the correct product data and it should be possible to scan it.
 
 ##REQ10/ Expert mode/Light mode/ ##
 
-
+The user sees all information of the asset in the expert mode. In the light mode, the user only sees the relevant information.
 
 # Product Data
 
