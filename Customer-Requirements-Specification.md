@@ -183,7 +183,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 | The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
 
 
-## Requirements
+## Requirements (Functional)
 
 Nameplate
 Expert mode/light mode
@@ -233,7 +233,7 @@ The user sees all information of the asset in the expert mode. In the light mode
 
 The endpoints are unique names for AAS-Container. These container can be AASX Server, OPC UA Server or AAS Registry. The mentioned servers deliver the data.
 
-# Other Product Characteristics
+# Other Product Characteristics (Non-Functional)
 
 **Usability**
 
