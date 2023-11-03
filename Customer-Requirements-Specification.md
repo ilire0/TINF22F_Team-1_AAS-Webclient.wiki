@@ -239,6 +239,13 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### <Use Case 11> User can see the relevant information with changed window size
 
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/76ae4e0b-61d2-42d3-a472-f6b266931e3e)
+
+<sub> No Transparency in the formatation </sub>
+
+
+
 **Use Case Objective:** The information about the assets f.e. the ID should be shown on a smaller window.
 
 **System Boundary:** The application itself.
