@@ -47,7 +47,7 @@ Following Use Cases are defined for the Improvements:
 
 **Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Needs running server or HEBOM
 
@@ -67,7 +67,7 @@ Following Use Cases are defined for the Improvements:
 
 **Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Needs running server. 
 
@@ -85,7 +85,7 @@ Following Use Cases are defined for the Improvements:
 
 **Use Case Objective:** The user should be provided with a holistic translation of the website.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server, existing Translation.
 
@@ -103,7 +103,7 @@ Following Use Cases are defined for the Improvements:
 
 **Use Case Objective:** Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server.
 
@@ -118,7 +118,7 @@ Following Use Cases are defined for the Improvements:
 
 **Use Case Objective:** By entering the URL of an AAS object, the object should be displayed.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running server, expansion to other servers.
 
@@ -140,7 +140,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Use Case Objective:** The Assets
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server.
 
@@ -158,7 +158,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server.
 
@@ -172,8 +172,8 @@ If the User stretches a window with its mouse on the assets, those will be selec
 ### **<Use Case 8> User can store many assets in the function view**
 
 **Use Case Objective:** More Assets, which were selected, can be seen in the section View. It is not possible to store the assets.
-
-**System Boundary:**
+ 
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server.
 
@@ -193,7 +193,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Use Case Objective:** It should be possible to download the assets easily with a click of the button.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server.
 
@@ -204,11 +204,17 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:** Up- and Downloadbutton.
 
 ### <Use Case 10>: Support of the Plate Generator according to IEC 63365 
+
 **Use Case Objective:**
-**System Boundary:**
+
+**System Boundary:** 
+
 **Precondition:**
+
 **Postcondition on success:**
+
 **Involved User:**
+
 **Trigger Event:**
 
 
@@ -216,7 +222,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Use Case Objective:** The user should have an expert and light mode available, which influences the detail of the display of the AAS objects.
 
-**System Boundary:**
+**System Boundary:** The application itself.
 
 **Precondition:** Running Server.
 
@@ -226,7 +232,19 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Button for switching mode.
 
+### <Use Case 12> User can see the relevant information with changed window size
 
+**Use Case Objective:** The information about the assets f.e. the ID should be shown on a smaller window.
+
+**System Boundary:** The application itself.
+
+**Precondition:** Not required.
+
+**Postcondition on success:** All relevant information can be seen, no full sized window required.
+
+**Involved User:** Every-end User of the Application.
+
+**Trigger Event:** Minimizing the window.
 
 ## Requirements
 
