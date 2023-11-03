@@ -96,7 +96,7 @@ Following Use Cases are defined for the Improvements:
 **Trigger Event:** Selection of the language
 
 
-### **<Use Case 4> User has clear instructions in the application**
+### **<Use Case 4> User will be shown clear visual components**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
 <sub> Errors are not descripted clearly. </sub>
