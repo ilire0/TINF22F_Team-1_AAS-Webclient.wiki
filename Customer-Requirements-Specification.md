@@ -262,6 +262,21 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Minimizing the window.
 
+### <Use Case 13> User can registrate and login
+
+**Use Case Objective:** Login is required for people, who are normal users or experts.
+
+**System Boundary:** The application itself.
+
+**Precondition:** Running Server.
+
+**Postcondition on success:** User will be login and his name is on the screen.
+
+**Involved User:** Every-end User of the Application.
+
+**Trigger Event:** Login and Registration Button.
+
+
 ## Requirements
 
 
