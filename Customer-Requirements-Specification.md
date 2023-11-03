@@ -36,26 +36,11 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 ## Business Processes
 ## Use Cases
 
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/909203b6-89e4-4002-a1a9-ee19400541f0)
-
---> Overview of six of the 9 Use Cases
-
 Following Use Cases are defined for the Improvements:
 
 **<Use Case 1> User can see the Dashboard**
 
 When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
-
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/e8b8de0d-37f4-45f4-a195-66c958c94a45)
-
-
-
-
-
 
 **<Use Case 2> User is able to see statistics about the assets**
 
@@ -65,26 +50,9 @@ We found two buttons in the project, which can't be selected. The function of th
 
 When the language is switched to German, not all sentences are translated well in the german language.
 
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/dd96de07-b542-404c-9353-195d475414f8)
-
-
-
-
 **<Use Case 4> User can use the dashboard**
 
 The User has the possibility to add and delete Dashboards. 
-
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/fe92b53a-f9db-41ae-a2de-3be714cb434b)
-
-
-
-
 
 **<Use Case 5> User doesen`t have to write Endpoints, if he wants to add a server**
 
@@ -92,52 +60,18 @@ The User has the possibility to add and delete Dashboards.
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/89d8c69f-2d68-445d-80c9-f6791e31cf76)
-
-
-
-
-
 **<Use Case 7> User can see, how the assets are listed alphabetically**
 
 The application doesen`t show the options name, just the pictures. So it is not always clear, which funtions the buttons have. The User is able to see the options functions by cursing with the mouse on it.
-
-
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/183a46b7-844c-41c2-8964-256879de7966)
-
-
-
 
 **<Use Case 8> User is able to see more than one asset in the Function view**
 
 The application just show one selected Asset in the View Option. The User should be able to see more than one Asset on this view; the maximum should be twenty Assets.
 
 
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/71da1ca1-01eb-419b-9e80-58c31d360011)
-
-
-
-
 **<Use Case 9> User can download Assets**
 
 The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why t dheownload wasn`t successful with a short description in the UI.
-
-
-
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/4ea608f7-0ed7-4a15-8c4a-48276d257da2)
-
-
-
 
 
 ## Requirements
