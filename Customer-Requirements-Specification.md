@@ -277,14 +277,14 @@ The endpoints are unique names for AAS-Container. These container can be AASX Se
 
 # Other Product Characteristics
 
-** Usability **
+**Usability**
 
 The Application is User friendly and has a comfort Design.
 
-** Adaptivity **
+**Adaptivity**
 
 The Application is adaptive in its formation.
 
-** Browsing **
+**Browsing**
 
 The Web page should work on every Browser.
