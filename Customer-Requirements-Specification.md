@@ -45,6 +45,10 @@ Following Use Cases are defined for the Improvements:
 <sub> User has no visible Dashboard. </sub>
 
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/29c98807-40fe-4b3f-81ab-1a555eae8cff)
+
+<sub> Activity Diagram </sub>
+
 **Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
 
 **System Boundary:** The application itself.
@@ -83,6 +87,9 @@ Following Use Cases are defined for the Improvements:
 <sub> Languages are mixed here. </sub>
 
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c11c3fd5-4af8-4528-9008-063505fd6dc3)
+<sub> Changing language </sub>
+
 **Use Case Objective:** The user should be provided with a holistic translation of the website.
 
 **System Boundary:** The application itself.
@@ -115,6 +122,11 @@ Following Use Cases are defined for the Improvements:
 
 
 ### **<Use Case 5> User can call AAS via URL**
+
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/5e72ad07-cc9a-48e0-9451-23730ce3d080)
+
+<sub> Calling AAS with URL </sub>
 
 **Use Case Objective:** By entering the URL of an AAS object, the object should be displayed.
 
@@ -205,17 +217,21 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### <Use Case 10>: Support of the Plate Generator according to IEC 63365 
 
-**Use Case Objective:**
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
 
-**System Boundary:** 
+<sub> Download </sub>
 
-**Precondition:**
+**Use Case Objective:** It should be easy for the user to get the most important information about the product with this tool by scanning the QR-Code.
+
+**System Boundary:** Nameplate-Generator.
+
+**Precondition:** Connection to the Nameplate-Generator.
 
 **Postcondition on success:**
 
-**Involved User:**
+**Involved User:** Experts and Every-End User.
 
-**Trigger Event:**
+**Trigger Event:** Clicking on the Nameplate.
 
 
 ### <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode) 
