@@ -171,8 +171,21 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### <Use Case 11> User can see the relevant information with changed window size
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9b720015-2f4d-4f61-9ae9-2c5aba75fcf6)
 
+<sub> No Transparency in the formatation </sub>
+
+**Use Case Objective:** The information about the assets f.e. the ID should be shown on a smaller window.
+
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+|--------------------|----------------|--------------|-------------------------|---------------|---------------|
+| The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
+
+
+## Requirements
+
+Nameplate
+Expert mode/light mode
 
 
 ## REQ1/ Dashboard/ ##
