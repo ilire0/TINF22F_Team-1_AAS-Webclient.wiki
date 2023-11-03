@@ -155,6 +155,9 @@ Following Use Cases are defined for the Improvements:
 
 <sub> The User can only select the assets with clicking on the checkboxes. </sub>
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/baf553f3-25df-4953-9d8c-bac58edb3ef3)
+
+<sub> Users selects Assets </sub>
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
