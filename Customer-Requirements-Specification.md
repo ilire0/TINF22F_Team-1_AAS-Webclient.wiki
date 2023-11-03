@@ -230,7 +230,7 @@ The user sees all information of the asset in the expert mode. In the light mode
 
 The endpoints are unique names for AAS-Container. These container can be AASX Server, OPC UA Server or AAS Registry. The mentioned servers deliver the data.
 
-# Other Product Characteristics (Non-Functional)
+# Other Product Characteristics (Non-Functional Requirements)
 
 **Usability**
 
