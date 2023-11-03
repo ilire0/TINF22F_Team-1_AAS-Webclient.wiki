@@ -1,5 +1,7 @@
 # Changelog
 
+Made by Ümmühan ay
+
 # Table of contents
 
 1. [Problems during the project](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#problems-during-the-project)
