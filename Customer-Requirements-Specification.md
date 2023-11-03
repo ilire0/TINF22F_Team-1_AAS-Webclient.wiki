@@ -162,18 +162,18 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Input of the filter input.
 
-### **<Use Case 7> User has a filter with many functions**
+### **<Use Case 7> User can sort and filter**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
 
-<sub> The filter can only filter by name </sub>
+<sub> filtered only by names </sub>
 
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d7061115-bbab-4be9-b39a-2c7a0444194f)
 
-<sub> Filtering alphabetically </sub>
+<sub> Sorted by alphabet </sub>
 
-**Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
+**Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known (by year e.g.). It should be also possible to sort the assets.
 
 **System Boundary:** The application itself.
 
@@ -239,8 +239,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### <Use Case 11> User can see the relevant information with changed window size
 
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/76ae4e0b-61d2-42d3-a472-f6b266931e3e)
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9b720015-2f4d-4f61-9ae9-2c5aba75fcf6)
 
 <sub> No Transparency in the formatation </sub>
 
@@ -273,7 +272,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 ## REQ5/ Sort by Alphabet/Year/ ##
 
 ## REQ6/ Dashboard Operations/ ##
-## 
+
 
 
 # Product Data
