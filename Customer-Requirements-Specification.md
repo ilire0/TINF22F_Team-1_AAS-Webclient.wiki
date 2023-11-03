@@ -36,6 +36,11 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 ## Business Processes
 ## Use Cases
 
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/abb0c8b1-c8e7-4f67-acb7-0db91328538f)
+
+<sub> Use Case Diagram </sub>
+
 Following Use Cases are defined for the Improvements:
 
 ### **<Use Case 1> User has quick access to the Tools in the application**
