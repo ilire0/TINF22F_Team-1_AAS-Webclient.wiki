@@ -44,145 +44,169 @@ Following Use Cases are defined for the Improvements:
 
 User has no visible Dashboard.
 
-Use Cases Objective: The User can make and manage a dashboard and can call it with HEBOM.
+**Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
 
 System Boundary: 
 
-Precondition: Needs running server or HEBOM
+**Precondition: **Needs running server or HEBOM
 
-Postcondition on success: Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed).
+**Postcondition on success: **Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed).
 
-Involved Users: Every end-user of the application.
+**Involved Users:** Every end-user of the application.
 
-Trigger Event: When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown.
+**Trigger Event:** When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown.
 
-When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
 
 **<Use Case 2> User knows the functions of the components in the application**
 
-Use Case Objective: Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c00e8725-bc13-4b3a-bca8-40d804fee8e8)
+Functions of the buttons are not clear.
 
-System Boundary:
+**Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
 
-Precondition: Needs running server. 
+**System Boundary:**
 
-Postcondition on success: Ein passendes Event wird durch das Anklicken der Buttons ausgelöst. Hovert man über einem Button wird seine Funktion angezeigt.
+**Precondition:** Needs running server. 
 
-Involved User: Server: Frontend und Backend.
+**Postcondition on success:** Ein passendes Event wird durch das Anklicken der Buttons ausgelöst. Hovert man über einem Button wird seine Funktion angezeigt.
 
-Trigger Event: Hover und Onclick der Buttons.
+**Involved User:** Server: Frontend und Backend.
+
+**Trigger Event:** Hover und Onclick der Buttons.
 
 **<Use Case 3> User is able to switch to other languages**
 
-Use Case Objective: The user should be provided with a holistic translation of the website.
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
+Languages are mixed here.
 
-System Boundary: 
+**Use Case Objective:** The user should be provided with a holistic translation of the website.
 
-Precondition: Running Server, existing Translation.
+**System Boundary: **
 
-Postcondition on success: The entire web application is translated into the selected language.
+**Precondition: **Running Server, existing Translation.
 
-Involved User: Every-end user of the application. 
+**Postcondition on success:** The entire web application is translated into the selected language.
 
-Trigger Event: Auswahl der Sprache
+**Involved User: **Every-end user of the application. 
+
+**Trigger Event:** Auswahl der Sprache
 
 
 **<Use Case 4> User has clear instructions in the application**
 
-Use Case Objective: Output errors should have a uniform display and provide meaningful error messages.
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
+Errors are not descripted clearly.
 
-System Boundary:
+**Use Case Objective:** Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while.
 
-Precondition: Running Server.
+**System Boundary:**
 
-Postcondition on success: Correct and meaningful display of errors.
+**Precondition:** Running Server.
 
-Involved User: Every-end User of the Application
+**Postcondition on success:** Correct and meaningful display of errors.
 
-Trigger Event: various (forgotten email, wrong password...).
+**Involved User:** Every-end User of the Application
+
+**Trigger Event:** various (forgotten email, wrong password...).
 
 
 **<Use Case 5> User has call AAS via URL**
 
-Use Case Objective: By entering the URL of an AAS object, the object should be displayed.
+**Use Case Objective:** By entering the URL of an AAS object, the object should be displayed.
 
-System Boundary:
+**System Boundary:**
 
-Precondition: Running server, expansion to other servers.
+**Precondition:** Running server, expansion to other servers.
 
-Postcondition on success: The desired object is displayed by entering the URL.
+**Postcondition on success: **The desired object is displayed by entering the URL.
 
-Involved User: Every-end User of the Application.
+**Involved User:** Every-end User of the Application.
 
-Trigger Event: Eingabe in die Such Funktion.
+**Trigger Event:** Enter in the search function.
 
 **<Use Case 6> User can select many assets at the same time**
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
-Use Case Objective: The Assetsf
+**Use Case Objective:** The Assets
 
-System Boundary:
+**System Boundary:**
 
-Precondition: Running Server.
+**Precondition:** Running Server.
 
-Postcondition on success: Searched Objects will be displayed.
+**Postcondition on success:** Searched Objects will be displayed.
 
-Involved User: Every-end User of the Application.
+**Involved User: **Every-end User of the Application.
 
-Trigger Event: Input of the filter input.
+**Trigger Event:** Input of the filter input.
 
 **<Use Case 7> User has a filter with many functions**
 
-Use Case Objective: The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
+**Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
 
-System Boundary:
+**System Boundary:**
 
-Precondition: Running Server.
+**Precondition: **Running Server.
 
-Postcondition on success: Searched Objects will be displayed.
+**Postcondition on success:** Searched Objects will be displayed.
 
-Involved User: Every-end User of the Application.
+**Involved User: **Every-end User of the Application.
 
-Trigger Event: Input of the filter input.
+**Trigger Event:** Input of the filter input.
 
 
 **<Use Case 8> User can store many assets in the function view**
 
-Use Case Objective: More Assets, which were selected, can be seen in the section View.
+**Use Case Objective:** More Assets, which were selected, can be seen in the section View.
 
-System Boundary:
+**System Boundary:**
 
-Precondition: Running Server.
+**Precondition:** Running Server.
 
-Postcondition on success: Searched Objects will be displayed.
+**Postcondition on success:** Searched Objects will be displayed.
 
-Involved User: Every-end User of the Application.
+**Involved User:** Every-end User of the Application.
 
-Trigger Event: Clicking and downloading the Assets.
+**Trigger Event:** Clicking and downloading the Assets.
 
 
 **<Use Case 9> User can download Assets**
 
-Use Case Objective: Der User soll AAS-Objekte einfach hoch- und herunterladen können.
+**Use Case Objective:** Der User soll AAS-Objekte einfach hoch- und herunterladen können.
 
-System Boundary:
+**System Boundary:**
 
-Precondition: running Server.
+**Precondition:** Running Server.
 
-Postcondition on success: Uploaded objects are displayed in the list, downloaded objects are saved locally on the user device.
+**Postcondition on success:** Uploaded objects are displayed in the list, downloaded objects are saved locally on the user device.
 
-Involved User: Every-end User of the Application.
+**Involved User:** Every-end User of the Application.
 
-Trigger Event: Up- and Downloadbutton.
+**Trigger Event:** Up- and Downloadbutton.
 
-<UC.009>: Support of the Plate Generator according to IEC 63365
-Use Case Objective:
-System Boundary:
-Precondition:
-Postcondition on success:
-Involved User:
-Trigger Event:
+** <Use Case 10>: Support of the Plate Generator according to IEC 63365 **
+**Use Case Objective:**
+**System Boundary:**
+**Precondition:**
+**Postcondition on success:**
+**Involved User:**
+**Trigger Event:**
+
+
+** <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode)  **
+
+**Use Case Objective:** The user should have an expert and light mode available, which influences the detail of the display of the AAS objects.
+
+**System Boundary:**
+
+**Precondition:** running Server.
+
+**Postcondition on success:** Light mode shows the most important information, expert mode shows all information.
+
+**Involved User: **Every-end User of the Application.
+
+**Trigger Event:** Button for switching mode.
+
 
 
 ## Requirements
