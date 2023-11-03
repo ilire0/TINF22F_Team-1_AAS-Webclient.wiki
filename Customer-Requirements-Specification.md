@@ -103,7 +103,7 @@ Following Use Cases are defined for the Improvements:
 **Trigger Event:** Selection of the language
 
 
-### **<Use Case 4> User will be shown clear visual components**
+### **<Use Case 4> Clear Error Detection for the User**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
 <sub> Errors are not descripted clearly. </sub>
@@ -124,7 +124,7 @@ Following Use Cases are defined for the Improvements:
 ### **<Use Case 5> User can call AAS via URL**
 
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/5e72ad07-cc9a-48e0-9451-23730ce3d080)
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/6b44fbf6-e7c2-4732-90f1-8c70fd9858be)
 
 <sub> Calling AAS with URL </sub>
 
