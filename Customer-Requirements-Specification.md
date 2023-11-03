@@ -40,6 +40,10 @@ Following Use Cases are defined for the Improvements:
 
 **<Use Case 1> User has quick access to the Tools in the application**
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
+
+User has no visible Dashboard.
+
 Use Cases Objective: The User can make and manage a dashboard and can call it with HEBOM.
 
 System Boundary: 
