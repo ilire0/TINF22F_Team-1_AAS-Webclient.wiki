@@ -260,8 +260,12 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ## Requirements
 
+Nameplate
+Expert mode/light mode
+
 
 ## REQ1/ Dashboard/ ##
+
 
 ## REQ2/ Visual Components/ ##
 
@@ -269,9 +273,17 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ## REQ4/ Download Access/ ##
 
-## REQ5/ Sort by Alphabet/Year/ ##
+## REQ5/ Filter(Year)and Sort by Alphabet ##
 
 ## REQ6/ Dashboard Operations/ ##
+
+## REQ7/ Error handling/ ##
+
+## REQ8/ Get AAS by URL-Call/ ##
+
+## REQ9/ Nameplate-Generator/ ##
+
+##REQ10/ Expert mode/Light mode/ ##
 
 
 
