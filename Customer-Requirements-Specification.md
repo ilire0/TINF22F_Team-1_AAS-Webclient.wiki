@@ -187,6 +187,8 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 <sub> Download of the Assets is not possible </sub>
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
+<sub> Download; acitivty diagram </sub>
 
 **Use Case Objective:** It should be possible to download the assets easily with a click of the button.
 
@@ -201,10 +203,6 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:** Up- and Downloadbutton.
 
 ### <Use Case 9>: Support of the Plate Generator according to IEC 63365 
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
-
-<sub> Download </sub>
 
 **Use Case Objective:** It should be easy for the user to get the most important information about the product with this tool by scanning the QR-Code.
 
