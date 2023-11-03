@@ -38,33 +38,33 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 
 Following Use Cases are defined for the Improvements:
 
-**<Use Case 1> User can see the Dashboard**
+**<Use Case 1> User has quick access to the Tools in the application**
 
 When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
 
-**<Use Case 2> User is able to see statistics about the assets**
+**<Use Case 2> User knows the functions of the components in the application**
 
 We found two buttons in the project, which can't be selected. The function of the buttons are unknown and not clear.
 
-**<Use Case 3> User is able to switch to the language german**
+**<Use Case 3> User is able to switch to other languages**
 
 When the language is switched to German, not all sentences are translated well in the german language.
 
-**<Use Case 4> User can use the dashboard**
+**<Use Case 4> User can manage the dashboard**
 
 The User has the possibility to add and delete Dashboards. 
 
-**<Use Case 5> User doesen`t have to write Endpoints, if he wants to add a server**
+**<Use Case 5> User has access to the servers of the companies**
 
-**<Use Case 6> User can select many assets at the same time, instead of clicking on their checkbuttons**
+**<Use Case 6> User can select many assets at the same time**
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
-**<Use Case 7> User can see, how the assets are listed alphabetically**
+**<Use Case 7> User decides, how the assets are listed**
 
 The application doesen`t show the options name, just the pictures. So it is not always clear, which funtions the buttons have. The User is able to see the options functions by cursing with the mouse on it.
 
-**<Use Case 8> User is able to see more than one asset in the Function view**
+**<Use Case 8> User can store many assets in the function view**
 
 The application just show one selected Asset in the View Option. The User should be able to see more than one Asset on this view; the maximum should be twenty Assets.
 
@@ -79,7 +79,7 @@ The application always throws an error, when the user tries to download an asset
 
 ## REQ1/ Server Validation/ ##
 
-## REQ2/ Visual Components to view Statistics/ ##
+## REQ2/ Visual Components/ ##
 
 ## REQ3/ Dashboard/ ##
 
@@ -87,7 +87,7 @@ The application always throws an error, when the user tries to download an asset
 
 ## REQ5/ Download Access/ ##
 
-## REQ6/ Sort by Alphabet/ ##
+## REQ6/ Sort by Alphabet/Year/ ##
 
 ## REQ7/ Save the Assets/ ##
 
