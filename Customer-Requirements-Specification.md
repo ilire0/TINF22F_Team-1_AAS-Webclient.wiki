@@ -110,7 +110,7 @@ Errors are not descripted clearly.
 **Trigger Event:** various (forgotten email, wrong password...).
 
 
-### **<Use Case 5> User has call AAS via URL**
+### **<Use Case 5> User can call AAS via URL**
 
 **Use Case Objective:** By entering the URL of an AAS object, the object should be displayed.
 
