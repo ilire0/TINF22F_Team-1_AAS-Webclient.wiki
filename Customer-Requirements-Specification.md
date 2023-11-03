@@ -203,7 +203,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Up- and Downloadbutton.
 
-### ** <Use Case 10>: Support of the Plate Generator according to IEC 63365 **
+### <Use Case 10>: Support of the Plate Generator according to IEC 63365 
 **Use Case Objective:**
 **System Boundary:**
 **Precondition:**
@@ -212,7 +212,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:**
 
 
-### ** <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode)  **
+### <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode) 
 
 **Use Case Objective:** The user should have an expert and light mode available, which influences the detail of the display of the AAS objects.
 
