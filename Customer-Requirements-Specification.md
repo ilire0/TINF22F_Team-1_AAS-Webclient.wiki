@@ -38,7 +38,7 @@ The AASPortal (Asset Administation Shell) is a model of the so-called digital tw
 
 Following Use Cases are defined for the Improvements:
 
-**<Use Case 1> User has quick access to the Tools in the application**
+### **<Use Case 1> User has quick access to the Tools in the application**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
 
@@ -57,7 +57,7 @@ User has no visible Dashboard.
 **Trigger Event:** When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown.
 
 
-**<Use Case 2> User knows the functions of the components in the application**
+### **<Use Case 2> User knows the functions of the components in the application**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c00e8725-bc13-4b3a-bca8-40d804fee8e8)
 Functions of the buttons are not clear.
@@ -74,7 +74,7 @@ Functions of the buttons are not clear.
 
 **Trigger Event:** Hover und Onclick der Buttons.
 
-**<Use Case 3> User is able to switch to other languages**
+### **<Use Case 3> User is able to switch to other languages**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
 Languages are mixed here.
@@ -92,7 +92,7 @@ Languages are mixed here.
 **Trigger Event:** Auswahl der Sprache
 
 
-**<Use Case 4> User has clear instructions in the application**
+### **<Use Case 4> User has clear instructions in the application**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
 Errors are not descripted clearly.
@@ -110,7 +110,7 @@ Errors are not descripted clearly.
 **Trigger Event:** various (forgotten email, wrong password...).
 
 
-**<Use Case 5> User has call AAS via URL**
+### **<Use Case 5> User has call AAS via URL**
 
 **Use Case Objective:** By entering the URL of an AAS object, the object should be displayed.
 
@@ -124,7 +124,7 @@ Errors are not descripted clearly.
 
 **Trigger Event:** Enter in the search function.
 
-**<Use Case 6> User can select many assets at the same time**
+### **<Use Case 6> User can select many assets at the same time**
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
@@ -140,7 +140,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Input of the filter input.
 
-**<Use Case 7> User has a filter with many functions**
+### **<Use Case 7> User has a filter with many functions**
 
 **Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
 
@@ -155,7 +155,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:** Input of the filter input.
 
 
-**<Use Case 8> User can store many assets in the function view**
+### **<Use Case 8> User can store many assets in the function view**
 
 **Use Case Objective:** More Assets, which were selected, can be seen in the section View.
 
@@ -170,7 +170,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:** Clicking and downloading the Assets.
 
 
-**<Use Case 9> User can download Assets**
+### **<Use Case 9> User can download Assets**
 
 **Use Case Objective:** Der User soll AAS-Objekte einfach hoch- und herunterladen können.
 
@@ -184,7 +184,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Up- and Downloadbutton.
 
-** <Use Case 10>: Support of the Plate Generator according to IEC 63365 **
+### ** <Use Case 10>: Support of the Plate Generator according to IEC 63365 **
 **Use Case Objective:**
 **System Boundary:**
 **Precondition:**
@@ -193,7 +193,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:**
 
 
-** <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode)  **
+### ** <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode)  **
 
 **Use Case Objective:** The user should have an expert and light mode available, which influences the detail of the display of the AAS objects.
 
