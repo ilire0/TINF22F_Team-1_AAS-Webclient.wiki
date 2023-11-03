@@ -44,6 +44,7 @@ Following Use Cases are defined for the Improvements:
 
 <sub> User has no visible Dashboard. </sub>
 
+
 **Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
 
 **System Boundary:**
@@ -63,6 +64,7 @@ Following Use Cases are defined for the Improvements:
 
 <sub> Functions of the buttons are not clear. </sub>
 
+
 **Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
 
 **System Boundary:**
@@ -79,6 +81,7 @@ Following Use Cases are defined for the Improvements:
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
 <sub> Languages are mixed here. </sub>
+
 
 **Use Case Objective:** The user should be provided with a holistic translation of the website.
 
@@ -131,6 +134,7 @@ Following Use Cases are defined for the Improvements:
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f7a4f9c7-c32a-45b4-844b-c33ab6e8a2a7)
 
 <sub> The User can only select the assets with clicking on the checkboxes. </sub>
+
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
@@ -185,6 +189,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3da0fb39-ec8b-4a75-85d2-ce9c6c710335)
 
 <sub> Download of the Assets is not possible </sub>
+
 
 **Use Case Objective:** It should be possible to download the assets easily with a click of the button.
 
