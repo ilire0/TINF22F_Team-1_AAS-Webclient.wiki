@@ -47,44 +47,37 @@ Following Use Cases are defined for the Improvements:
 
 ### **<Use Case 1> User has quick access to the Tools in the application**
 
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| The User can make and manage a dashboard and can call it with HEBOM. | The application itself. | Needs running server or HEBOM | Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed). | Every end-user of the application. | When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown. |
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
 
 <sub> User has no visible Dashboard. </sub>
-
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/29c98807-40fe-4b3f-81ab-1a555eae8cff)
 
 <sub> Activity Diagram </sub>
 
-**Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Needs running server or HEBOM
-
-**Postcondition on success:** Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed).
-
-**Involved Users:** Every end-user of the application.
-
-**Trigger Event:** When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown.
-
-
 ### **<Use Case 2> User knows the functions of the components in the application**
+
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. | The application itself. | Needs running server. | A suitable event is triggered by clicking on the buttons. If you hover over a button, its function is displayed | Server: Frontend und Backend. | Hover und Onclick der Buttons. |
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c00e8725-bc13-4b3a-bca8-40d804fee8e8)
 
 <sub> Functions of the buttons are not clear. </sub>
 
-
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9cbaf295-7ada-4274-9667-e284b6af78de)
 
 <sub> how the user knows the function of the component </sub>
 
-**Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
+**Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered.
 
 **System Boundary:** The application itself.
 
-**Precondition:** Needs running server. 
+**Precondition:** Needs running server.
 
 **Postcondition on success:** A suitable event is triggered by clicking on the buttons. If you hover over a button, its function is displayed
 
@@ -94,134 +87,79 @@ Following Use Cases are defined for the Improvements:
 
 ### **<Use Case 3> User is able to switch to other languages**
 
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
 <sub> Languages are mixed here. </sub>
-
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c11c3fd5-4af8-4528-9008-063505fd6dc3)
 <sub> Changing language </sub>
 
-**Use Case Objective:** The user should be provided with a holistic translation of the website.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Running Server, existing Translation.
-
-**Postcondition on success:** The entire web application is translated into the selected language.
-
-**Involved User:** Every-end user of the application. 
-
-**Trigger Event:** Selection of the language
-
-
 ### **<Use Case 4> Clear Error Detection for the User**
+
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while. | The application itself. | Running Server. | Correct and meaningful display of errors. | Every-end User of the Application | various (forgotten email, wrong password...). |
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
 <sub> Errors are not descripted clearly. </sub>
 
-**Use Case Objective:** Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Running Server.
-
-**Postcondition on success:** Correct and meaningful display of errors.
-
-**Involved User:** Every-end User of the Application
-
-**Trigger Event:** various (forgotten email, wrong password...).
-
-
 ### **<Use Case 5> User can call AAS via URL**
 
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| By entering the URL of an AAS object, the object should be displayed. | The application itself. | Running server, expansion to other servers. | The desired object is displayed by entering the URL. | Every-end User of the Application. | Enter in the search function. |
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/6b44fbf6-e7c2-4732-90f1-8c70fd9858be)
-
 <sub> Calling AAS with URL </sub>
-
-**Use Case Objective:** By entering the URL of an AAS object, the object should be displayed.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Running server, expansion to other servers.
-
-**Postcondition on success:** The desired object is displayed by entering the URL.
-
-**Involved User:** Every-end User of the Application.
-
-**Trigger Event:** Enter in the search function.
 
 ### **<Use Case 6> User can select many assets at the same time**
 
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| The Assets | The application itself. | Running Server. | Searched Objects will be displayed. | Every-end User of the Application. | Input of the filter input. |
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f7a4f9c7-c32a-45b4-844b-c33ab6e8a2a7)
-
 <sub> The User can only select the assets with clicking on the checkboxes. </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/baf553f3-25df-4953-9d8c-bac58edb3ef3)
-
 <sub> Users selects Assets </sub>
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
-**Use Case Objective:** The Assets
-
-**System Boundary:** The application itself.
-
-**Precondition:** Running Server.
-
-**Postcondition on success:** Searched Objects will be displayed.
-
-**Involved User:** Every-end User of the Application.
-
-**Trigger Event:** Input of the filter input.
-
 ### **<Use Case 7> User can sort and filter**
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known (by year e.g.). It should be also possible to sort the assets. | The application itself. | Running Server. | Searched Objects will be displayed. | Every-end User of the Application. | Input of the filter input. |
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
 <sub> filtered only by names </sub>
 
-
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d7061115-bbab-4be9-b39a-2c7a0444194f)
-
 <sub> Sorted by alphabet </sub>
-
-**Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known (by year e.g.). It should be also possible to sort the assets.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Running Server.
-
-**Postcondition on success:** Searched Objects will be displayed.
-
-**Involved User:** Every-end User of the Application.
-
-**Trigger Event:** Input of the filter input.
-
 
 ### **<Use Case 8> User can download Assets**
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3da0fb39-ec8b-4a75-85d2-ce9c6c710335)
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| It should be possible to download the assets easily with a click of the button. | The application itself. | Running Server. | Uploaded objects are displayed in the list, downloaded objects are saved locally on the user device. | Every-end User of the Application. | Up- and Downloadbutton. |
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3da0fb39-ec8b-4a75-85d2-ce9c6c710335)
 <sub> Download of the Assets is not possible </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
 <sub> Download; acitivty diagram </sub>
 
-**Use Case Objective:** It should be possible to download the assets easily with a click of the button.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Running Server.
-
-**Postcondition on success:** Uploaded objects are displayed in the list, downloaded objects are saved locally on the user device.
-
-**Involved User:** Every-end User of the Application.
-
-**Trigger Event:** Up- and Downloadbutton.
-
 ### <Use Case 9>: Support of the Plate Generator according to IEC 63365 
+
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| It should be easy for the user to get the most important information about the product with this tool by scanning the QR-Code. | Nameplate-Generator. | Connection to the Nameplate-Generator. | QR-Code can be scanned, product data can be generated by Nameplate generator. | Experts and Every-End User. | Clicking on the Nameplate. |
+
+**Use Case Objective:** It should be easy for the user to get the most important information about the product with this tool by scanning the QR
 
 **Use Case Objective:** It should be easy for the user to get the most important information about the product with this tool by scanning the QR-Code.
 
