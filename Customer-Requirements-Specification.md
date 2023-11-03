@@ -162,7 +162,6 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ### <Use Case 10>: Improve and expand the view of AAS objects (expert and light mode) 
 
-**Use Case Objective:** The user should have an expert and light mode available, which influences the detail of the display of the AAS objects.
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 |--------------------|----------------|--------------|-------------------------|---------------|---------------|
@@ -175,7 +174,6 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 <sub> No Transparency in the formatation </sub>
 
-**Use Case Objective:** The information about the assets f.e. the ID should be shown on a smaller window.
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 |--------------------|----------------|--------------|-------------------------|---------------|---------------|
