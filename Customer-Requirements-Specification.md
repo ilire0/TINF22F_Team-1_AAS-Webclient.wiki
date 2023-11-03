@@ -181,22 +181,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:** Input of the filter input.
 
 
-### **<Use Case 8> User can store many assets in the function view**
-
-**Use Case Objective:** More Assets, which were selected, can be seen in the section View. It is not possible to store the assets.
- 
-**System Boundary:** The application itself.
-
-**Precondition:** Running Server.
-
-**Postcondition on success:** Searched Objects will be displayed.
-
-**Involved User:** Every-end User of the Application.
-
-**Trigger Event:** Clicking and downloading the Assets.
-
-
-### **<Use Case 9> User can download Assets**
+### **<Use Case 8> User can download Assets**
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3da0fb39-ec8b-4a75-85d2-ce9c6c710335)
 
@@ -215,7 +200,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Up- and Downloadbutton.
 
-### <Use Case 10>: Support of the Plate Generator according to IEC 63365 
+### <Use Case 9>: Support of the Plate Generator according to IEC 63365 
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
 
@@ -234,7 +219,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 **Trigger Event:** Clicking on the Nameplate.
 
 
-### <Use Case 11>: Improve and expand the view of AAS objects (expert and light mode) 
+### <Use Case 10>: Improve and expand the view of AAS objects (expert and light mode) 
 
 **Use Case Objective:** The user should have an expert and light mode available, which influences the detail of the display of the AAS objects.
 
@@ -248,7 +233,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Button for switching mode.
 
-### <Use Case 12> User can see the relevant information with changed window size
+### <Use Case 11> User can see the relevant information with changed window size
 
 **Use Case Objective:** The information about the assets f.e. the ID should be shown on a smaller window.
 
@@ -262,7 +247,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Trigger Event:** Minimizing the window.
 
-### <Use Case 13> User can registrate and login
+### <Use Case 12> User can registrate and login
 
 **Use Case Objective:** Login is required for people, who are normal users or experts.
 
