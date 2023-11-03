@@ -185,9 +185,6 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ## Requirements (Functional)
 
-Nameplate
-Expert mode/light mode
-
 
 ## REQ1/ Dashboard/ ##
 
