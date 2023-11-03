@@ -40,38 +40,145 @@ Following Use Cases are defined for the Improvements:
 
 **<Use Case 1> User has quick access to the Tools in the application**
 
+Use Cases Objective: The User can make and manage a dashboard and can call it with HEBOM.
+
+System Boundary: 
+
+Precondition: Needs running server or HEBOM
+
+Postcondition on success: Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed).
+
+Involved Users: Every end-user of the application.
+
+Trigger Event: When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown.
+
 When the Application runs and the user switches to the View Dashbaord, there is no Dashboard on the screen. The User should be able to see the Dashboard immadiately.
 
 **<Use Case 2> User knows the functions of the components in the application**
 
-We found two buttons in the project, which can't be selected. The function of the buttons are unknown and not clear.
+Use Case Objective: Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. 
+
+System Boundary:
+
+Precondition: Needs running server. 
+
+Postcondition on success: Ein passendes Event wird durch das Anklicken der Buttons ausgelöst. Hovert man über einem Button wird seine Funktion angezeigt.
+
+Involved User: Server: Frontend und Backend.
+
+Trigger Event: Hover und Onclick der Buttons.
 
 **<Use Case 3> User is able to switch to other languages**
 
-When the language is switched to German, not all sentences are translated well in the german language.
+Use Case Objective: The user should be provided with a holistic translation of the website.
 
-**<Use Case 4> User can manage the dashboard**
+System Boundary: 
 
-The User has the possibility to add and delete Dashboards. 
+Precondition: Running Server, existing Translation.
 
-**<Use Case 5> User has access to the servers of the companies**
+Postcondition on success: The entire web application is translated into the selected language.
+
+Involved User: Every-end user of the application. 
+
+Trigger Event: Auswahl der Sprache
+
+
+**<Use Case 4> User has clear instructions in the application**
+
+Use Case Objective: Output errors should have a uniform display and provide meaningful error messages.
+
+System Boundary:
+
+Precondition: Running Server.
+
+Postcondition on success: Correct and meaningful display of errors.
+
+Involved User: Every-end User of the Application
+
+Trigger Event: various (forgotten email, wrong password...).
+
+
+**<Use Case 5> User has call AAS via URL**
+
+Use Case Objective: By entering the URL of an AAS object, the object should be displayed.
+
+System Boundary:
+
+Precondition: Running server, expansion to other servers.
+
+Postcondition on success: The desired object is displayed by entering the URL.
+
+Involved User: Every-end User of the Application.
+
+Trigger Event: Eingabe in die Such Funktion.
 
 **<Use Case 6> User can select many assets at the same time**
 
 If the User stretches a window with its mouse on the assets, those will be selected. If the User clicks then on the delete-button, the selected Assets will be deleted.
 
-**<Use Case 7> User decides, how the assets are listed**
+Use Case Objective: The Assetsf
 
-The application doesen`t show the options name, just the pictures. So it is not always clear, which funtions the buttons have. The User is able to see the options functions by cursing with the mouse on it.
+System Boundary:
+
+Precondition: Running Server.
+
+Postcondition on success: Searched Objects will be displayed.
+
+Involved User: Every-end User of the Application.
+
+Trigger Event: Input of the filter input.
+
+**<Use Case 7> User has a filter with many functions**
+
+Use Case Objective: The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
+
+System Boundary:
+
+Precondition: Running Server.
+
+Postcondition on success: Searched Objects will be displayed.
+
+Involved User: Every-end User of the Application.
+
+Trigger Event: Input of the filter input.
+
 
 **<Use Case 8> User can store many assets in the function view**
 
-The application just show one selected Asset in the View Option. The User should be able to see more than one Asset on this view; the maximum should be twenty Assets.
+Use Case Objective: More Assets, which were selected, can be seen in the section View.
+
+System Boundary:
+
+Precondition: Running Server.
+
+Postcondition on success: Searched Objects will be displayed.
+
+Involved User: Every-end User of the Application.
+
+Trigger Event: Clicking and downloading the Assets.
 
 
 **<Use Case 9> User can download Assets**
 
-The application always throws an error, when the user tries to download an asset. The User should be able to download the assets. If even a Error appears, the error shall shwo why t dheownload wasn`t successful with a short description in the UI.
+Use Case Objective: Der User soll AAS-Objekte einfach hoch- und herunterladen können.
+
+System Boundary:
+
+Precondition: running Server.
+
+Postcondition on success: Uploaded objects are displayed in the list, downloaded objects are saved locally on the user device.
+
+Involved User: Every-end User of the Application.
+
+Trigger Event: Up- and Downloadbutton.
+
+<UC.009>: Support of the Plate Generator according to IEC 63365
+Use Case Objective:
+System Boundary:
+Precondition:
+Postcondition on success:
+Involved User:
+Trigger Event:
 
 
 ## Requirements
