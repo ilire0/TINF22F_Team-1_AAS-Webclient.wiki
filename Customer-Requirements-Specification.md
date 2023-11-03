@@ -71,7 +71,7 @@ Following Use Cases are defined for the Improvements:
 
 **Precondition:** Needs running server. 
 
-**Postcondition on success:** Ein passendes Event wird durch das Anklicken der Buttons ausgelöst. Hovert man über einem Button wird seine Funktion angezeigt.
+**Postcondition on success:** A suitable event is triggered by clicking on the buttons. If you hover over a button, its function is displayed
 
 **Involved User:** Server: Frontend und Backend.
 
@@ -93,7 +93,7 @@ Following Use Cases are defined for the Improvements:
 
 **Involved User:** Every-end user of the application. 
 
-**Trigger Event:** Auswahl der Sprache
+**Trigger Event:** Selection of the language
 
 
 ### **<Use Case 4> User has clear instructions in the application**
