@@ -2,7 +2,7 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 03.11.23   | Ümmühan Ay   |  -      |
+|   1.0   | 03.11.23   | Ümmühan Ay   | first one      |
 
 
 # Table of contents
