@@ -168,6 +168,11 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 <sub> The filter can only filter by name </sub>
 
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d7061115-bbab-4be9-b39a-2c7a0444194f)
+
+<sub> Filtering alphabetically </sub>
+
 **Use Case Objective:** The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known.
 
 **System Boundary:** The application itself.
