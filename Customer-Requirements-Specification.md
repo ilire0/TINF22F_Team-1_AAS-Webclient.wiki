@@ -46,11 +46,11 @@ User has no visible Dashboard.
 
 **Use Cases Objective:** The User can make and manage a dashboard and can call it with HEBOM.
 
-System Boundary: 
+**System Boundary:**
 
-**Precondition: **Needs running server or HEBOM
+**Precondition:** Needs running server or HEBOM
 
-**Postcondition on success: **Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed).
+**Postcondition on success:** Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed).
 
 **Involved Users:** Every end-user of the application.
 
@@ -81,13 +81,13 @@ Languages are mixed here.
 
 **Use Case Objective:** The user should be provided with a holistic translation of the website.
 
-**System Boundary: **
+**System Boundary:**
 
-**Precondition: **Running Server, existing Translation.
+**Precondition:** Running Server, existing Translation.
 
 **Postcondition on success:** The entire web application is translated into the selected language.
 
-**Involved User: **Every-end user of the application. 
+**Involved User:** Every-end user of the application. 
 
 **Trigger Event:** Auswahl der Sprache
 
@@ -118,7 +118,7 @@ Errors are not descripted clearly.
 
 **Precondition:** Running server, expansion to other servers.
 
-**Postcondition on success: **The desired object is displayed by entering the URL.
+**Postcondition on success:** The desired object is displayed by entering the URL.
 
 **Involved User:** Every-end User of the Application.
 
@@ -136,7 +136,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **Postcondition on success:** Searched Objects will be displayed.
 
-**Involved User: **Every-end User of the Application.
+**Involved User:** Every-end User of the Application.
 
 **Trigger Event:** Input of the filter input.
 
@@ -146,11 +146,11 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **System Boundary:**
 
-**Precondition: **Running Server.
+**Precondition:** Running Server.
 
 **Postcondition on success:** Searched Objects will be displayed.
 
-**Involved User: **Every-end User of the Application.
+**Involved User:** Every-end User of the Application.
 
 **Trigger Event:** Input of the filter input.
 
@@ -199,11 +199,11 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 **System Boundary:**
 
-**Precondition:** running Server.
+**Precondition:** Running Server.
 
 **Postcondition on success:** Light mode shows the most important information, expert mode shows all information.
 
-**Involved User: **Every-end User of the Application.
+**Involved User:** Every-end User of the Application.
 
 **Trigger Event:** Button for switching mode.
 
