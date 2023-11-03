@@ -73,18 +73,6 @@ Following Use Cases are defined for the Improvements:
 
 <sub> how the user knows the function of the component </sub>
 
-**Use Case Objective:** Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered.
-
-**System Boundary:** The application itself.
-
-**Precondition:** Needs running server.
-
-**Postcondition on success:** A suitable event is triggered by clicking on the buttons. If you hover over a button, its function is displayed
-
-**Involved User:** Server: Frontend und Backend.
-
-**Trigger Event:** Hover und Onclick der Buttons.
-
 ### **<Use Case 3> User is able to switch to other languages**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
