@@ -18,10 +18,7 @@
 
     - [Use Cases](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#use-cases)
 
-     - [Analysization of the Compability of the AAS-REST-API-Protocol V3](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#requirements)
-
-
-5. [Other Product Characteristics](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#other-product-characteristics)
+4. [Other Product Characteristics](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#other-product-characteristics)
 
 
 # Goals of the project
@@ -201,10 +198,6 @@ Following Use Cases are defined for the Improvements:
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 |--------------------|----------------|--------------|-------------------------|---------------|---------------|
 | The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
-
-
-## Analysization of the Compability of the AAS-REST-API-Protocal V3
-
 
 
 # Other Product Characteristics (Non-Functional Requirements)
