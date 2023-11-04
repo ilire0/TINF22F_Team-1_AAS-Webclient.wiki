@@ -56,21 +56,6 @@ Following Use Cases are defined for the Improvements:
 
 <sub> Activity Diagram </sub>
 
-### **<Use Case 1> Quick access to the application tools**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The User can make and manage a dashboard and can call it with HEBOM. | The application itself. | Needs running server or HEBOM | Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed). | Every end-user of the application. | When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown. |
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
-
-<sub> Dashboard in the project </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/29c98807-40fe-4b3f-81ab-1a555eae8cff)
-
-<sub> Activity Diagram </sub>
-
-
 ### **<Use Case 2> Manage Dashboards**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
