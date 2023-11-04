@@ -128,7 +128,7 @@ Following Use Cases are defined for the Improvements:
 <sub> Calling AAS with URL </sub>
 
 
-### **<Use Case 7> Display Asset Information **
+### **<Use Case 7> Display Asset Information**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
