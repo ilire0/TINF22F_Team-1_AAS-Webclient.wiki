@@ -7,7 +7,6 @@
 
 # Table of contents
 
-1. [Problems during the project](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#problems-during-the-project)
 
 1. [Goals of the project](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#goals-of-the-project)
 
@@ -213,9 +212,7 @@ The QR-Code has to involve the correct product data and it should be possible to
 
 The user sees all information of the asset in the expert mode. In the light mode, the user only sees the relevant information.
 
-# Product Data
 
-The endpoints are unique names for AAS-Container. These container can be AASX Server, OPC UA Server or AAS Registry. The mentioned servers deliver the data.
 
 # Other Product Characteristics (Non-Functional Requirements)
 
