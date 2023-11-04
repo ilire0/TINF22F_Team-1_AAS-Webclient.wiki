@@ -206,49 +206,33 @@ Following Use Cases are defined for the Improvements:
 
 Here are the listed requirements of the goals:
 
-**REQ1/ Dashboard/**
-
-The Dashboard should be shown on the Webpage. Operations such as adding and deleting dashboards should be possible.
-
-**REQ2/ Visual Components/** 
-
-The functions of the Visual Components have to be clear for the user.
-
-**REQ3/ Correct Translation/** 
-
-The web page should be translated in the choosen language.
-
-**REQ4/ Download Access/** 
-
-The user is able to download the asset and he can decide, where he wants to download it.
-
-**REQ5/ Filter(Year)and Sort by Alphabet** 
-
-The user can filter the assets by year and sort them by year and alphabetically.
-
-**REQ6/ Dashboard Operations/** 
-
-The user is able to use the dashboard Intuitively. The user can add and delete dashboards and can add new one and can change their names.
-
-**REQ7/ Error handling/** 
-
-The application shows the user correct error messages.
-
-**REQ8/ Get AAS by URL-Call/** 
+**REQ1/ Get AAS by URL-Call/** 
 
 The user can call and get an asset by its URL.
 
-**REQ9/ Display Assets/** 
+**REQ2/ Display Assets/** 
 
 The assets should be displayed clearly.
 
-**REQ10/ Nameplate-Generator/**
+**REQ3/ Nameplate-Generator/**
 
 The QR-Code has to involve the correct product data and it should be possible to scan it.
 
-**REQ11/ Expert mode/Light mode/**
+**REQ4/ Mode Managing/**
 
 The user sees all information of the asset in the expert mode. In the light mode, the user only sees the relevant information.
+
+**REQ5/Documentation/**
+
+It should exist a clear documenattion with mkDOcS.
+
+**REQ6/Host-System/**
+
+The application should be tested against a diverse AAS server infrastructure.
+
+**REQ7/Testing aganst adiverse AAS Server Infrastructure/**
+
+The application should be set up in a user-friendly manner on the host system.
 
 
 # Other Product Characteristics
