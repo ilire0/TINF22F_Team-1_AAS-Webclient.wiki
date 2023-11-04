@@ -201,7 +201,7 @@ Following Use Cases are defined for the Improvements:
 | The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
 
 
-## Requirements
+## Analysization of the Compability of the AAS-REST-API-Protocal V3
 
 
 
