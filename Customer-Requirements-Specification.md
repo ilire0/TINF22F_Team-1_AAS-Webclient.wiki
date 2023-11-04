@@ -49,7 +49,7 @@ Following Use Cases are defined for the Improvements:
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
 
-<sub> User has no visible Dashboard. </sub>
+<sub> Dashboard in the project </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/29c98807-40fe-4b3f-81ab-1a555eae8cff)
 
@@ -63,11 +63,11 @@ Following Use Cases are defined for the Improvements:
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c00e8725-bc13-4b3a-bca8-40d804fee8e8)
 
-<sub> Functions of the buttons are not clear. </sub>
+<sub> Statistics buttons </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9cbaf295-7ada-4274-9667-e284b6af78de)
 
-<sub> how the user knows the function of the component </sub>
+<sub> How the user knows the function of the component </sub>
 
 ### **<Use Case 3> Language switching function**
 
@@ -76,7 +76,7 @@ Following Use Cases are defined for the Improvements:
 | The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
-<sub> Languages are mixed here. </sub>
+<sub> Languages in the project </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c11c3fd5-4af8-4528-9008-063505fd6dc3)
 <sub> Changing language </sub>
@@ -108,7 +108,7 @@ Following Use Cases are defined for the Improvements:
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f7a4f9c7-c32a-45b4-844b-c33ab6e8a2a7)
 
-<sub> The User can only select the assets with clicking on the checkboxes. </sub>
+<sub> The User selects assets with checkboxes </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/baf553f3-25df-4953-9d8c-bac58edb3ef3)
 
@@ -123,7 +123,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 | The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known (by year e.g.). It should be also possible to sort the assets. | The application itself. | Running Server. | Searched Objects will be displayed. | Every-end User of the Application. | Input of the filter input. |
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
-<sub> filtered only by names </sub>
+<sub> Filtering by names </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f234ee77-6b9f-4ab2-968c-c21c6e39bbca)
 <sub> Sorted by alphabet </sub>
@@ -138,7 +138,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 <sub> Download of the Assets is not possible </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
-<sub> Download; acitivty diagram </sub>
+<sub> Download process </sub>
 
 ### <Use Case 9>: Support of the Plate Generator according to IEC 63365 
 
@@ -159,7 +159,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9b720015-2f4d-4f61-9ae9-2c5aba75fcf6)
 
-<sub> No Transparency in the formatation </sub>
+<sub> Formatation in the project </sub>
 
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
