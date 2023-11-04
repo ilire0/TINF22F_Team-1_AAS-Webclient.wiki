@@ -127,7 +127,7 @@ If the User stretches a window with its mouse on the assets, those will be selec
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
 <sub> filtered only by names </sub>
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d7061115-bbab-4be9-b39a-2c7a0444194f)
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f234ee77-6b9f-4ab2-968c-c21c6e39bbca)
 <sub> Sorted by alphabet </sub>
 
 ### **<Use Case 8> Downloading function of assets**
