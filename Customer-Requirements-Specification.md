@@ -3,6 +3,8 @@
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
 |   1.0   | 03.11.23   | Ümmühan Ay   | first one      |
+|   1.1   | 04.11.23   | Rafael Sanchez | no comment   |
+|   1.2   | 04.11.23   | Ümmühan Ay   | last for this semester      |
 
 
 # Table of contents
@@ -16,7 +18,7 @@
 
     - [Use Cases](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#use-cases)
 
-     - [Requirements](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#requirements)
+     - [Analysization of the Compability of the AAS-REST-API-Protocol V3](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#requirements)
 
 
 5. [Other Product Characteristics](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Customer-Requirements-Specification#other-product-characteristics)
