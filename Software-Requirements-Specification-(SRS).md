@@ -15,13 +15,22 @@ The purpose of this document is to provide a detailed description of the softwar
 
 The system provides the user with a graphical user interface with the possibility of sorting products and filtering them by properties. There is a possibility that the user can include his own products by adding his own server.
 
-## 3. System Environment
+## 3. Overall Description
 
 ### 3.1 AAS-Portal
 The AASPortal is an Angular based WEB application. The UI is implemented with the Bootstrap 5 frontend toolkit in conjunction with Bootstrap widgets (ng-bootstrap). For managing the global and local state of the application the NgRx framework is used.
 
 ### 3.2 AAS-Server
 AASServer is a Node.js WEB application. The REST API provided by AASServer is realized with the WEB framework Express. For authentication the concept JSON Web Tokens is used. The implementation uses the module jsonwebtoken. The AASServer provides an OpenAPI-compliant REST API. To create the living documentation of the REST API the module swagger-ui-express is used. For the access to Asset Administration Shells in an OPC UA server the node-opcua framework is used.
+
+### 3.3 Product Perspective
+
+##  3.3.1 User Interface
+
+##  3.3.2 Hardware Interface
+
+##  3.3.3 Software Interface
+
 
 # 4. Architectural Concept
 The application is divided into two layers: the presentation layer and the execution layer.
