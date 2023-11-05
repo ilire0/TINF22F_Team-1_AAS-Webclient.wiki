@@ -30,31 +30,145 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ## 6.1 Functional Requirements
 
-**REQ1/Possible access to the dashboard/**
+### **REQ1/Possible access to the dashboard/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
 
 **REQ2/Operations on the dashboards are possible/**
 
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
 **REQ3/Components do their functions/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
 
 **REQ4/Changing language is possible/**
 
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
 **REQ5/Clear Error Detction/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
 
 **REQ6/AAS-Access via URL/**
 
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
 **REQ7/Display Asset information/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
 
 **REQ8/Parallel Selection of Assets/**
 
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
 **REQ9/Sort and Filter function/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
 
 **REQ10/Download function/**
 
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
 **REQ11/Support of the Plate Generator according to IEC 63365/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
 
 **REQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
 
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
 **REQ13/Adapted window-size for asset information/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
 
 
 
