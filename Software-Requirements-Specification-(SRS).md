@@ -71,272 +71,205 @@ The assets can`t be downloaded in variable formatations.
 The assets can only be filtered by their names. 
 
 
-# 7. Analyse of Existing Solutions
+### FREQ1: Possible access to the dashboard
 
-## 7.1 Functional Requirements
+|   |   |
+|---|---|
+| **Description** | It should be possible, that the dashboard is visible on the screen for the user. It has to be programmed the User interface for the dashboard and also a suitable backend. |
+| **Acceptance Points** | - User can see the dashboard on the screen <br> - Information about the assets appear in real-time |
+| **Related Use Case** | Use Case 1 |
+| **Originator** | Customer |
 
-### **FREQ1/Possible access to the dashboard/**
+---
 
-**Description:** It should be possible, that the dashboard is visible on the screen for the user. It has to be programmed the User interface for the dashboard and also a suitable backend. 
+### FREQ2: Operations on the dashboards are possible
 
-**Acceptance Points:**
+|   |   |
+|---|---|
+| **Description** | Adding and Deleting Dashboards have to be possible for the use. It is only necessary to develop the User Interface and the backend. |
+| **Acceptance Points** | - User can add dashboard with a "plus-button" <br> - dashboard is only added, when the user gives the dashboard a name. <br> - User can delete a dashboard, with clicking on it and push the "delete-button" |
+| **Related Use Case** | Use Case 2 |
+| **Originator** | Customer |
 
-- User can see the dashboard on the screen
+---
 
-- Information about the assets appear in real-time
+### FREQ3: Components do their functions
 
+|   |   |
+|---|---|
+| **Description** | It should be clear, which functions the UI-Components have. UI-Components have to be adapted to the View, in which the user is. The UI-Components have to described in a Pop-up, which the User sees, when he hovers on the affected component. |
+| **Acceptance Points** | - Every Component is described <br> - Pop-ups with description appear, when user hovers over them <br> - Every pop-up has the same design for uniqueness |
+| **Related Use Case** | Use case 3 |
+| **Originator** | Customer |
 
-**Related Use Case:** Use Case 1
+---
 
-**Originator:** Customer
+### FREQ4: Changing language is possible
 
+|   |   |
+|---|---|
+| **Description** | The User should have possibility to use the application in other languages. Two languages have to be available for the User. |
+| **Acceptance Points** | - Whole application can be translated in English <br> - Whole application can be translated to German |
+| **Related Use Case** | Use Case 4 |
+| **Originator** | Customer |
 
-### **FREQ2/Operations on the dashboards are possible/**
+---
 
-**Description:** Adding and Deleting Dashboards have to be possible for the use. It is only necessary to develop the User Interface and the backend.
+### FREQ5: Clear Error Detection
 
-**Acceptance Points:**
+|   |   |
+|---|---|
+| **Description** | It should be clear for the user, why a process couldn`t start; the user should get a clear error description. The descriptions should appear after a while for the comfortability of the users. |
+| **Acceptance Points** | - Error messages are described clearly <br> - Error messages disappear after 5 seconds |
+| **Related Use Case** | Use Case 5 |
+| **Originator** | Customer |
 
-- User can add dashboard with a "plus-button"
-- dashboard is only added, when the user gives the dashboard a name.
-- User can delete a dashboard, with clicking on it and push the "delete-button"
+---
 
-**Related Use Case:** Use Case 2
+### FREQ6: AAS-Access via URL
 
-**Originator:** Customer
+|   |   |
+|---|---|
+| **Description** | The user should be able to access a certain AAS object by putting the URL into the search bar in the "View" section. The AAS object gets displayed on the webpage. |
+| **Acceptance Points** | - The search bar in the "View" section allows URL input <br> - The found AAS gets displayed immediately |
+| **Related Use Case** | Use Case 6 |
+| **Originator** | Customer |
 
+---
 
-### **FREQ3/Components do their functions/**
+### FREQ7: Display Asset information
 
-**Description:** It should be clear, which functions the UI-Components have. UI-Components have to be adapted to the View, in which the user is. The UI-Components have to described in a Pop-up, which the User sees, when he hovers on the affected component.
+|   |   |
+|---|---|
+| **Description** | When the user inspects an AAS the relevant information such as name, id etc. gets displayed in a clear overview next to the components picture. |
+| **Acceptance Points** | - Shows big picture of AAS <br> - Displays information next to the picture in a table |
+| **Related Use Case** | Use Case 7 |
+| **Originator** | Customer |
 
-**Acceptance Points:** 
+---
 
-- Every Component is described
-- Pop-ups with description appear, when user hovers over them
-- Every pop-up has the same design for uniqueness
+### FREQ8: Parallel Selection of Assets
 
-**Related Use Case:** Use case 3
+|   |   |
+|---|---|
+| **Description** | By selecting several AAS via the checkbox, the user can view all selected AAS in the "View" section. |
+| **Acceptance Points** | - "View" section displays several AAS objects listed in a table |
+| **Related Use Case** | Use Case 8 |
+| **Originator** | Customer |
 
-**Originator:** Customer
+---
 
+### FREQ9: Sort and Filter function
 
-### **FREQ4/Changing language is possible/**
+|   |   |
+|---|---|
+| **Description** | The user can put other attributes related to an AAS object into the search bar to find an object. |
+| **Acceptance Points** | - Filters check all received attributes of an AAS, not only name and ID <br> - Fitting AAS get displayed |
+| **Related Use Case** | Use Case 9 |
+| **Originator** | Customer |
 
-**Description:** The User should have possibility to use the application in other languages. Two languages have to be available for the User.
+---
 
-**Acceptance Points:**
+### FREQ10: Download function
 
-- Whole application can be translated in English
+|   |   |
+|---|---|
+| **Description** | AAS objects can be downloaded in XML or JSON format |
+| **Acceptance Points** | - Download button with format selection <br> - Download button inactive if no AAS is selected, active if one or more AAS are selected |
+| **Related Use Case** | Use Case 10 |
+| **Originator** | Customer |
 
-- Whole application can be translated to German
+---
 
-**Related Use Case:** Use Case 4
+### FREQ11: Support of the Plate Generator according to IEC 63365
 
-**Originator:** Customer
+|   |   |
+|---|---|
+| **Description** |  |
+| **Acceptance Points** |  |
+| **Related Use Case** |  |
+| **Originator** | Customer |
 
+---
 
-### **FREQ5/Clear Error Detection/**
+### FREQ12: Switch function between very detailed mode and less detailed mode (expert and light mode)
 
-**Description:**  It should be clear for the user, why a process couldn`t start; the user should get a clear error description. The descriptions should appear after a while for the comfortability of the users.
+|   |   |
+|---|---|
+| **Description** | The User can change the viewed information in the "View" section. "Light" mode automatically displays most relevant information (name, ID). "Expert" mode displays all available information. |
+| **Acceptance Points** | - Switch button to change between "Expert" and "Light" mode. <br> - Selected mode influences displayed information |
+| **Related Use Case** | Use Case 12 |
+| **Originator** | Customer |
 
-**Acceptance Points:**
+---
 
-- Error messages are described clearly
+### FREQ13: Adapted window-size for asset information
 
-- Error messages disappear after 5 seconds
+|   |   |
+|---|---|
+| **Description** | The webpage is responsive to the screen size of a device. |
+| **Acceptance Points** | - Webpage components adapt to screen size <br> - PC and mobile display |
+| **Related Use Case** | Use Case 13 |
+| **Originator** | Customer |
 
-**Related Use Case:** Use Case 5
+---
 
-**Originator:** Customer
+### NFREQ1: Usability
 
+|   |   |
+|---|---|
+| **Description** | The user should be able to understand how to use the web application and its buttons within 2 minutes. |
+| **Acceptance Points** | - All buttons have a hover information <br> - All symbols used can not be misinterpreted <br> - A help button explains all functions available |
+| **Originator** | Customer |
 
-### **FREQ6/AAS-Access via URL/**
+---
 
-**Description:** The user should be able to access a certain AAS object by putting the URL into the search bar in the "View" section. The AAS object gets displayed on the webpage.
+### NFREQ2: Performance
 
-**Acceptance Points:**
+|   |   |
+|---|---|
+| **Description** | The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided. |
+| **Acceptance Points** | - Average response time not over 5 seconds |
+| **Originator** | Customer |
 
-- The search bar in the "View" section allows URL input
+---
 
-- The found AAS gets displayed immediately
+### NFREQ3: Availability
 
-**Related Use Case:** Use Case 6
+|   |   |
+|---|---|
+| **Description** | The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided. |
+| **Acceptance Points** | - Average response time not over 5 seconds |
+| **Originator** | Customer |
 
-**Originator:** Customer
+---
 
+### NFREQ4: Error Handling
 
-### **FREQ7/Display Asset information/**
+|   |   |
+|---|---|
+| **Description** | The system must provide comprehensive error handling and logging mechanisms to facilitate efficient troubleshooting and debugging. |
+| **Acceptance Points** | - The system logs all errors, warnings, and exceptions, including relevant information such as error messages, timestamps, and the context in which they occurred. <br> - Error handling is consistent throughout the system, adhering to established error codes and messages. <br> - Error messages are user-friendly and provide guidance or relevant information to assist users in resolving issues. <br> - The error handling mechanism must be integrated with system monitoring tools and should be capable of generating alerts for critical errors. <br> - The system must maintain error logs with a history of errors, enabling the identification of recurring issues or patterns. |
+| **Originator** | Customer |
 
-**Description:** When the user inspects an AAS the relevant information such as name, id etc. gets displayed in a clear overview next to the components picture.
+---
 
-**Acceptance Points:**
+### NFREQ5: Reliability
 
-- Shows big picture of AAS
+|   |   |
+|---|---|
+| **Description** | The provided information of an AAS must be correct. Accessing existing AAS via URL must be ensured. |
+| **Acceptance Points** | - Received information belongs to requested AAS / URL |
+| **Originator** | Customer |
 
-- Displays information next to the picture in a table
+---
 
-**Related Use Case:** User Case 7
+### NFREQ6: Documentation
 
-**Originator:** Customer
+|   |   |
+|---|---|
+| **Description** | Changes and new functions must be documented in the help section. |
+| **Acceptance Points** | - All new functions and changes are explained in the help section. Dates ensure when changes were made. |
+| **Originator** | Team |
 
 
-### **FREQ8/Parallel Selection of Assets/**
-
-**Description:** By selecting several AAS via the checkbox, the user can view all selected AAS in the "View" section.
-
-**Acceptance Points:** 
-
-- "View" section displays several AAS objects listed in a table
-
-
-**Related Use Case:** Use Case 8
-
-**Originator:** Customer
-
-
-### **FREQ9/Sort and Filter function/**
-
-**Description:** The user can put other attributes related to an AAS object into the search bar to find an object.
-
-**Acceptance Points:**
-
-- Filters check all received attributes of an AAS, not only name and ID
-
-- Fitting AAS get displayed
-
-**Related Use Case:** Use Case 9
-
-**Originator:** Customer
-
-
-### **FREQ10/Download function/**
-
-**Description:** AAS objects can be downloaded in XML or JSON format
-
-**Acceptance Points:**
-
-- Download button with format selection
-- Download button inactive if no AAS is selected, active if one or more AAS are selected
-
-**Related Use Case:** Use Cas 10
-
-**Originator:** Customer
-
-
-### **FREQ11/Support of the Plate Generator according to IEC 63365/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-
-### **FREQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
-
-**Description:** The User can change the viewed information in the "View" section. "Light" mode automatically displays most relevant information (name, ID). "Expert" mode displays all available information.
-
-**Acceptance Points:**
-
-- Switch button to change between "Expert" and "Light" mode.
-
-- Selected mode influences displayed information
-
-**Related Use Case:** Use Case 12
-
-**Originator:** Customer
-
-
-### **FREQ13/Adapted window-size for asset information/**
-
-**Description:** The webpage is responsive to the screen size of a device.
-
-**Acceptance Points:**
-
-- Webpage components adapt to screen size
-
-- PC and mobile display
-
-**Related Use Case:** Use Case 13
-
-**Originator:** Customer
-
-
-## 7.2 Non-Functional Requirements
-
-### **NFREQ1/Usability/**
-
-**Description:** The user should be able to undertsand how to use the webapplication and its buttons within 2 minutes
-
-**Acceptance Points:**
-
-- All buttons have a hover information
-
-- All symbols used can not be misinterpreted
-
-- A help button explains all functions available
-
-**Originator:** Customer
-
-### **NFREQ2/Performance/**
-
-**Description:** The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided.
-
-**Acceptance Points:** 
-
-- Average response time not over 5 seconds
-
-**Originator:** Customer
-
-
-### **NFREQ3/Availability/**
-
-**Description:** The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided.
-
-**Acceptance Points:** 
-
-- Average response time not over 5 seconds
-
-**Originator:** Customer
-
-### **NFREQ4/Error Handling/**
-
-**Description:** The system must provide comprehensive error handling and logging mechanisms to facilitate efficient troubleshooting and debugging.
-
-**Acceptance Points:** 
-
-- The system logs all errors, warnings, and exceptions, including relevant information such as error messages, timestamps, and the context in which they occurred.
-
-- Error handling is consistent throughout the system, adhering to established error codes and messages.
-
-- Error messages are user-friendly and provide guidance or relevant information to assist users in resolving issues.
-
-- The error handling mechanism must be integrated with system monitoring tools and should be capable of generating alerts for critical errors.
-
-- The system must maintain error logs with a history of errors, enabling the identification of recurring issues or patterns.
-
-**Originator:** Customer
-
-### **NFREQ5/Reliablity/**
-
-**Description:** The provided information of an AAS must be correct. Accessing existing AAS via URL must be ensured.
-
-**Acceptance Points:** 
-
-- Recived information belongs to requested AAS / URL
-
-**Originator:** Customer
-
-
-### **NFREQ6/Documentation/**
-
-**Description:** Changes and new functions must be documented in the help section.
-
-**Acceptance Points:** 
-
-- All new functions and changes are explained in the help section. Dates ensure when changes were made.
-
-**Originator:** Team
