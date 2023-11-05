@@ -23,13 +23,13 @@ The AASPortal is an Angular based WEB application. The UI is implemented with th
 ### 3.2 AAS-Server
 AASServer is a Node.js WEB application. The REST API provided by AASServer is realized with the WEB framework Express. For authentication the concept JSON Web Tokens is used. The implementation uses the module jsonwebtoken. The AASServer provides an OpenAPI-compliant REST API. To create the living documentation of the REST API the module swagger-ui-express is used. For the access to Asset Administration Shells in an OPC UA server the node-opcua framework is used.
 
-### 3.3 Product Perspective
+## 3.3 Product Perspective
 
-##  3.3.1 User Interface
+### 3.3.1 User Interface
 
-##  3.3.2 Hardware Interface
+### 3.3.2 Hardware Interface
 
-##  3.3.3 Software Interface
+### 3.3.3 Software Interface
 
 
 # 4. Architectural Concept
