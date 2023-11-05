@@ -256,7 +256,7 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 - Average response time not over 5 seconds
 
-**Originator:** Cutsomer
+**Originator:** Customer
 
 
 ### **NFREQ3/Availability/**
@@ -267,17 +267,25 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 - Average response time not over 5 seconds
 
-**Originator:** Cutsomer
+**Originator:** Customer
 
 ### **NFREQ4/Error Handling/**
 
-**Description:** The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided.
+**Description:** The system must provide comprehensive error handling and logging mechanisms to facilitate efficient troubleshooting and debugging.
 
 **Acceptance Points:** 
 
-- Average response time not over 5 seconds
+- The system logs all errors, warnings, and exceptions, including relevant information such as error messages, timestamps, and the context in which they occurred.
 
-**Originator:** Cutsomer
+- Error handling is consistent throughout the system, adhering to established error codes and messages.
+
+- Error messages are user-friendly and provide guidance or relevant information to assist users in resolving issues.
+
+- The error handling mechanism must be integrated with system monitoring tools and should be capable of generating alerts for critical errors.
+
+- The system must maintain error logs with a history of errors, enabling the identification of recurring issues or patterns.
+
+**Originator:** Customer
 
 ### **NFREQ5/Reliablity/**
 
@@ -287,7 +295,7 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 - Recived information belongs to requested AAS / URL
 
-**Originator:** Cutsomer
+**Originator:** Customer
 
 
 ### **NFREQ6/Documentation/**
