@@ -32,13 +32,13 @@ The execution layer contains the majority of the intricate business logic. It re
 The application is designed in a frontend-backend architecture. The frontend represents the presentation layer, while the backend represents the execution layer. They communicate via REST: the frontend sends HTTP requests to and receives matching HTTP responses from the backend.
 The frontend comprises a single module built on Angular and TypeScript. This module is accessible and operable through the user's web browser. Its primary responsibility is to showcase information and respond to user inputs. This is achieved by transmitting HTTP requests to the backend, which in turn provides the necessary data for display.
 
-The backend, on the other hand, serves as a straight forward server module that facilitates CRUD (Create, Read, Update, Delete) operations through HTTP requests initiated by the frontend.
+The backend, on the other hand, serves as a straight-forward server module that facilitates CRUD (Create, Read, Update, Delete) operations through HTTP requests initiated by the frontend.
 
 # 6. Analyse of the Problems
 
 
 
-# 7. Analyse of Exisiting Solutions
+# 7. Analyse of Existing Solutions
 
 ## 7.1 Functional Requirements
 
@@ -50,7 +50,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 - User can see the dashboard on the screen
 
-- Information about the assets appear in realtime
+- Information about the assets appear in real-time
 
 
 **Related Use Case:** Use Case 1
@@ -90,22 +90,22 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ4/Changing language is possible/**
 
-**Description:** The User should have possibility to use the application in other languages. Two languages have to be availbale for the User.
+**Description:** The User should have possibility to use the application in other languages. Two languages have to be available for the User.
 
 **Acceptance Points:**
 
-- Whole application can be translated in english
+- Whole application can be translated in English
 
-- Whole application can be translated to german
+- Whole application can be translated to German
 
 **Related Use Case:** Use Case 4
 
 **Originator:** Customer
 
 
-### **FREQ5/Clear Error Detction/**
+### **FREQ5/Clear Error Detection/**
 
-**Description:**  It should be clear for the user, why a process couldn`t start; the user should get a clear error description. The descriptions should appear after a while for teh comfortability of the users.
+**Description:**  It should be clear for the user, why a process couldn`t start; the user should get a clear error description. The descriptions should appear after a while for the comfortability of the users.
 
 **Acceptance Points:**
 
@@ -124,9 +124,9 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 **Acceptance Points:**
 
-- The serach bar in the "View" section allows URL input
+- The search bar in the "View" section allows URL input
 
-- The found AAS gets displayed imediantly
+- The found AAS gets displayed immediately
 
 **Related Use Case:** Use Case 6
 
@@ -135,7 +135,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ7/Display Asset information/**
 
-**Description:** When the user inspects an AAS the relevant information such as name, id etc. gets displayed in a clear overview next to the compnents picture.
+**Description:** When the user inspects an AAS the relevant information such as name, id etc. gets displayed in a clear overview next to the components picture.
 
 **Acceptance Points:**
 
@@ -150,11 +150,11 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ8/Parallel Selection of Assets/**
 
-**Description:** By selecting several AAS via the checkbox, the user can view all selceted AAS in the "View" section.
+**Description:** By selecting several AAS via the checkbox, the user can view all selected AAS in the "View" section.
 
 **Acceptance Points:** 
 
-- "View" section displayes several AAS objects listed in a table
+- "View" section displays several AAS objects listed in a table
 
 
 **Related Use Case:** Use Case 8
@@ -168,7 +168,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 **Acceptance Points:**
 
-- Filters check all received attributs of an AAS, not only name and ID
+- Filters check all received attributes of an AAS, not only name and ID
 
 - Fitting AAS get displayed
 
@@ -179,12 +179,12 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ10/Download function/**
 
-**Description:** AAS objects can be donwloaded in XML or JSON format
+**Description:** AAS objects can be downloaded in XML or JSON format
 
 **Acceptance Points:**
 
 - Download button with format selection
-- Download button deactive if no AAS is selected, active if one or more AAS are selected
+- Download button inactive if no AAS is selected, active if one or more AAS are selected
 
 **Related Use Case:** Use Cas 10
 
@@ -204,13 +204,13 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
 
-**Description:** The User can change the viewed information in the "View" section. "Light" mode automatically displays most relevant information (name, ID). "Expert" mode displayes all available infromation.
+**Description:** The User can change the viewed information in the "View" section. "Light" mode automatically displays most relevant information (name, ID). "Expert" mode displays all available information.
 
 **Acceptance Points:**
 
 - Switch button to change between "Expert" and "Light" mode.
 
-- Selected mode influences displaed infromation
+- Selected mode influences displayed information
 
 **Related Use Case:** Use Case 12
 
