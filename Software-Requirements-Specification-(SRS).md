@@ -254,6 +254,17 @@ The assets can only be filtered by their names.
 
 ---
 
+### FREQ14: Adapted window-size for asset information
+
+|   |   |
+|---|---|
+| **Description** | The webpage should allow requests and display for available AAS on the dashboard. |
+| **Acceptance Points** | - Parsing and organizing AAS data to construct a hierarchical representation of the BOM structure <br> - Displayed hierarchical structure of the BOM on the dashboard, showcasing the relationships between various AAS instances and their components  |
+| **Related Use Case** | Use Case 14 |
+| **Originator** | Customer |
+
+---
+
 ## 5.2 Non-functional Requirements
 
 ### NFREQ1: Usability
