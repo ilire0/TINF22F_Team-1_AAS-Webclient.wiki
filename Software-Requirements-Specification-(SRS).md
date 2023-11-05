@@ -11,19 +11,19 @@
 
 1. [Scope](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#2-scope)
 
-   - [System Overview](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#21-system-overview)
+   - [2.1 System Overview](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#21-system-overview)
 
 1. [Overall Description](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#3-overall-description)
 
-   - [AAS-Portal](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#3-overall-description)
+   - [3.1 AAS-Portal](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#3-overall-description)
 
-    - [AAS-Server](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#32-aas-server)
+    - [3.2 AAS-Server](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#32-aas-server)
   
-     - [Product Perspective](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#33-product-perspective)
+     - [3.3 Product Perspective](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#33-product-perspective)
 
-      - [Architectural Concept](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#34-architectural-concept)
+      - [3.4 Architectural Concept](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#34-architectural-concept)
       
-      - [System Design](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#35-system-design)
+      - [3.5 System Design](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#35-system-design)
 
 4. [Analyse of the problems](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#4-analyse-of-the-problems)
 
