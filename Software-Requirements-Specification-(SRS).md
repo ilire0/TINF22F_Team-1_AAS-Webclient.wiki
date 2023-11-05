@@ -30,7 +30,83 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ## 6.1 Functional Requirements
 
-### **REQ1/Possible access to the dashboard/**
+### **FREQ1/Possible access to the dashboard/**
+
+**Description:** It should be possible, that the dashboard is visible on the screen for the user. It has to be programmed the User interface for the dashboard and also a suitable backend. 
+
+**Acceptance Points:**
+
+- User can see the dashboard on the screen
+
+- Information about the assets appear in realtime
+
+
+**Related Use Case:** Use Case 1
+
+**Originator:** Customer
+
+
+### **FREQ2/Operations on the dashboards are possible/**
+
+**Description:** Adding and Deleting Dashboards have to be possible for the use. It is only necessary to develop the User Interface and the backend.
+
+**Acceptance Points:**
+
+- User can add dashboard with a "plus-button"
+- dashboard is only added, when the user gives the dashboard a name.
+- User can delete a dashboard, with clicking on it and push the "delete-button"
+
+**Related Use Case:** Use Case 2
+
+**Originator:** Customer
+
+
+### **FREQ3/Components do their functions/**
+
+**Description:** It should be clear, which functions the UI-Components have. UI-Components have to be adapted to the View, in which the user is. The UI-Components have to described in a Pop-up, which the User sees, when he hovers on the affected component.
+
+**Acceptance Points:** 
+
+- Every Component is described
+- Pop-ups with description appear, when user hovers over them
+- Every pop-up has the same design for uniqueness
+
+**Related Use Case:** Use case 3
+
+**Originator:** Customer
+
+
+### **FREQ4/Changing language is possible/**
+
+**Description:** The User should have possibility to use the application in other languages. Two languages have to be availbale for the User.
+
+**Acceptance Points:**
+
+- Whole application can be translated in english
+
+- Whole application can be translated to german
+
+**Related Use Case:** Use Case 4
+
+**Originator:** Customer
+
+
+### **FREQ5/Clear Error Detction/**
+
+**Description:**  It should be clear for the user, why a process couldn`t start; the user should get a clear error description. The descriptions should appear after a while for teh comfortability of the users.
+
+**Acceptance Points:**
+
+- Error messages are described clearly
+
+- Error messages appear after 5 seconds
+
+**Related Use Case:** Use Case 5
+
+**Originator:** Customer
+
+
+### **FREQ6/AAS-Access via URL/**
 
 **Description:** 
 
@@ -41,7 +117,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ2/Operations on the dashboards are possible/**
+### **FREQ7/Display Asset information/**
 
 **Description:** 
 
@@ -52,7 +128,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ3/Components do their functions/**
+### **FREQ8/Parallel Selection of Assets/**
 
 **Description:** 
 
@@ -63,7 +139,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ4/Changing language is possible/**
+### **FREQ9/Sort and Filter function/**
 
 **Description:** 
 
@@ -74,7 +150,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ5/Clear Error Detction/**
+### **FREQ10/Download function/**
 
 **Description:** 
 
@@ -85,7 +161,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ6/AAS-Access via URL/**
+### **FREQ11/Support of the Plate Generator according to IEC 63365/**
 
 **Description:** 
 
@@ -96,7 +172,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ7/Display Asset information/**
+### **FREQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
 
 **Description:** 
 
@@ -107,7 +183,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ8/Parallel Selection of Assets/**
+### **FREQ13/Adapted window-size for asset information/**
 
 **Description:** 
 
@@ -118,51 +194,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-### **REQ9/Sort and Filter function/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-
-### **REQ10/Download function/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-
-### **REQ11/Support of the Plate Generator according to IEC 63365/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-
-### **REQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-
-### **REQ13/Adapted window-size for asset information/**
+### **FREQ14/Login and Registration/**
 
 **Description:** 
 
@@ -175,3 +207,15 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 
 ## 6.2 Non-Functional Requirements
+
+### **NFREQ1/Usability/**
+
+### **NFREQ2/Performance/**
+
+### **NFREQ3/Availability/**
+
+### **NFREQ4/Error Handling/**
+
+### **NFREQ5/Data Privacy/**
+
+### **NFREQ6/Documentation/**
