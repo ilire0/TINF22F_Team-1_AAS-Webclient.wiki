@@ -56,7 +56,7 @@ The Call per URL is not possible, because there is no Server-Connection to the s
 
 **5. Unappropriated window size**
 
-The application doesen`t change its formatation, when it the window becomes smaller, so that the important information can`t be seen for the user.
+The application doesent change its formatation, when it the window becomes smaller, so that the important information can`t be seen for the user.
 
 **6. Parallel Selection is not possible**
 
