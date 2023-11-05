@@ -36,6 +36,39 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 # 6. Analyse of the Problems
 
+Following Problems were found:
+
+**1.No Dashboard and no operations are possible**
+
+The Application shows some operation possibilities (adding and deleting dashboards) but there are no dashboards on the user screen.
+
+**2. Mixed Languages**
+
+The application translates itself incompleted.
+
+**3. Descriptions are not clear, no clear error descriptions.**
+
+The components of the application are not user-frienldy and not well described.
+
+**4. AAS-Call per URL-Call not possible**
+
+The Call per URL is not possible, because there is no Server-Connection to the selected assets. Thus The application can`t show the assets.
+
+**5. Unappropriated window size**
+
+The application doesen`t change its formatation, when it the window becomes smaller, so that the important information can`t be seen for the user.
+
+**6. Parallel Selection is not possible**
+
+The assets can`t be selected parallel, only a single asset can be selected by a checkbox, which takes too much time for the user.
+
+**7.Downloading not possible**
+
+The assets can`t be downloaded in variable formatations.
+
+**8. Lack of Sorting and Filtering possibilities**
+
+The assets can only be filtered by their names. 
 
 
 # 7. Analyse of Existing Solutions
