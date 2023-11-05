@@ -34,8 +34,28 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 **REQ2/Operations on the dashboards are possible/**
 
-**REQ3/Changing language is possible/**
+**REQ3/Components do their functions/**
 
-**REQ4/
+**REQ4/Changing language is possible/**
+
+**REQ5/Clear Error Detction/**
+
+**REQ6/AAS-Access via URL/**
+
+**REQ7/Display Asset information/**
+
+**REQ8/Parallel Selection of Assets/**
+
+**REQ9/Sort and Filter function/**
+
+**REQ10/Download function/**
+
+**REQ11/Support of the Plate Generator according to IEC 63365/**
+
+**REQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
+
+**REQ13/Adapted window-size for asset information/**
+
+
 
 ## 6.2 Non-Functional Requirements
