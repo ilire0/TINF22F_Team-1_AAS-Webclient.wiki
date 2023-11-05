@@ -227,7 +227,7 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 - PC and mobile display
 
-**Related Use Case:** Use Cas 13
+**Related Use Case:** Use Case 13
 
 **Originator:** Customer
 
