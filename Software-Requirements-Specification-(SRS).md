@@ -236,12 +236,66 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 ### **NFREQ1/Usability/**
 
+**Description:** The user should be able to undertsand how to use the webapplication and its buttons within 2 minutes
+
+**Acceptance Points:**
+
+- All buttons have a hover information
+
+- All symbols used can not be misinterpreted
+
+- A help button explains all functions available
+
+**Originator:** Customer
+
 ### **NFREQ2/Performance/**
+
+**Description:** The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided.
+
+**Acceptance Points:** 
+
+- Average response time not over 5 seconds
+
+**Originator:** Cutsomer
+
 
 ### **NFREQ3/Availability/**
 
+**Description:** The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided.
+
+**Acceptance Points:** 
+
+- Average response time not over 5 seconds
+
+**Originator:** Cutsomer
+
 ### **NFREQ4/Error Handling/**
 
-### **NFREQ5/Data Privacy/**
+**Description:** The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided.
+
+**Acceptance Points:** 
+
+- Average response time not over 5 seconds
+
+**Originator:** Cutsomer
+
+### **NFREQ5/Reliablity/**
+
+**Description:** The provided information of an AAS must be correct. Accessing existing AAS via URL must be ensured.
+
+**Acceptance Points:** 
+
+- Recived information belongs to requested AAS / URL
+
+**Originator:** Cutsomer
+
 
 ### **NFREQ6/Documentation/**
+
+**Description:** Changes and new functions must be documented in the help section.
+
+**Acceptance Points:** 
+
+- All new functions and changes are explained in the help section. Dates ensure when changes were made.
+
+**Originator:** Team
