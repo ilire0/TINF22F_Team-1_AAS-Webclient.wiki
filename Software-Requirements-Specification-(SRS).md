@@ -1,5 +1,10 @@
 # Changelog
 
+| Version |    Date    |    Author    | Comment |
+| ------- | ---------  | -----------  | ------- |
+|   1.0   | 04.11.23   | Lara Lorke  | first one      |
+|   1.1   | 05.11.23   | Lara Lorke  | last for this semester      |
+
 # Table of contents
 
 # 1. Introduction
@@ -179,7 +184,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Acceptance Points:**
 
 - Download button with format selection
-- Download button deactive if no AAS is selected, active if one or more AAS is selected
+- Download button deactive if no AAS is selected, active if one or more AAS are selected
 
 **Related Use Case:** Use Cas 10
 
