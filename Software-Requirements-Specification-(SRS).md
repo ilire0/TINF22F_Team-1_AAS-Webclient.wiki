@@ -63,7 +63,7 @@ The frontend comprises a single module built on Angular and TypeScript. This mod
 
 The backend, on the other hand, serves as a straight-forward server module that facilitates CRUD (Create, Read, Update, Delete) operations through HTTP requests initiated by the frontend.
 
-# 6. Analyse of the Problems
+# 4. Analyse of the Problems
 
 Following Problems were found:
 
@@ -99,6 +99,9 @@ The assets can`t be downloaded in variable formatations.
 
 The assets can only be filtered by their names. 
 
+# 5. Requirements
+
+## 5.1 Functional Requirements
 
 ### FREQ1: Possible access to the dashboard
 
@@ -242,6 +245,8 @@ The assets can only be filtered by their names.
 | **Originator** | Customer |
 
 ---
+
+## 5.2 Non-functional Requirements
 
 ### NFREQ1: Usability
 
