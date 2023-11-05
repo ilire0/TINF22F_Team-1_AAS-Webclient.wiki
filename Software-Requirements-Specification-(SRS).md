@@ -1,6 +1,6 @@
 # Changelog
 # Table of contents
-# Introduction
+# 1. Introduction
 The purpose of this document is to provide a detailed description of the software architecture for the AAS-Webclient.
 # Scope
 # 2. System Overview
@@ -21,9 +21,17 @@ The presentation layer comprises the graphical user interface, responsible for m
 The execution layer contains the majority of the intricate business logic. It receives requests from the presentation layer and responds with the requested data.
 
 # 5. System Design
-The application is design in a frontend-backend architecture. The frontend represents the presentation layer, while the backend represents the execution layer. They communicate via REST: the frontend sends HTTP requests to and receives matching HTTP responses from the backend.
+The application is designed in a frontend-backend architecture. The frontend represents the presentation layer, while the backend represents the execution layer. They communicate via REST: the frontend sends HTTP requests to and receives matching HTTP responses from the backend.
 The frontend comprises a single module built on Angular and TypeScript. This module is accessible and operable through the user's web browser. Its primary responsibility is to showcase information and respond to user inputs. This is achieved by transmitting HTTP requests to the backend, which in turn provides the necessary data for display.
 
-The backend, on the other hand, serves as a straightforward server module that facilitates CRUD (Create, Read, Update, Delete) operations through HTTP requests initiated by the frontend.
+The backend, on the other hand, serves as a straight forward server module that facilitates CRUD (Create, Read, Update, Delete) operations through HTTP requests initiated by the frontend.
 
-# Analyse of Exisitng Solutions
+# 6. Analyse of Exisiting Solutions
+
+## 6.1 Functional Requirements
+
+**REQ1/Dashboard**
+**REQ2/Dashboard Operations/**
+**REQ3/
+
+## 6.2 Non-Functional Requirements
