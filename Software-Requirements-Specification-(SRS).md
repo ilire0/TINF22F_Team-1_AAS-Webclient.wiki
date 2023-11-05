@@ -273,3 +273,14 @@ The assets can only be filtered by their names.
 | **Originator** | Team |
 
 
+
+### NFREQ7: Testing
+
+|   |   |
+|---|---|
+| **Description** | Each Fulfilled Requirement needs to ne tested. |
+| **Acceptance Points** | - Testing Protocols are complete.|
+| **Originator** | Team |
+
+
+
