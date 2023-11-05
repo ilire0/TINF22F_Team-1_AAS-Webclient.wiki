@@ -254,7 +254,7 @@ The assets can only be filtered by their names.
 
 ---
 
-### FREQ14: Adapted window-size for asset information
+### FREQ14: Support of "Hierarchical Structures enabling Bills of Material"
 
 |   |   |
 |---|---|
