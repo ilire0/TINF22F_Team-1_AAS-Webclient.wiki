@@ -2,8 +2,8 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Lara Lorke  | first one      |
-|   1.1   | 05.11.23   | Lara Lorke  | last for this semester      |
+|   1.0   | 04.11.23   | Lara Lorke  | First Try      |
+|   1.1   | 05.11.23   | Lara Lorke  | Second Try     |
 
 # Table of contents
 
@@ -230,18 +230,6 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Related Use Case:** Use Cas 13
 
 **Originator:** Customer
-
-
-### **FREQ14/Login and Registration/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
 
 
 ## 7.2 Non-Functional Requirements
