@@ -25,6 +25,14 @@
       
       - [System Design](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#35-system-design)
 
+4. [Analyse of the problems](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#4-analyse-of-the-problems)
+
+5. [Requirements]()
+ 
+  - [5.1 Functional Requirements]()
+
+   - [5.2 Non-Functional Requirements]()
+
 
 # 1. Introduction
 The purpose of this document is to provide a detailed description of the software architecture for the AAS-Webclient.
