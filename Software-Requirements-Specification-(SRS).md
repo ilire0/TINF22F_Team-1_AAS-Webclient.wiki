@@ -11,13 +11,14 @@
 
 # 1. Introduction
 The purpose of this document is to provide a detailed description of the software architecture for the AAS-Webclient.
-# Scope
 
-# 2. System Overview
+# 2. Scope 
+
+# 2.1 System Overview
 
 The system provides the user with a graphical user interface with the possibility of sorting products and filtering them by properties. There is a possibility that the user can include his own products by adding his own server.
 
-## 3. Overall Description
+# 3. Overall Description
 
 ### 3.1 AAS-Portal
 The AASPortal is an Angular based WEB application. The UI is implemented with the Bootstrap 5 frontend toolkit in conjunction with Bootstrap widgets (ng-bootstrap). For managing the global and local state of the application the NgRx framework is used.
@@ -34,12 +35,12 @@ AASServer is a Node.js WEB application. The REST API provided by AASServer is re
 ### 3.3.3 Software Interface
 
 
-# 4. Architectural Concept
+## 3.4 Architectural Concept
 The application is divided into two layers: the presentation layer and the execution layer.
 The presentation layer comprises the graphical user interface, responsible for managing user interaction. It presents information to the user using data received from the execution layer and forwards requested changes to it.
 The execution layer contains the majority of the intricate business logic. It receives requests from the presentation layer and responds with the requested data.
 
-# 5. System Design
+## 3.5 System Design
 The application is designed in a frontend-backend architecture. The frontend represents the presentation layer, while the backend represents the execution layer. They communicate via REST: the frontend sends HTTP requests to and receives matching HTTP responses from the backend.
 The frontend comprises a single module built on Angular and TypeScript. This module is accessible and operable through the user's web browser. Its primary responsibility is to showcase information and respond to user inputs. This is achieved by transmitting HTTP requests to the backend, which in turn provides the necessary data for display.
 
