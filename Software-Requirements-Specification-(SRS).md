@@ -19,7 +19,11 @@
 
     - [AAS-Server](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#32-aas-server)
   
-     - [Product Perspective]()
+     - [Product Perspective](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#33-product-perspective)
+
+      - [Architectural Concept]()
+      
+       - [System Design]()
 
 # 1. Introduction
 The purpose of this document is to provide a detailed description of the software architecture for the AAS-Webclient.
