@@ -40,28 +40,8 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 **Originator:** Customer
 
-**REQ2/Operations on the dashboards are possible/**
 
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-**REQ3/Components do their functions/**
-
-**Description:** 
-
-**Acceptance Points:**
-
-**Related Use Case:**
-
-**Originator:** Customer
-
-
-**REQ4/Changing language is possible/**
+### **REQ2/Operations on the dashboards are possible/**
 
 **Description:** 
 
@@ -72,7 +52,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ5/Clear Error Detction/**
+### **REQ3/Components do their functions/**
 
 **Description:** 
 
@@ -83,7 +63,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ6/AAS-Access via URL/**
+### **REQ4/Changing language is possible/**
 
 **Description:** 
 
@@ -94,7 +74,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ7/Display Asset information/**
+### **REQ5/Clear Error Detction/**
 
 **Description:** 
 
@@ -105,7 +85,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ8/Parallel Selection of Assets/**
+### **REQ6/AAS-Access via URL/**
 
 **Description:** 
 
@@ -116,7 +96,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ9/Sort and Filter function/**
+### **REQ7/Display Asset information/**
 
 **Description:** 
 
@@ -127,7 +107,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ10/Download function/**
+### **REQ8/Parallel Selection of Assets/**
 
 **Description:** 
 
@@ -138,7 +118,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ11/Support of the Plate Generator according to IEC 63365/**
+### **REQ9/Sort and Filter function/**
 
 **Description:** 
 
@@ -149,7 +129,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
+### **REQ10/Download function/**
 
 **Description:** 
 
@@ -160,7 +140,29 @@ The backend, on the other hand, serves as a straight forward server module that 
 **Originator:** Customer
 
 
-**REQ13/Adapted window-size for asset information/**
+### **REQ11/Support of the Plate Generator according to IEC 63365/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
+### **REQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
+
+**Description:** 
+
+**Acceptance Points:**
+
+**Related Use Case:**
+
+**Originator:** Customer
+
+
+### **REQ13/Adapted window-size for asset information/**
 
 **Description:** 
 
