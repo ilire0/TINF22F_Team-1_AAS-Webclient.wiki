@@ -38,7 +38,7 @@ The backend, on the other hand, serves as a straight-forward server module that 
 
 Following Problems were found:
 
-**1.No Dashboard and no operations are possible**
+**1. No Dashboard and no operations are possible**
 
 The Application shows some operation possibilities (adding and deleting dashboards) but there are no dashboards on the user screen.
 
