@@ -106,7 +106,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 - Error messages are described clearly
 
-- Error messages appear after 5 seconds
+- Error messages disappear after 5 seconds
 
 **Related Use Case:** Use Case 5
 
@@ -115,55 +115,73 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ6/AAS-Access via URL/**
 
-**Description:** 
+**Description:** The user should be able to access a certain AAS object by putting the URL into the search bar in the "View" section. The AAS object gets displayed on the webpage.
 
 **Acceptance Points:**
 
-**Related Use Case:**
+- The serach bar in the "View" section allows URL input
+
+- The found AAS gets displayed imediantly
+
+**Related Use Case:** Use Case 6
 
 **Originator:** Customer
 
 
 ### **FREQ7/Display Asset information/**
 
-**Description:** 
+**Description:** When the user inspects an AAS the relevant information such as name, id etc. gets displayed in a clear overview next to the compnents picture.
 
 **Acceptance Points:**
 
-**Related Use Case:**
+- Shows big picture of AAS
+
+- Displays information next to the picture in a table
+
+**Related Use Case:** User Case 7
 
 **Originator:** Customer
 
 
 ### **FREQ8/Parallel Selection of Assets/**
 
-**Description:** 
+**Description:** By selecting several AAS via the checkbox, the user can view all selceted AAS in the "View" section.
 
-**Acceptance Points:**
+**Acceptance Points:** 
 
-**Related Use Case:**
+- "View" section displayes several AAS objects listed in a table
+
+
+**Related Use Case:** Use Case 8
 
 **Originator:** Customer
 
 
 ### **FREQ9/Sort and Filter function/**
 
-**Description:** 
+**Description:** The user can put other attributes related to an AAS object into the search bar to find an object.
 
 **Acceptance Points:**
 
-**Related Use Case:**
+- Filters check all received attributs of an AAS, not only name and ID
+
+- Fitting AAS get displayed
+
+**Related Use Case:** Use Case 9
 
 **Originator:** Customer
 
 
 ### **FREQ10/Download function/**
 
-**Description:** 
+**Description:** AAS objects can be donwloaded in XML or JSON format
 
 **Acceptance Points:**
 
-**Related Use Case:**
+- Download button with format selection
+- Download button deactive if no AAS is selected, active if one or more AAS is selected
+
+**Related Use Case:** Use Cas 10
 
 **Originator:** Customer
 
@@ -181,22 +199,30 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ### **FREQ12/Switch function between very detailed mode and less detailed mode (expert an light mode)/**
 
-**Description:** 
+**Description:** The User can change the viewed information in the "View" section. "Light" mode automatically displays most relevant information (name, ID). "Expert" mode displayes all available infromation.
 
 **Acceptance Points:**
 
-**Related Use Case:**
+- Switch button to change between "Expert" and "Light" mode.
+
+- Selected mode influences displaed infromation
+
+**Related Use Case:** Use Case 12
 
 **Originator:** Customer
 
 
 ### **FREQ13/Adapted window-size for asset information/**
 
-**Description:** 
+**Description:** The webpage is responsive to the screen size of a device.
 
 **Acceptance Points:**
 
-**Related Use Case:**
+- Webpage components adapt to screen size
+
+- PC and mobile display
+
+**Related Use Case:** Use Cas 13
 
 **Originator:** Customer
 
