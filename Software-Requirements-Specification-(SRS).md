@@ -11,6 +11,8 @@
 
 1. [Scope](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#2-scope)
 
+   - [System Overview](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#21-system-overview)
+
 # 1. Introduction
 The purpose of this document is to provide a detailed description of the software architecture for the AAS-Webclient.
 
