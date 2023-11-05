@@ -30,10 +30,12 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 ## 6.1 Functional Requirements
 
-**REQ1/Dashboard/**
+**REQ1/Possible access to the dashboard/**
 
-**REQ2/Dashboard Operations/**
+**REQ2/Operations on the dashboards are possible/**
 
-**REQ3/
+**REQ3/Changing language is possible/**
+
+**REQ4/
 
 ## 6.2 Non-Functional Requirements
