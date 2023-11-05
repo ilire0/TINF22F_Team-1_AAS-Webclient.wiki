@@ -27,7 +27,7 @@
 
 4. [Analyse of the problems](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#4-analyse-of-the-problems)
 
-5. [Requirements]()
+5. [Requirements](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#5-requirements)
  
   - [5.1 Functional Requirements]()
 
