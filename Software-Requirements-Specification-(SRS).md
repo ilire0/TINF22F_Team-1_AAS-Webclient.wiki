@@ -31,7 +31,7 @@
  
    - [5.1 Functional Requirements]https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#51-functional-requirements()
 
-    - [5.2 Non-Functional Requirements](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#52-non-functional-requirements)
+   - [5.2 Non-Functional Requirements](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#52-non-functional-requirements)
 
 
 # 1. Introduction
