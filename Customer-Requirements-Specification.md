@@ -187,35 +187,35 @@ Following Use Cases are defined for the Improvements:
 | The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
 
 
-# Requirements (goals)
+# Goals
 
 Here are the listed requirements of the goals:
 
-**REQ1/ Get AAS by URL-Call/** 
+**G1/ Get AAS by URL-Call/** 
 
 The user can call and get an asset by its URL.
 
-**REQ2/ Display Assets/** 
+**G2/ Display Assets/** 
 
 The assets should be displayed clearly.
 
-**REQ3/ Nameplate-Generator/**
+**G3/ Nameplate-Generator/**
 
 The QR-Code has to involve the correct product data and it should be possible to scan it.
 
-**REQ4/ Mode Managing/**
+**G4/ Mode Managing/**
 
 The user sees all information of the asset in the expert mode. In the light mode, the user only sees the relevant information.
 
-**REQ5/Documentation/**
+**G5/Documentation/**
 
 It should exist a clear documenattion with mkDOcS.
 
-**REQ6/Host-System/**
+**G6/Host-System/**
 
 The application should be tested against a diverse AAS server infrastructure.
 
-**REQ7/Testing aganst adiverse AAS Server Infrastructure/**
+**G7/Testing aganst adiverse AAS Server Infrastructure/**
 
 The application should be set up in a user-friendly manner on the host system.
 
