@@ -186,6 +186,14 @@ Following Use Cases are defined for the Improvements:
 | The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
 
 
+### <Use Case 14> Dashboard hierarchical structures enabling bills of material
+
+
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+|--------------------|----------------|--------------|-------------------------|---------------|---------------|
+| The webpage sould allow requests and display for available AAS on the dashboard | The application itself. | Server Connections | All requested Servers are listed | Every-end User of the Application. | Writing in a textfield |
+
+
 # Goals
 
 Here are the listed requirements of the goals:
