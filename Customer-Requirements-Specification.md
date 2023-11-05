@@ -229,6 +229,6 @@ The Application is User friendly and has a comfort Design.
 
 The Application is adaptive in its formation.
 
-**Browsing**
+**Reliablity**
 
-The Web page should work on every Browser.
+The Web page should do, what it should do.
