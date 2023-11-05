@@ -23,7 +23,7 @@
 
       - [Architectural Concept](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#34-architectural-concept)
       
-       - [System Design](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#35-system-design)
+      - [System Design](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/wiki/Software-Requirements-Specification-(SRS)#35-system-design)
 
 
 # 1. Introduction
