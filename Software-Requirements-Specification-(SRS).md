@@ -1,8 +1,11 @@
 # Changelog
+
 # Table of contents
+
 # 1. Introduction
 The purpose of this document is to provide a detailed description of the software architecture for the AAS-Webclient.
 # Scope
+
 # 2. System Overview
 
 The system provides the user with a graphical user interface with the possibility of sorting products and filtering them by properties. There is a possibility that the user can include his own products by adding his own server.
@@ -26,9 +29,13 @@ The frontend comprises a single module built on Angular and TypeScript. This mod
 
 The backend, on the other hand, serves as a straight forward server module that facilitates CRUD (Create, Read, Update, Delete) operations through HTTP requests initiated by the frontend.
 
-# 6. Analyse of Exisiting Solutions
+# 6. Analyse of the Problems
 
-## 6.1 Functional Requirements
+
+
+# 7. Analyse of Exisiting Solutions
+
+## 7.1 Functional Requirements
 
 ### **FREQ1/Possible access to the dashboard/**
 
@@ -206,7 +213,7 @@ The backend, on the other hand, serves as a straight forward server module that 
 
 
 
-## 6.2 Non-Functional Requirements
+## 7.2 Non-Functional Requirements
 
 ### **NFREQ1/Usability/**
 
