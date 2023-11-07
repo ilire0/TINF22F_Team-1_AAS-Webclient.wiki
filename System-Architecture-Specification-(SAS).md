@@ -62,8 +62,6 @@ The AAS Webclient Software Enhancement Project comprises two key components:
 
 The AAS Portal serves as the user interface (UI) and has been redesigned for a more modern and user-friendly experience. It emphasizes intuitive navigation and responsiveness.
 
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/a360f46b-d37f-4c71-89f3-1b3f8b9aeddc)
-
 ## 5.2. AAS Server (Data Provider)
 
 The AAS Server is responsible for data management, security, and scalability. It ensures reliable and secure data delivery to the AAS Portal, adapting to changing data demands.
@@ -111,10 +109,5 @@ The error messages encourage users to provide feedback or report the error to th
 
 ### 7.8 Monitoring and Continuous Improvement
 The centralized error logging also serves as a source of data for monitoring the software's stability and identifying areas that require improvement. The development team reviews and addresses errors systematically.
-
-# 8. Integration Points
-
-    Identify external systems or APIs that the AAS Webclient interacts with.
-    Explain how these integrations are managed.
 
 
