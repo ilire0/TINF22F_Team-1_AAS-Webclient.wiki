@@ -2,8 +2,8 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Lara Lorke  | First Try      |
-|   1.1   | 05.11.23   | Lara Lorke  | Second Try     |
+|   1.0   | 04.11.23   | Lara Lorke, Armin Taktar  | First Try      |
+|   1.1   | 05.11.23   | Lara Lorke, Armin Taktar  | Second Try     |
 
 # Table of contents
 
