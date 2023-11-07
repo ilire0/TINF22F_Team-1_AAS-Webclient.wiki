@@ -1,5 +1,13 @@
 # Changelog
 
+
+| Version |    Date    |    Author    | Comment |
+| ------- | ---------  | -----------  | ------- |
+|   1.0   | 04.11.23   | Armin Taktar  |       |
+|   1.1   | 05.11.23   | Armin Taktar  |     |
+|   1.2   | 07.11.23   | Armin Taktar  |     |
+
+
 # Table of contents
 
 # 1. Introduction
@@ -78,6 +86,8 @@ The AAS Webclient Software Enhancement Project employs a range of technologies a
    - CSS: Styling and layout design for the AAS Portal's user interface.
    - HTML: Markup language used to structure the content of web pages.
    - Docker: Containerization technology for streamlining deployment and managing dependencies.
+   - Angular: The Angular framework is used for building the user interface (UI) of the AAS Portal. It provides a robust structure for creating dynamic, single-page applications, ensuring a smooth and responsive user experience.
+
 
     Specify the technologies and frameworks used in the project.
     Mention programming languages, libraries, and tools.
