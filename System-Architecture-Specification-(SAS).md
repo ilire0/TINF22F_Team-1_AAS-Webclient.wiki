@@ -148,7 +148,7 @@ HS256 (HMAC with SHA-256) involves a combination of a hashing function and one (
 
 RS256 (RSA Signature with SHA-256) is an asymmetric algorithm, and it uses a public/private key pair: the identity provider has a private (secret) key used to generate the signature, and the consumer of the JWT gets a public key to validate the signature.
 
-#9. Endpoints
+# 9. Endpoints
 
 An endpoint is an URL and a unique name to an AAS container. An AAS container can be:
 
