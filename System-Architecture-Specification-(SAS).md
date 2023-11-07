@@ -64,11 +64,21 @@ The patterns and styles follow the Frauenhofer company rules. T
 
 # 5. Key Components
 
-The AAS Webclient Software Enhancement Project comprises two key components:
+AASPortal is a mono-repository project. It is implemented using the npm workspaces concept. The project consists of four workspaces:
+
+    aas-portal: The browser app of AASPortal.
+
+    aas-server: The Node.js server app of AASPortal.
+
+    aas-lib: UI components and services in an Angular library.
+
+    common: Types and functions used by aas-portal and aas-server.
+
+This project focuses on the improvment of two key components:
 
 ## 5.1. AAS Portal (User Interface)
 
-The AAS Portal serves as the user interface (UI) and has been redesigned for a more modern and user-friendly experience. It emphasizes intuitive navigation and responsiveness.
+The AAS Portal serves as the user interface (UI) and will be redesigned for a more modern and user-friendly experience. It will emphasizes intuitive navigation and responsiveness.
 
 ## 5.2. AAS Server (Data Provider)
 
@@ -120,4 +130,41 @@ The error messages encourage users to provide feedback or report the error to th
 ### 7.8 Monitoring and Continuous Improvement
 The centralized error logging also serves as a source of data for monitoring the software's stability and identifying areas that require improvement. The development team reviews and addresses errors systematically.
 
+# 8. Authorization and Security
 
+## 8.1 Authentication with Json Web Tokens
+
+AASPortal uses JSON web tokens for authorization. Environment variables can be used to choose between HS256 or RS256 encryption. The expiration date of a token can also be defined via an environment variable.
+
+The value is to be entered in seconds. By default, a token is valid for one week.
+HS256 Encryption.
+
+## 8.2 HS256 Encryption
+
+HS256 (HMAC with SHA-256) involves a combination of a hashing function and one (secret) key that is shared between the two parties used to generate the hash that will serve as the signature. Since the same key is used both to generate the signature and to validate it, care must be taken to ensure that the key is not compromised.
+
+## 8.3 HS256 Encryption
+
+RS256 (RSA Signature with SHA-256) is an asymmetric algorithm, and it uses a public/private key pair: the identity provider has a private (secret) key used to generate the signature, and the consumer of the JWT gets a public key to validate the signature.
+
+#9. Endpoints
+
+An endpoint is an URL and a unique name to an AAS container. An AAS container can be:
+
+   - AASX Server
+
+   - OPC UA Server
+
+   - AAS Registry
+
+   - Directory in a file system that contains *.aasx files
+
+# 10. Submodels
+
+Templates denote submodels or concrete submodel elements for creating and editing Asset Administration Shells.
+
+# 11. API
+
+The AASServer provides an OpenAPI-compliant REST API. The Swagger UI is accessible via the URL:
+
+http://localhost/api-docs
