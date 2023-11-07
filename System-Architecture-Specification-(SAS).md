@@ -1,3 +1,7 @@
+# Changelog
+
+# Table of contents
+
 # 1. Introduction
 
 This document focuses on the architectual concept of the project and where interference is needed to enforce the demanded requirements. As this project is based on an already functioning project, the main archticture and its reasonening will be provided through external documents.
@@ -57,11 +61,28 @@ By adhering to these architectural principles, the AAS Webclient Software Enhanc
 
 # 5. Key Components
 
-    List and describe the major components of the software.
-    Detail their responsibilities and interactions.
-    Include information about databases, user interfaces, and external services.
+The AAS Webclient Software Enhancement Project comprises two key components:
+
+## 5.1. AAS Portal (User Interface)
+
+The AAS Portal serves as the user interface (UI) and has been redesigned for a more modern and user-friendly experience. It emphasizes intuitive navigation and responsiveness.
+
+## 5.2. AAS Server (Data Provider)
+
+The AAS Server is responsible for data management, security, and scalability. It ensures reliable and secure data delivery to the AAS Portal, adapting to changing data demands.
+
+These core components, the AAS Portal and the AAS Server, together form the foundation of the AAS Webclient, providing a feature-rich and dependable user experience.
 
 # 6. Technologies and Frameworks
+
+The AAS Webclient Software Enhancement Project employs a range of technologies and frameworks to meet its objectives, including:
+
+   - JavaScript (JS): Utilized for client-side scripting and enhancing user interactivity.
+   - TypeScript (TS): Enhancing code maintainability and scalability through static typing.
+   - JSON: Employed for data interchange between the client and server.
+   - CSS: Styling and layout design for the AAS Portal's user interface.
+   - HTML: Markup language used to structure the content of web pages.
+   - Docker: Containerization technology for streamlining deployment and managing dependencies.
 
     Specify the technologies and frameworks used in the project.
     Mention programming languages, libraries, and tools.
@@ -71,9 +92,6 @@ By adhering to these architectural principles, the AAS Webclient Software Enhanc
     Illustrate data flow within the AAS Webclient.
     Describe how different components communicate with each other.
 
-# 8. Security and Authentication
-
-    Explain the security measures in place, such as authentication and authorization mechanisms.
 
 # 9. Performance and Scalability
 
@@ -94,22 +112,9 @@ By adhering to these architectural principles, the AAS Webclient Software Enhanc
     Identify external systems or APIs that the AAS Webclient interacts with.
     Explain how these integrations are managed.
 
-# 13. Non-Functional Requirements
-
-    Specify non-functional requirements related to performance, security, and usability.
-    Include response time expectations and security measures.
-
-# 14. Compliance and Standards
-
-    Mention any industry or regulatory standards that the software must adhere to.
-
 # 15. Future Considerations
 
     Discuss any plans for future enhancements or scalability beyond the scope of this project.
-
-# Changelog
-
-# Table of contents
 
 # Introduction
 
