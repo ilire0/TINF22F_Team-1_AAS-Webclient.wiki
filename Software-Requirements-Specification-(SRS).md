@@ -225,7 +225,7 @@ The assets can only be filtered by their names.
 
 |   |   |
 |---|---|
-| **Description** |  |
+| **Description** | |
 | **Acceptance Points** |  |
 | **Related Use Case** |  |
 | **Originator** | Customer |
