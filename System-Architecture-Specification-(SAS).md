@@ -13,10 +13,6 @@ The software is implemented as a server application. Services are provided over 
 The base for the architecture and system design are from the Frauenhofer project. The documentation can be found here:
 https://aasportal.readthedocs.io/en/latest/architecture.html
 
-    Describe the overall architecture of the AAS Webclient.
-    Highlight key components and their interactions.
-    Provide a high-level architectural diagram.
-
 # 3. Architecture Principles
 
 In the development for the improvment of the AAS Webclient  a set of architectural principles has been established to ensure that the project prioritizes maintainability, code readability, and consistency. These principles play a crucial role in fostering the long-term success of the software.
@@ -25,31 +21,31 @@ In the development for the improvment of the AAS Webclient  a set of architectur
 
 The architecture places a strong emphasis on maintainability, which is vital for the sustainability of the AAS Webclient. The key elements of maintainability include:
 
-    *Modularity:* The architecture is designed with modularity in mind, ensuring that each component has a well-defined responsibility. This modularity allows for easier maintenance, updates, or replacements of individual modules without causing disruptions to the entire system.
+Modularity: The architecture is designed with modularity in mind, ensuring that each component has a well-defined responsibility. This modularity allows for easier maintenance, updates, or replacements of individual modules without causing disruptions to the entire system.
 
-    Version Control: To facilitate collaboration among the development team and maintain a comprehensive history of code changes, version control systems will be implemented. This ensures that the codebase can be effectively managed and tracked over time.
+Version Control: To facilitate collaboration among the development team and maintain a comprehensive history of code changes, version control systems will be implemented. This ensures that the codebase can be effectively managed and tracked over time.
 
-    Documentation: Extensive documentation is maintained, providing valuable insights into the architecture, component interactions, and coding standards. The documentation encompasses code comments, architectural diagrams, and a developer's guide, making it a valuable resource for developers and contributors.
+Documentation: Extensive documentation is maintained, providing valuable insights into the architecture, component interactions, and coding standards. The documentation encompasses code comments, architectural diagrams, and a developer's guide, making it a valuable resource for developers and contributors.
 
 ## 3.2. Code Readability and Understandability
 
 The architectural principles also focus on code readability and understandability, as clear and comprehensible code is fundamental to long-term success. Key aspects in this regard include:
 
-    Coding Standards: The project strictly adheres to a set of coding standards and guidelines that promote code readability and consistency. These standards encompass naming conventions, code structure, and documentation practices to create a unified and accessible codebase.
+Coding Standards: The project strictly adheres to a set of coding standards and guidelines that promote code readability and consistency. These standards encompass naming conventions, code structure, and documentation practices to create a unified and accessible codebase.
 
-    Use of Descriptive Names: Variables, functions, and classes are named descriptively to clearly convey their purpose. This naming approach significantly enhances code understandability without the need for excessive comments.
+Use of Descriptive Names: Variables, functions, and classes are named descriptively to clearly convey their purpose. This naming approach significantly enhances code understandability without the need for excessive comments.
 
-    Comments and Documentation: While code comments are used judiciously, they play a crucial role in explaining complex or non-intuitive logic. Additionally, comprehensive documentation provides a high-level overview of the software's architecture and components, aiding developers in understanding the system.
+Comments and Documentation: While code comments are used judiciously, they play a crucial role in explaining complex or non-intuitive logic. Additionally, comprehensive documentation provides a high-level overview of the software's architecture and components, aiding developers in understanding the system.
 
 ## 3.3. Uniformity and Consistency
 
 Consistency and uniformity are essential aspects of the project's architecture. These principles ensure that the project maintains a predictable and cohesive structure, facilitating code management and development collaboration. Key considerations include:
 
-    Consistent Design Patterns: The project enforces the use of consistent design patterns and coding styles across the entire codebase. This standardization ensures a uniform and predictable structure throughout the software.
+Consistent Design Patterns: The project enforces the use of consistent design patterns and coding styles across the entire codebase. This standardization ensures a uniform and predictable structure throughout the software.
 
-    Review and Quality Assurance: Regular code reviews and quality assurance checks are conducted to confirm the consistent application of coding standards and architectural guidelines. These processes are instrumental in upholding the project's standards.
+Review and Quality Assurance: Regular code reviews and quality assurance checks are conducted to confirm the consistent application of coding standards and architectural guidelines. These processes are instrumental in upholding the project's standards.
 
-    Refactoring: Continuous refactoring is encouraged to address code smells and enhance code maintainability. In the context of refactoring, efforts prioritize consistency and readability, thereby contributing to the overall quality of the codebase.
+Refactoring: Continuous refactoring is encouraged to address code smells and enhance code maintainability. In the context of refactoring, efforts prioritize consistency and readability, thereby contributing to the overall quality of the codebase.
 
 By adhering to these architectural principles, the AAS Webclient Software Enhancement Project not only meets its short-term objectives but also positions itself for long-term success, ensuring easier maintenance and providing a comprehensible codebase for developers, both now and in the future.
 
