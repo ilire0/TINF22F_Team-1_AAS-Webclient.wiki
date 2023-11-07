@@ -1,10 +1,121 @@
+# 1. Introduction
+
+This document focuses on the architectual concept of the project and where interference is needed to enforce the demanded requirements. As this project is based on an already functioning project, the main archticture and its reasonening will be provided through external documents.
+
+    Briefly describe the purpose of this document.
+    Provide an overview of the AAS Webclient Software Enhancement Project.
+
+# 2. System Architecture Overview
+
+
+The software is implemented as a server application. Services are provided over Hypertext Transfer Protocol (Secure) (HTTPS). Therefore the application server will be reachable from the internet. A connection to an AAS Server is also needed, so that the application can use the AAS Data provided in the AAS Server, which shall be fetched via the REST-API.
+
+The base for the architecture and system design are from the Frauenhofer project. The documentation can be found here:
+https://aasportal.readthedocs.io/en/latest/architecture.html
+
+    Describe the overall architecture of the AAS Webclient.
+    Highlight key components and their interactions.
+    Provide a high-level architectural diagram.
+
+# 3. Architecture Principles
+
+In the development for the improvment of the AAS Webclient  a set of architectural principles has been established to ensure that the project prioritizes maintainability, code readability, and consistency. These principles play a crucial role in fostering the long-term success of the software.
+
+## 3.1. Maintainability
+
+The architecture places a strong emphasis on maintainability, which is vital for the sustainability of the AAS Webclient. The key elements of maintainability include:
+
+    *Modularity:* The architecture is designed with modularity in mind, ensuring that each component has a well-defined responsibility. This modularity allows for easier maintenance, updates, or replacements of individual modules without causing disruptions to the entire system.
+
+    Version Control: To facilitate collaboration among the development team and maintain a comprehensive history of code changes, version control systems will be implemented. This ensures that the codebase can be effectively managed and tracked over time.
+
+    Documentation: Extensive documentation is maintained, providing valuable insights into the architecture, component interactions, and coding standards. The documentation encompasses code comments, architectural diagrams, and a developer's guide, making it a valuable resource for developers and contributors.
+
+## 3.2. Code Readability and Understandability
+
+The architectural principles also focus on code readability and understandability, as clear and comprehensible code is fundamental to long-term success. Key aspects in this regard include:
+
+    Coding Standards: The project strictly adheres to a set of coding standards and guidelines that promote code readability and consistency. These standards encompass naming conventions, code structure, and documentation practices to create a unified and accessible codebase.
+
+    Use of Descriptive Names: Variables, functions, and classes are named descriptively to clearly convey their purpose. This naming approach significantly enhances code understandability without the need for excessive comments.
+
+    Comments and Documentation: While code comments are used judiciously, they play a crucial role in explaining complex or non-intuitive logic. Additionally, comprehensive documentation provides a high-level overview of the software's architecture and components, aiding developers in understanding the system.
+
+## 3.3. Uniformity and Consistency
+
+Consistency and uniformity are essential aspects of the project's architecture. These principles ensure that the project maintains a predictable and cohesive structure, facilitating code management and development collaboration. Key considerations include:
+
+    Consistent Design Patterns: The project enforces the use of consistent design patterns and coding styles across the entire codebase. This standardization ensures a uniform and predictable structure throughout the software.
+
+    Review and Quality Assurance: Regular code reviews and quality assurance checks are conducted to confirm the consistent application of coding standards and architectural guidelines. These processes are instrumental in upholding the project's standards.
+
+    Refactoring: Continuous refactoring is encouraged to address code smells and enhance code maintainability. In the context of refactoring, efforts prioritize consistency and readability, thereby contributing to the overall quality of the codebase.
+
+By adhering to these architectural principles, the AAS Webclient Software Enhancement Project not only meets its short-term objectives but also positions itself for long-term success, ensuring easier maintenance and providing a comprehensible codebase for developers, both now and in the future.
+
+
+# 4. Architectural Patterns and Styles
+
+    Specify the architectural patterns and styles used in the AAS Webclient.
+    For example, mention if it follows a Model-View-Controller (MVC) pattern.
+
+# 5. Key Components
+
+    List and describe the major components of the software.
+    Detail their responsibilities and interactions.
+    Include information about databases, user interfaces, and external services.
+
+# 6. Technologies and Frameworks
+
+    Specify the technologies and frameworks used in the project.
+    Mention programming languages, libraries, and tools.
+
+# 7. Data Flow and Communication
+
+    Illustrate data flow within the AAS Webclient.
+    Describe how different components communicate with each other.
+
+# 8. Security and Authentication
+
+    Explain the security measures in place, such as authentication and authorization mechanisms.
+
+# 9. Performance and Scalability
+
+    Discuss strategies for optimizing performance and scalability.
+    Mention any caching mechanisms or load balancing techniques.
+
+# 10. Error Handling and Logging
+
+    Define how errors are handled and logged within the system.
+    Include details about error reporting and debugging.
+
+# 11. Deployment Architecture
+
+    Describe the deployment architecture, including server configurations and hosting platforms.
+
+# 12. Integration Points
+
+    Identify external systems or APIs that the AAS Webclient interacts with.
+    Explain how these integrations are managed.
+
+# 13. Non-Functional Requirements
+
+    Specify non-functional requirements related to performance, security, and usability.
+    Include response time expectations and security measures.
+
+# 14. Compliance and Standards
+
+    Mention any industry or regulatory standards that the software must adhere to.
+
+# 15. Future Considerations
+
+    Discuss any plans for future enhancements or scalability beyond the scope of this project.
+
 # Changelog
 
 # Table of contents
 
 # Introduction
-
-This document focuses on the architectual concept of the project and where interference is needed to enforce the demanded requirements. As this project is based on an already functioning project, the main archticture and its reasonening will be provided through external documents.
 
 # System Overview
 
@@ -35,13 +146,14 @@ The displayed header functions ("View", "Dashboard", "Start",...) all have their
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/0acfff52-8e1f-4002-ab02-8efdaae61225)
 
-The buttons below can influence the display of the shown data.
+Within these folders are the respective functions of eacht section.
 
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/0c0a9b81-e73d-42a1-9333-cea00b184843)
-
-
-
+## AAS-Server
 
 # Needed interference
+
+## Case1
+
+To display an existing or a new dashboard it is necessary to interfere in the portal section dashboard.
 
 
