@@ -55,7 +55,14 @@ AASServer is a Node.js WEB application. The REST API provided by AASServer is re
 
 ### 3.3.1 User Interface
 
+The already existing user interface consists of a header with "Start", "AAS", "View", "Dashboard", a drop-down button to select a language and a drop-down register/login button.
+The body below consist of symbol buttons that allow to interact with the AAS objects that get displayed from a default selected database.
+
+
+
 ### 3.3.2 Hardware Interface
+
+Since the application runs using the internet, it requires the aptitude to connect to it. Additionally, it shall support most devices by running on smart phone as well as computers.
 
 ### 3.3.3 Software Interface
 
