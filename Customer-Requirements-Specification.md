@@ -3,7 +3,7 @@
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
 |   1.0   | 03.11.23   | Ümmühan Ay   | first one      |
-|   1.1   | 04.11.23   | Ümmühan Ay   | last for this semester      |
+|   1.1   | 04.11.23   | Ümmühan Ay, Rafael Pernas Sancho  | last for this semester      |
 
 
 # Table of contents
