@@ -59,13 +59,14 @@ The already existing user interface consists of a header with "Start", "AAS", "V
 The body below consist of symbol buttons that allow to interact with the AAS objects that get displayed from a default selected database.
 
 
-
 ### 3.3.2 Hardware Interface
 
 Since the application runs using the internet, it requires the aptitude to connect to it. Additionally, it shall support most devices by running on smart phone as well as computers.
 
 ### 3.3.3 Software Interface
 
+AASPortal is a mono-repository project and is build using HTML, JavaScript, Typescript and CSS. It uses Angualr and requests data using the HTML5 fetch API.
+Source and destination format of data include JSON.
 
 ## 3.4 Architectural Concept
 The application is divided into two layers: the presentation layer and the execution layer.
