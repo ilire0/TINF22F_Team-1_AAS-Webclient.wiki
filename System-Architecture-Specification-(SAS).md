@@ -66,13 +66,13 @@ The patterns and styles follow the Frauenhofer company rules. T
 
 AASPortal is a mono-repository project. It is implemented using the npm workspaces concept. The project consists of four workspaces:
 
-    aas-portal: The browser app of AASPortal.
+   - aas-portal: The browser app of AASPortal.
 
-    aas-server: The Node.js server app of AASPortal.
+   - aas-server: The Node.js server app of AASPortal.
 
-    aas-lib: UI components and services in an Angular library.
+   - aas-lib: UI components and services in an Angular library.
 
-    common: Types and functions used by aas-portal and aas-server.
+   - common: Types and functions used by aas-portal and aas-server.
 
 This project focuses on the improvment of two key components:
 
