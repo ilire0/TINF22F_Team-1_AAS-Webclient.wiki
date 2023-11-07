@@ -3,9 +3,9 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Armin Taktar  |       |
-|   1.1   | 05.11.23   | Armin Taktar  |     |
-|   1.2   | 07.11.23   | Armin Taktar  |     |
+|   1.0   | 04.11.23   | Armin Taktar, Lara Lorke  |       |
+|   1.1   | 05.11.23   | Armin Taktar, Lara Lorke  |     |
+|   1.2   | 07.11.23   | Armin Taktar, Lara Lorke  |     |
 
 
 # Table of contents
@@ -18,8 +18,9 @@ This document focuses on the architectual concept of the project and where inter
 
 The software is implemented as a server application. Services are provided over Hypertext Transfer Protocol (Secure) (HTTPS). Therefore the application server will be reachable from the internet. A connection to an AAS Server is also needed, so that the application can use the AAS Data provided in the AAS Server, which shall be fetched via the REST-API.
 
-The base for the architecture and system design are from the Frauenhofer project. The documentation can be found here:
-https://aasportal.readthedocs.io/en/latest/architecture.html
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/126584b7-d051-488a-8aa7-c41c65d0ae32)
+
+This entire document is based on the Frauenhofer architecture document as their project is the base for this. The documentation of Frauenhofer can be found here: https://aasportal.readthedocs.io/en/latest/gettingstarted.html
 
 # 3. Architecture Principles
 
@@ -78,13 +79,17 @@ This project focuses on the improvment of two key components:
 
 ## 5.1. AAS Portal (User Interface)
 
-The AAS Portal serves as the user interface (UI) and will be redesigned for a more modern and user-friendly experience. It will emphasizes intuitive navigation and responsiveness.
+AASPortal is an Angular based WEB application. The UI is implemented with the Bootstrap 5 frontend toolkit in conjunction with Bootstrap widgets (ng-bootstrap). For managing the global and local state of the application the NgRx framework is used.
+
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/f43e9a90-7ffe-4e82-8f32-6cca4de4413d)
 
 ## 5.2. AAS Server (Data Provider)
 
-The AAS Server is responsible for data management, security, and scalability. It ensures reliable and secure data delivery to the AAS Portal, adapting to changing data demands.
+AASServer is a Node.js WEB application. The REST API provided by AASServer is realized with the WEB framework Express. For authentication the concept JSON Web Tokens is used. The implementation uses the module jsonwebtoken. The AASServer provides an OpenAPI-compliant REST API. To create the living documentation of the REST API the module swagger-ui-express is used.
 
-These core components, the AAS Portal and the AAS Server, together form the foundation of the AAS Webclient, providing a feature-rich and dependable user experience.
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/6766be4c-aabf-4900-9a43-560454a48050)
+
+For the access to Asset Administration Shells in an OPC UA server the node-opcua framework is used.
 
 # 6. Technologies and Frameworks
 
@@ -97,10 +102,6 @@ The AAS Webclient Software Enhancement Project employs a range of technologies a
    - HTML: Markup language used to structure the content of web pages.
    - Docker: Containerization technology for streamlining deployment and managing dependencies.
    - Angular: The Angular framework is used for building the user interface (UI) of the AAS Portal. It provides a robust structure for creating dynamic, single-page applications, ensuring a smooth and responsive user experience.
-
-
-    Specify the technologies and frameworks used in the project.
-    Mention programming languages, libraries, and tools.
 
 # 7. Error Handling and Logging
 
@@ -168,3 +169,7 @@ Templates denote submodels or concrete submodel elements for creating and editin
 The AASServer provides an OpenAPI-compliant REST API. The Swagger UI is accessible via the URL:
 
 http://localhost/api-docs
+
+# 12. Sources
+
+Frauenhofer: https://aasportal.readthedocs.io/en/latest/gettingstarted.html
