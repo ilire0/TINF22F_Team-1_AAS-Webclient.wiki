@@ -14,13 +14,13 @@
 
 This document focuses on the architectual concept of the project and where interference is needed to enforce the demanded requirements. As this project is based on an already functioning project, the main archticture and its reasonening will be provided through external documents.
 
+This entire document is based on the Frauenhofer architecture document as their project is the base for this. The documentation of Frauenhofer can be found here: https://aasportal.readthedocs.io/en/latest/gettingstarted.html
+
 # 2. System Architecture Overview
 
 The software is implemented as a server application. Services are provided over Hypertext Transfer Protocol (Secure) (HTTPS). Therefore the application server will be reachable from the internet. A connection to an AAS Server is also needed, so that the application can use the AAS Data provided in the AAS Server, which shall be fetched via the REST-API.
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/126584b7-d051-488a-8aa7-c41c65d0ae32)
-
-This entire document is based on the Frauenhofer architecture document as their project is the base for this. The documentation of Frauenhofer can be found here: https://aasportal.readthedocs.io/en/latest/gettingstarted.html
 
 # 3. Architecture Principles
 
