@@ -17,7 +17,7 @@ https://aasportal.readthedocs.io/en/latest/architecture.html
 
 In the development for the improvment of the AAS Webclient  a set of architectural principles has been established to ensure that the project prioritizes maintainability, code readability, and consistency. These principles play a crucial role in fostering the long-term success of the software.
 
-## 3.1. Maintainability
+### 3.1. Maintainability
 
 The architecture places a strong emphasis on maintainability, which is vital for the sustainability of the AAS Webclient. The key elements of maintainability include:
 
@@ -27,7 +27,7 @@ Version Control: To facilitate collaboration among the development team and main
 
 Documentation: Extensive documentation is maintained, providing valuable insights into the architecture, component interactions, and coding standards. The documentation encompasses code comments, architectural diagrams, and a developer's guide, making it a valuable resource for developers and contributors.
 
-## 3.2. Code Readability and Understandability
+### 3.2. Code Readability and Understandability
 
 The architectural principles also focus on code readability and understandability, as clear and comprehensible code is fundamental to long-term success. Key aspects in this regard include:
 
@@ -37,7 +37,7 @@ Use of Descriptive Names: Variables, functions, and classes are named descriptiv
 
 Comments and Documentation: While code comments are used judiciously, they play a crucial role in explaining complex or non-intuitive logic. Additionally, comprehensive documentation provides a high-level overview of the software's architecture and components, aiding developers in understanding the system.
 
-## 3.3. Uniformity and Consistency
+### 3.3. Uniformity and Consistency
 
 Consistency and uniformity are essential aspects of the project's architecture. These principles ensure that the project maintains a predictable and cohesive structure, facilitating code management and development collaboration. Key considerations include:
 
@@ -88,28 +88,28 @@ The AAS Webclient Software Enhancement Project employs a range of technologies a
 
 In the AAS Webclient Software Enhancement Project, a robust error handling and reporting mechanism is in place to ensure that errors are managed effectively and that users receive clear and meaningful error messages. The following key aspects define our approach to error handling:
 
-## 7.1 Comprehensive Error Handling
+### 7.1 Comprehensive Error Handling
 The software includes comprehensive error handling mechanisms to identify and categorize different types of errors, such as validation errors, server errors, or unexpected exceptions.
 
-## 7.2 Predefined Error Statements
+### 7.2 Predefined Error Statements
 Each error type is associated with a predefined error statement. These statements are designed to be informative and user-friendly, conveying the nature of the error and suggesting potential resolutions.
 
-## 7.3 Centralized Error Logging
+### 7.3 Centralized Error Logging
 Errors are logged centrally, allowing the development team to monitor and analyze error occurrences. This logging provides valuable insights for debugging and continuous improvement.
 
-## 7.4 User-Friendly Messages
+### 7.4 User-Friendly Messages
 Error messages are crafted to be user-friendly and non-technical, making it easier for end-users to understand the issue at hand and take appropriate actions.
 
-## 7.5 Validation and Input Errors
+### 7.5 Validation and Input Errors
 When users encounter validation and input errors, the system provides clear guidance on the correct format or data required, allowing users to rectify the issue promptly.
 
-## 7.6 Server and System Errors
+### 7.6 Server and System Errors
 In the case of server or system errors, the AAS Webclient informs users about the problem and, if possible, provides an estimated time for resolution or an alternative course of action.
 
-## 7.7Feedback and Reporting
+### 7.7 Feedback and Reporting
 The error messages encourage users to provide feedback or report the error to the support team. This user-driven feedback loop helps in identifying and addressing recurring issues.
 
-## 7.8 Monitoring and Continuous Improvement
+### 7.8 Monitoring and Continuous Improvement
 The centralized error logging also serves as a source of data for monitoring the software's stability and identifying areas that require improvement. The development team reviews and addresses errors systematically.
 
 # 8. Integration Points
