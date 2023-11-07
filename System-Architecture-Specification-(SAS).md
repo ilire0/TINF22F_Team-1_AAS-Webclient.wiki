@@ -6,11 +6,7 @@
 
 This document focuses on the architectual concept of the project and where interference is needed to enforce the demanded requirements. As this project is based on an already functioning project, the main archticture and its reasonening will be provided through external documents.
 
-    Briefly describe the purpose of this document.
-    Provide an overview of the AAS Webclient Software Enhancement Project.
-
 # 2. System Architecture Overview
-
 
 The software is implemented as a server application. Services are provided over Hypertext Transfer Protocol (Secure) (HTTPS). Therefore the application server will be reachable from the internet. A connection to an AAS Server is also needed, so that the application can use the AAS Data provided in the AAS Server, which shall be fetched via the REST-API.
 
@@ -56,8 +52,7 @@ By adhering to these architectural principles, the AAS Webclient Software Enhanc
 
 # 4. Architectural Patterns and Styles
 
-    Specify the architectural patterns and styles used in the AAS Webclient.
-    For example, mention if it follows a Model-View-Controller (MVC) pattern.
+The patterns and styles follow the Frauenhofer company rules. T
 
 # 5. Key Components
 
@@ -89,74 +84,37 @@ The AAS Webclient Software Enhancement Project employs a range of technologies a
     Specify the technologies and frameworks used in the project.
     Mention programming languages, libraries, and tools.
 
-# 7. Data Flow and Communication
+# 7. Error Handling and Logging
 
-    Illustrate data flow within the AAS Webclient.
-    Describe how different components communicate with each other.
+In the AAS Webclient Software Enhancement Project, a robust error handling and reporting mechanism is in place to ensure that errors are managed effectively and that users receive clear and meaningful error messages. The following key aspects define our approach to error handling:
 
+## 7.1 Comprehensive Error Handling
+The software includes comprehensive error handling mechanisms to identify and categorize different types of errors, such as validation errors, server errors, or unexpected exceptions.
 
-# 9. Performance and Scalability
+## 7.2 Predefined Error Statements
+Each error type is associated with a predefined error statement. These statements are designed to be informative and user-friendly, conveying the nature of the error and suggesting potential resolutions.
 
-    Discuss strategies for optimizing performance and scalability.
-    Mention any caching mechanisms or load balancing techniques.
+## 7.3 Centralized Error Logging
+Errors are logged centrally, allowing the development team to monitor and analyze error occurrences. This logging provides valuable insights for debugging and continuous improvement.
 
-# 10. Error Handling and Logging
+## 7.4 User-Friendly Messages
+Error messages are crafted to be user-friendly and non-technical, making it easier for end-users to understand the issue at hand and take appropriate actions.
 
-    Define how errors are handled and logged within the system.
-    Include details about error reporting and debugging.
+## 7.5 Validation and Input Errors
+When users encounter validation and input errors, the system provides clear guidance on the correct format or data required, allowing users to rectify the issue promptly.
 
-# 11. Deployment Architecture
+## 7.6 Server and System Errors
+In the case of server or system errors, the AAS Webclient informs users about the problem and, if possible, provides an estimated time for resolution or an alternative course of action.
 
-    Describe the deployment architecture, including server configurations and hosting platforms.
+## 7.7Feedback and Reporting
+The error messages encourage users to provide feedback or report the error to the support team. This user-driven feedback loop helps in identifying and addressing recurring issues.
 
-# 12. Integration Points
+## 7.8 Monitoring and Continuous Improvement
+The centralized error logging also serves as a source of data for monitoring the software's stability and identifying areas that require improvement. The development team reviews and addresses errors systematically.
+
+# 8. Integration Points
 
     Identify external systems or APIs that the AAS Webclient interacts with.
     Explain how these integrations are managed.
-
-# 15. Future Considerations
-
-    Discuss any plans for future enhancements or scalability beyond the scope of this project.
-
-# Introduction
-
-# System Overview
-
-The software is implemented as a server application. Services are provided over Hypertext Transfer Protocol (Secure) (HTTPS). Therefore the application server will be reachable from the internet. A connection to an AAS Server is also needed, so that the application can use the AAS Data provided in the AAS Server, which shall be fetched via the REST-API.
-
-# Architectural Concept and Sytsem Design
-
-The base for the architecture and system design are from the Frauenhofer project. The documentation can be found here:
-https://aasportal.readthedocs.io/en/latest/architecture.html
-
-# Project structure
-
-The project is devided in four functional concepts. The "aas-lib", "aas-potal", "aas-server" and "common".
-
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/a360f46b-d37f-4c71-89f3-1b3f8b9aeddc)
-
-The main focus of this project will be on the portal and server.
-
-## AAS-Portal
-
-The AAS-portal is the applications UI. It allows the user to interact with the application and displayes requestet data.
-
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/a8263f8c-677d-4086-bafd-9cc0b4f32ce2)
-
-The displayed header functions ("View", "Dashboard", "Start",...) all have their own folder in the portal folder.
-
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/a692458e-7ba6-4452-9c2f-d06965a093c1)
-
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/0acfff52-8e1f-4002-ab02-8efdaae61225)
-
-Within these folders are the respective functions of eacht section.
-
-## AAS-Server
-
-# Needed interference
-
-## Case1
-
-To display an existing or a new dashboard it is necessary to interfere in the portal section dashboard.
 
 
