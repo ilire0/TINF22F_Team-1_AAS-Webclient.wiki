@@ -272,6 +272,15 @@ The assets can only be filtered by their names.
 | **Originator** | Customer |
 
 ---
+### FREQ15: Error Handling
+
+|   |   |
+|---|---|
+| **Description** | The system must provide comprehensive error handling and logging mechanisms to facilitate efficient troubleshooting and debugging. |
+| **Acceptance Points** | - The system logs all errors, warnings, and exceptions, including relevant information such as error messages, timestamps, and the context in which they occurred. <br> - Error handling is consistent throughout the system, adhering to established error codes and messages. <br> - Error messages are user-friendly and provide guidance or relevant information to assist users in resolving issues. <br> - The error handling mechanism must be integrated with system monitoring tools and should be capable of generating alerts for critical errors. <br> - The system must maintain error logs with a history of errors, enabling the identification of recurring issues or patterns. |
+| **Originator** | Customer |
+
+---
 
 ## 5.2 Non-functional Requirements
 
@@ -300,22 +309,13 @@ The assets can only be filtered by their names.
 |   |   |
 |---|---|
 | **Description** | The software must consistently deliver high performance in terms of data processing speed and the generation of nameplates. This requirement also encompasses the efficient retrieval of AAS data from an external source when a reference is provided. |
-| **Acceptance Points** | - Average response time not over 5 seconds |
+| **Acceptance Points** | - Average response time not over 3 seconds |
 | **Originator** | Customer |
 
 ---
 
-### NFREQ4: Error Handling
 
-|   |   |
-|---|---|
-| **Description** | The system must provide comprehensive error handling and logging mechanisms to facilitate efficient troubleshooting and debugging. |
-| **Acceptance Points** | - The system logs all errors, warnings, and exceptions, including relevant information such as error messages, timestamps, and the context in which they occurred. <br> - Error handling is consistent throughout the system, adhering to established error codes and messages. <br> - Error messages are user-friendly and provide guidance or relevant information to assist users in resolving issues. <br> - The error handling mechanism must be integrated with system monitoring tools and should be capable of generating alerts for critical errors. <br> - The system must maintain error logs with a history of errors, enabling the identification of recurring issues or patterns. |
-| **Originator** | Customer |
-
----
-
-### NFREQ5: Reliability
+### NFREQ4: Reliability
 
 |   |   |
 |---|---|
@@ -325,7 +325,7 @@ The assets can only be filtered by their names.
 
 ---
 
-### NFREQ6: Documentation
+### NFREQ5: Documentation
 
 |   |   |
 |---|---|
@@ -335,7 +335,7 @@ The assets can only be filtered by their names.
 
 
 
-### NFREQ7: Testing
+### NFREQ6: Testing
 
 |   |   |
 |---|---|
