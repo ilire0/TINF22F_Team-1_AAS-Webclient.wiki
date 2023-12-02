@@ -55,7 +55,7 @@ Following Use Cases are defined for the Improvements:
 
 <sub> Activity Diagram </sub>
 
-### **<Use Case 2> Manage Dashboards**
+### **<Use Case 2> Easy Managing of Dashboards**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
@@ -77,7 +77,7 @@ Following Use Cases are defined for the Improvements:
 <sub> How the user knows the function of the component </sub>
 
 
-### **<Use Case 4> Language switching function**
+### **<Use Case 4> Language can be switched**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
@@ -133,7 +133,7 @@ Following Use Cases are defined for the Improvements:
 <sub> Users selects Assets </sub>
 
 
-### **<Use Case 9> Sort and filter function**
+### **<Use Case 9> Sorting and filtering of Assets**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
@@ -146,7 +146,7 @@ Following Use Cases are defined for the Improvements:
 <sub> Sorted by alphabet </sub>
 
 
-### **<Use Case 10> Downloading function of assets**
+### **<Use Case 10> Assets can be download easily**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
