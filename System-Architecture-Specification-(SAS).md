@@ -81,5 +81,9 @@ The data flow in the AAS web client includes the following steps:
 # 8. Storage
 Data can be stored in a local JSON file. This file is read upon application startup and displayed in the web client. Changes made will also modify the JSON file.
 
-# 9. Conclusion
-The architecture of the AAS web client was developed to enable efficient asset management through a user-friendly interface. By using React.js for the user interface and a RESTful API backend, a modular and scalable architecture is ensured, meeting the project's requirements.
+# Architectural Structure
+# Functionality
+# Dependencies and Interface
+# Non-functional requirements
+# Development and Maintenance
+# Documentation and Communication
