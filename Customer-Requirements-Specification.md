@@ -45,7 +45,7 @@ Following Use Cases are defined for the Improvements:
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The user can access and manage the application tools quickly and efficiently. | The application itself. | The application and the AAS server are running. | - Ui looks modern, - Better explaining error messages for the user, - user knows how to use the application.| Every end-user of the application. | When the user clicks on the server menue, he has a cjoice between adding a server or see all the currect servers. When he makes an unallowed operation, a clear, error message appears with a clear error message. |
+| The user can access and manage the application tools quickly and efficiently. | The application itself. | The application and the AAS server are running. The URl direct call is possible.| - UI looks modern, - Better explaining error messages for the user, - user knows how to use the application.| Every end-user of the application. | When the user clicks on the server menue, he has a choice between adding a server or see all the currect servers. When he makes an unallowed operation, a clear, error message appears with a clear error message. |
 
 
 ### **<Use Case 2> Support of Server-Browsing and direct URL-call**
@@ -55,32 +55,26 @@ Following Use Cases are defined for the Improvements:
 | User can add and delete dashboards.| The application itself. | Needs running server. | Adding dashboard is possible, deleting dashboard is possible | Server: Frontend und Backend. | Onvlick the delete or add buttons |
 
 
-### **<Use Case 3> Definition  of a Default-“User“-Mode**
+### **<Use Case 3> Definition of a Default-“User“-Mode**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. | The application itself. | Needs running server. | A suitable event is triggered by clicking on the buttons. If you hover over a button, its function is displayed | Server: Frontend und Backend. | Hover und Onclick der Buttons. |
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c00e8725-bc13-4b3a-bca8-40d804fee8e8)
 
-<sub> Statistics buttons </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9cbaf295-7ada-4274-9667-e284b6af78de)
-
-<sub> How the user knows the function of the component </sub>
-
-
-### **<Use Case 5> Integration of the Nameplate-Generator according to IEC 63365**
+### **<Use Case 4> Integration of the Nameplate-Generator according to IEC 63365**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/2cf40a4d-278c-4471-855e-60f98c418e44)
-<sub> Languages in the project </sub>
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c11c3fd5-4af8-4528-9008-063505fd6dc3)
-<sub> Changing language </sub>
+### **<Use Case 5> Unterstützung des Submodells „Hierarchical Structures enabling Bills of Material“**
+
+| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
+| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
+| The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
+
 
 
 ### **<Use Case 6> Hosting  of the Functionality of the Github-Project**
@@ -102,90 +96,6 @@ Following Use Cases are defined for the Improvements:
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/6b44fbf6-e7c2-4732-90f1-8c70fd9858be)
 
 <sub> Calling AAS with URL </sub>
-
-
-### **<Use Case 7> Display Asset Information**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| User sees all relevant information about the asset.  | The application itself. | Running server, expansion to other servers. | The desired object is displayed on the screen. | Every-end User of the Application. | In the Start-View. |
-
-
-### **<Use Case 8> Parallel selection of assets**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The Assets | The application itself. | Running Server. | Searched Objects will be displayed. | Every-end User of the Application. | Input of the filter input. |
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f7a4f9c7-c32a-45b4-844b-c33ab6e8a2a7)
-
-<sub> The User selects assets with checkboxes </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/baf553f3-25df-4953-9d8c-bac58edb3ef3)
-
-<sub> Users selects Assets </sub>
-
-
-### **<Use Case 9> Sorting and filtering of Assets**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The user should still be able to filter the objects by entering specific characteristics, e.g. if the ID or name is not known (by year e.g.). It should be also possible to sort the assets. | The application itself. | Running Server. | Searched Objects will be displayed. | Every-end User of the Application. | Input of the filter input. |
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/bef7b247-f3e3-4e42-8b07-1464c6033df4)
-<sub> Filtering by names </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f234ee77-6b9f-4ab2-968c-c21c6e39bbca)
-<sub> Sorted by alphabet </sub>
-
-
-### **<Use Case 10> Assets can be download easily**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| It should be possible to download the assets easily with a click of the button. | The application itself. | Running Server. | Uploaded objects are displayed in the list, downloaded objects are saved locally on the user device. | Every-end User of the Application. | Up- and Downloadbutton. |
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3da0fb39-ec8b-4a75-85d2-ce9c6c710335)
-<sub> Download of the Assets is not possible </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/c4843a51-66e8-409a-83ad-37d309b9e04f)
-<sub> Download process </sub>
-
-
-### <Use Case 11>: Support of the Plate Generator according to IEC 63365 
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| It should be easy for the user to get the most important information about the product with this tool by scanning the QR-Code. | Nameplate-Generator. | Connection to the Nameplate-Generator. | QR-Code can be scanned, product data can be generated by Nameplate generator. | Experts and Every-End User. | Clicking on the Nameplate. |
-
-
-### <Use Case 12>: Switch function between very detailed mode and less detailed mode (expert an light mode) 
-
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-|--------------------|----------------|--------------|-------------------------|---------------|---------------|
-| The user should have an expert and light mode available, which influences the detail of the display of the AAS objects. | The application itself. | Running Server. | Light mode shows the most important information, expert mode shows all information. | Every-end User of the Application. | Button for switching mode. |
-
-
-### <Use Case 13> Adapted window-size for asset information
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/9b720015-2f4d-4f61-9ae9-2c5aba75fcf6)
-
-<sub> Formatation in the project </sub>
-
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-|--------------------|----------------|--------------|-------------------------|---------------|---------------|
-| The information about the assets f.e. the ID should be shown on a smaller window. | The application itself. | Not required. | All relevant information can be seen, no full sized window required. | Every-end User of the Application. | Minimizing the window. |
-
-
-### <Use Case 14> Dashboard hierarchical structures enabling bills of material
-
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-|--------------------|----------------|--------------|-------------------------|---------------|---------------|
-| The webpage sould allow requests and display for available AAS on the dashboard | The application itself. | Server Connections | All requested Servers are listed | Every-end User of the Application. | Writing in a textfield |
-
 
 # Goals
 
