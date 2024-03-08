@@ -8,6 +8,7 @@
 |   1.2   | 07.11.23   | Lara Lorke   |         |
 |   1.3   | 08.03.24   | Lara Lorke   |         |
 
+deployment diagramm!!!!
 
 # Table of contents
 
