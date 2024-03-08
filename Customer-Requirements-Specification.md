@@ -4,6 +4,7 @@
 | ------- | ---------  | -----------  | ------- |
 |   1.0   | 03.11.23   | Ümmühan Ay   | first one      |
 |   1.1   | 04.11.23   | Ümmühan Ay, Rafael Pernas Sancho  | last for this semester      |
+|   1.2   | 08.03.24   | Ümmühan Ay  | first for this semester  |    
 
 
 # Table of contents
@@ -29,7 +30,7 @@ The goal of the project is the further development of an AAS web client. There w
 # Product environment
 
 The AASPortal (Asset Administation Shell) is a model of the so-called digital twin and is so far the most important tool for Industry 4.0. A digital twin is the representation of a mostly physical object in reality. The image must match the physical object in terms of external characteristics. The predecessor project is based on a project of the Fraunhofer Institute.
-At the beginning of the project, it was discovered that the server was not working, so we wrote to the Fraunhofer Institute on GitHub. We had to decide whether to work with the previous group's project, or to work with the AAS-project of the Fraunhofer Institute.
+At the beginning of the project, it was discovered that the server was not working, so we wrote to the Fraunhofer Institute on GitHub. We had to decide whether to work with the previous group's project, or to work with the AAS-project of another further studigroup. We decided us for the projects of the previous students.
 
 
 # Product Usage
