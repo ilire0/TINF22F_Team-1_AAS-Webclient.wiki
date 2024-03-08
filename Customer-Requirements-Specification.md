@@ -43,17 +43,17 @@ Following Use Cases are defined for the Improvements:
 The application has some lacks in the following categories:
 
 #### **Error Handling**
-- Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with 
+1. Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with 
   modern design.
-- Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There 
+1. Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There 
   need to be more error messages in the application.
 
-#### **Structure of funtions**
+#### **Structure of functions**
 - The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is 
   redirected to the user mabual of the application.
 - It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
 
-### **Support of Server-Browsing and direct URL-call**
+### **<Feature_2>Support of Server-Browsing and direct URL-call**
 
 The application shall have two kind of modes:
 
