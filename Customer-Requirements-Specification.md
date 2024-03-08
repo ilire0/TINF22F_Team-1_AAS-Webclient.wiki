@@ -42,52 +42,51 @@ Following Use Cases are defined for the Improvements:
 
 The application has some lacks in the following categories:
 
-#### **Error Handling**
-1. Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with 
-  modern design.
-1. Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There 
-  need to be more error messages in the application.
+#### **<Feature_1.1>Error Handling**
+<Feature_.1.1.1>Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with modern design.
+<Feature_1.1.2>Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There need to be more error messages in the application.
 
-#### **Structure of functions**
-- The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is 
-  redirected to the user mabual of the application.
-- It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
+#### **<Feature_1.2>Structure of functions**
+<Feature_1.2.1>The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is redirected to the user mabnal of the application.
+<Feature_1.2.2>It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
 
-### **<Feature_2>Support of Server-Browsing and direct URL-call**
-
-The application shall have two kind of modes:
-
-- 
-
-
-
-### **Definition of a Default-“User“-Mode** and an "Expert-mode"
-
-
-
-### **Integration of the Nameplate-Generator according to IEC 63365**
-
-
-
-
-### **Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
+### **<Feature_2> Support of Server-Browsing and direct URL-call**
 
 
 
 
 
-### **<Use Case 1> Hosting  of the Functionality of the Github-Project**
+### **<Feature_3> Definition of a Default-“User“-Mode** and an "Expert-mode"
 
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The application functionality is hosted in the Github project. | The web application and GitHub | The Github project is available and the application is ready for hosting. | The application functionality is successfully hosted in the Github project. |  Developers and Administrators |User starts application locally via GitHub. |
+Two modes need to be implemented in the application: The user and the expert mode.
+
+<Feature_3.1> User Mode
+In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name and 
+<Feature_3.2> Expert Mode
+In the Expert mode,  the user sees all information about the asset.
+
+### **<Feature_4> Integration of the Nameplate-Generator according to IEC 63365**
+
+
+
+
+### **<Feature_5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
+
+
+
+
+
+### **<Use Case 1> Hosting of the project of the Github-Project**
+
+
+The user is able to use the project by clicking on a link in GitHub.
+
 
 
 ### **<Use Case 2> User-friendly Installation of the Webapplication to the Host-System**
 
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The web application can be installed on the host system in a user-friendly way. | The web application and host system. |Web application and host system The host system is prepared and the installation instructions are available. | The web application is successfully installed on the host system. | Every-end User of the Application. | When the installation of the web application is started on the host system. |
+The application can be installed in an uncomplicated way to the Host-system.
+
 
 
 # Goals
@@ -119,17 +118,3 @@ The application should be tested against a diverse AAS server infrastructure.
 **G7/Testing aganst adiverse AAS Server Infrastructure/**
 
 The application should be set up in a user-friendly manner on the host system.
-
-# Other Product Characteristics
-
-**Usability**
-
-The Application is User friendly and has a comfort Design.
-
-**Adaptivity**
-
-The Application is adaptive in its formation.
-
-**Reliablity**
-
-The Web page should do, what it should do.
