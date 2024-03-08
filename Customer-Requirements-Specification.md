@@ -83,9 +83,6 @@ Following Use Cases are defined for the Improvements:
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while. | The application itself. | Running Server. | Correct and meaningful display of errors. | Every-end User of the Application | various (forgotten email, wrong password...). |
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/0502fc78-b2f3-471c-8245-992d8876714b)
-<sub> Errors are not descripted clearly. </sub>
-
 
 ### **<Use Case 7> User-friendly Installation of the Webapplication to the Host-System**
 
@@ -93,9 +90,6 @@ Following Use Cases are defined for the Improvements:
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | By entering the URL of an AAS object, the object should be displayed. | The application itself. | Running server, expansion to other servers. | The desired object is displayed by entering the URL. | Every-end User of the Application. | Enter in the search function. |
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/6b44fbf6-e7c2-4732-90f1-8c70fd9858be)
-
-<sub> Calling AAS with URL </sub>
 
 # Goals
 
