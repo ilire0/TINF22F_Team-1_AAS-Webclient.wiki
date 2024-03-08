@@ -38,50 +38,52 @@ At the beginning of the project, it was discovered that the server was not worki
 
 Following Use Cases are defined for the Improvements:
 
-### **<Use Case 1> Improved Usability**
+### **Improved Usability**
 
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The user can access and manage the application tools quickly and efficiently. | The application itself. | The application and the AAS server are running. The URl direct call is possible.| - UI looks modern, - Better explaining error messages for the user, - user knows how to use the application.| Every end-user of the application. | When the user clicks on the server menue, he has a choice between adding a server or see all the currect servers. When he makes an unallowed operation, a clear, error message appears with a clear error message. |
+The application has some lacks in the following categories:
 
+####Error Handling
+- Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with 
+  modern design.
+- Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There 
+  need to be more error messages in the application.
 
-### **<Use Case 2> Support of Server-Browsing and direct URL-call**
+####Structure of funtions
+- The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is 
+  redirected to the user mabual of the application.
+- It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
 
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| When person searches the url of the server in the searchbar and enters, the according asset of the server will be shown and if it doesen`t exist an error message will be shown. | The application itself. | Needs running server. | Its possible to search the servers in the searchbar and that they will bappear on the screen, when they are choosen. | Server: Frontend und Backend. | Writing an URL to the searchbar and pushing enter.|
+### **Support of Server-Browsing and direct URL-call**
 
+The application shall have two kind of modes:
 
-### **<Use Case 3> Definition of a Default-“User“-Mode** and an "Expert-mode"
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Two seperate ways to view assets. In the User mode, oly the relevant information of teh assset is seen and in the expert mode all information. | The application itself. | Needs running server. | Two buttons need to be defined. The one starts the user mode of the application the other one, the other one in the expert mode. | Server: Frontend und Backend. | Onclick der Buttons.|
-
-
-### **<Use Case 4> Integration of the Nameplate-Generator according to IEC 63365**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The nameplat egenrator of the other team is integrated in the project. | The application itself. | Other team is finished with Nameplate generator.| Assets are all in included in the qr code and when the qr code is called, a new page is opened and all the assets are shown in a good style on the screen. | Every-end user of the application. | Selecting the according asset. Scanning the QR-code.  |
-
-
-### **<Use Case 5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
-
-| Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
-| ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| All assets and all parts are in a folder. In the folder is the main asset and in the other folders are the parts of the asset. | The application itself. | Running Server, existing Translation. Collision with the namplate Generator. | When an asset is clicked, a folder appears on the first page, where the asset is parted into smaller pieces | Every-end user of the application. | Clicking on the server url. |
+- 
 
 
 
-### **<Use Case 6> Hosting  of the Functionality of the Github-Project**
+### **Definition of a Default-“User“-Mode** and an "Expert-mode"
+
+
+
+### **Integration of the Nameplate-Generator according to IEC 63365**
+
+
+
+
+### **Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
+
+
+
+
+
+### **<Use Case 1> Hosting  of the Functionality of the Github-Project**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | The application functionality is hosted in the Github project. | The web application and GitHub | The Github project is available and the application is ready for hosting. | The application functionality is successfully hosted in the Github project. |  Developers and Administrators |User starts application locally via GitHub. |
 
 
-### **<Use Case 7> User-friendly Installation of the Webapplication to the Host-System**
+### **<Use Case 2> User-friendly Installation of the Webapplication to the Host-System**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
