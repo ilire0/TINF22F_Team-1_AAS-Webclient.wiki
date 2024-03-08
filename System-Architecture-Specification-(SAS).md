@@ -18,17 +18,17 @@ This document describes the architecture of the AAS web client, a web applicatio
 # 2. Scope
 The Software Architecture Specification (SAS) for the AAS web client provides a detailed description of the architecture of the web client. Here are some potential benefits and meanings that can be derived from the document:
 
-Architectural Structure: The SAS describes the basic structure of the AAS web client, including its components, modules, and their interactions. This provides a clear understanding of how the software is structured and how the various parts are interconnected.
+* Architectural Structure: The SAS describes the basic structure of the AAS web client, including its components, modules, and their interactions. This provides a clear understanding of how the software is structured and how the various parts are interconnected.
 
-Functionality: The SAS clearly outlines the functions offered by the AAS web client and how they are implemented within the architecture. Developers and other stakeholders can understand the capabilities of the web client and how they are technically implemented.
+* Functionality: The SAS clearly outlines the functions offered by the AAS web client and how they are implemented within the architecture. Developers and other stakeholders can understand the capabilities of the web client and how they are technically implemented.
 
-Dependencies and Interfaces: The specification includes information about external systems, libraries, or services on which the AAS web client depends, as well as the interfaces used for communication between different components. This provides a clear understanding of how the web client interacts with other systems.
+* Dependencies and Interfaces: The specification includes information about external systems, libraries, or services on which the AAS web client depends, as well as the interfaces used for communication between different components. This provides a clear understanding of how the web client interacts with other systems.
 
-Non-functional Requirements: The SAS may also include non-functional requirements such as performance, scalability, security, and maintainability. These aspects are crucial for the quality and reliability of the software and are defined in the architectural specification.
+* Non-functional Requirements: The SAS may also include non-functional requirements such as performance, scalability, security, and maintainability. These aspects are crucial for the quality and reliability of the software and are defined in the architectural specification.
 
-Development and Maintenance: Developers can use the SAS to understand and develop or maintain the code of the AAS web client accordingly. The clear architectural description makes it easier for developers to get involved in the project and make changes without compromising the overall structure.
+* Development and Maintenance: Developers can use the SAS to understand and develop or maintain the code of the AAS web client accordingly. The clear architectural description makes it easier for developers to get involved in the project and make changes without compromising the overall structure.
 
-Documentation and Communication: The SAS also serves as an important source of documentation for the entire development team and other stakeholders. It ensures that all parties have a common understanding of the architecture and operation of the AAS web client.
+* Documentation and Communication: The SAS also serves as an important source of documentation for the entire development team and other stakeholders. It ensures that all parties have a common understanding of the architecture and operation of the AAS web client.
 
 In summary, the Software Architecture Specification (SAS) provides a comprehensive insight into the architecture of the AAS web client, facilitating development, maintenance, and communication within the team.
 
