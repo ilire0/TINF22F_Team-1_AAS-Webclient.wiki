@@ -48,28 +48,28 @@ Following Use Cases are defined for the Improvements:
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| User can add and delete dashboards.| The application itself. | Needs running server. | Adding dashboard is possible, deleting dashboard is possible | Server: Frontend und Backend. | Onvlick the delete or add buttons |
+| When person searches the url of the server in the searchbar and enters, the according asset of the server will be shown and if it doesen`t exist an error message will be shown. | The application itself. | Needs running server. | Its possible to search the servers in the searchbar and that they will bappear on the screen, when they are choosen. | Server: Frontend und Backend. | Writing an URL to the searchbar and pushing enter.|
 
 
-### **<Use Case 3> Definition of a Default-“User“-Mode**
+### **<Use Case 3> Definition of a Default-“User“-Mode** and an "Expert-mode"
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Every Button has a function, which triggers an event. Buttons with no clear intrsuctions will be deleted. The buttons functions descriptions will appear are hovered. | The application itself. | Needs running server. | A suitable event is triggered by clicking on the buttons. If you hover over a button, its function is displayed | Server: Frontend und Backend. | Hover und Onclick der Buttons. |
+| Two seperate ways to view assets. In the User mode, oly the relevant information of teh assset is seen and in the expert mode all information. | The application itself. | Needs running server. | Two buttons need to be defined. The one starts the user mode of the application the other one, the other one in the expert mode. | Server: Frontend und Backend. | Onclick der Buttons.|
 
 
 ### **<Use Case 4> Integration of the Nameplate-Generator according to IEC 63365**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
+| The nameplat egenrator of the other team is integrated in the project. | The application itself. | Other team is finished with Nameplate generator.| Assets are all in included in the qr code and when the qr code is called, a new page is opened and all the assets are shown in a good style on the screen. | Every-end user of the application. | Selecting the according asset. Scanning the QR-code.  |
 
 
 ### **<Use Case 5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
+| All assets and all parts are in a folder. In the folder is the main asset and in the other folders are the parts of the asset. | The application itself. | Running Server, existing Translation. Collision with the namplate Generator. | When an asset is clicked, a folder appears on the first page, where the asset is parted into smaller pieces | Every-end user of the application. | Clicking on the server url. |
 
 
 
@@ -77,25 +77,23 @@ Following Use Cases are defined for the Improvements:
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| Output errors should have a uniform display and provide meaningful error messages. The error messages should also disappear after a while. | The application itself. | Running Server. | Correct and meaningful display of errors. | Every-end User of the Application | various (forgotten email, wrong password...). |
+| The application functionality is hosted in the Github project. | The web application and GitHub | The Github project is available and the application is ready for hosting. | The application functionality is successfully hosted in the Github project. |  Developers and Administrators |User starts application locally via GitHub. |
 
 
 ### **<Use Case 7> User-friendly Installation of the Webapplication to the Host-System**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| By entering the URL of an AAS object, the object should be displayed. | The application itself. | Running server, expansion to other servers. | The desired object is displayed by entering the URL. | Every-end User of the Application. | Enter in the search function. |
+| The web application can be installed on the host system in a user-friendly way. | The web application and host system. |Web application and host system The host system is prepared and the installation instructions are available. | The web application is successfully installed on the host system. | Every-end User of the Application. | When the installation of the web application is started on the host system. |
 
 
 # Goals
 
-Here are the listed requirements of the goals:
-
-**G1/ Get AAS by URL-Call/** 
+**G1/ Get AAS by URL-Call/**
 
 The user can call and get an asset by its URL.
 
-**G2/ Display Assets/** 
+**G2/ Display Assets/**
 
 The assets should be displayed clearly.
 
@@ -118,7 +116,6 @@ The application should be tested against a diverse AAS server infrastructure.
 **G7/Testing aganst adiverse AAS Server Infrastructure/**
 
 The application should be set up in a user-friendly manner on the host system.
-
 
 # Other Product Characteristics
 
