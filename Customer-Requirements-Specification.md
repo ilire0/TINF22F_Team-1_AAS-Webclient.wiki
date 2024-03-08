@@ -41,28 +41,21 @@ At the beginning of the project, it was discovered that the server was not worki
 
 Following Use Cases are defined for the Improvements:
 
-### **<Use Case 1> Quick access to the application tools**
+### **<Use Case 1> Improved Usability**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
-| The User can make and manage a dashboard and can call it with HEBOM. | The application itself. | Needs running server or HEBOM | Existing Dashboards are shown in drop-down menu. New dashboards get added (Connection to HEBOM is needed). | Every end-user of the application. | When the user presses the plus symbol, a new dashboard is created. When the user presses onto the drop-down menu all the existing dashboards are shown. |
+| The user can access and manage the application tools quickly and efficiently. | The application itself. | The application and the AAS server are running. | - Ui looks modern, - Better explaining error messages for the user, - user knows how to use the application.| Every end-user of the application. | When the user clicks on the server menue, he has a cjoice between adding a server or see all the currect servers. When he makes an unallowed operation, a clear, error message appears with a clear error message. |
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/7c7d3ce6-36a4-4624-afb0-1e49a8ab1a36)
 
-<sub> Dashboard in the project </sub>
-
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/29c98807-40fe-4b3f-81ab-1a555eae8cff)
-
-<sub> Activity Diagram </sub>
-
-### **<Use Case 2> Easy Managing of Dashboards**
+### **<Use Case 2> Support of Server-Browsing and direct URL-call**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
 | User can add and delete dashboards.| The application itself. | Needs running server. | Adding dashboard is possible, deleting dashboard is possible | Server: Frontend und Backend. | Onvlick the delete or add buttons |
 
 
-### **<Use Case 3> Intuitive operation of the components**
+### **<Use Case 3> Definition  of a Default-“User“-Mode**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
@@ -77,7 +70,7 @@ Following Use Cases are defined for the Improvements:
 <sub> How the user knows the function of the component </sub>
 
 
-### **<Use Case 4> Language can be switched**
+### **<Use Case 5> Integration of the Nameplate-Generator according to IEC 63365**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
@@ -90,7 +83,7 @@ Following Use Cases are defined for the Improvements:
 <sub> Changing language </sub>
 
 
-### **<Use Case 5> Clear Error Detection for the User**
+### **<Use Case 6> Hosting  of the Functionality of the Github-Project**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
@@ -100,7 +93,7 @@ Following Use Cases are defined for the Improvements:
 <sub> Errors are not descripted clearly. </sub>
 
 
-### **<Use Case 6> Access to AAS via URL**
+### **<Use Case 7> User-friendly Installation of the Webapplication to the Host-System**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
