@@ -35,10 +35,6 @@ At the beginning of the project, it was discovered that the server was not worki
 # Product Usage
 ## Use Cases
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/43f99651-6996-4020-a89c-381e41fec85a)
-
-<sub> Use Case Diagram </sub>
-
 Following Use Cases are defined for the Improvements:
 
 ### **<Use Case 1> Improved Usability**
@@ -69,7 +65,7 @@ Following Use Cases are defined for the Improvements:
 | The user should be provided with a holistic translation of the website. | The application itself. | Running Server, existing Translation. | The entire web application is translated into the selected language. | Every-end user of the application. | Selection of the language |
 
 
-### **<Use Case 5> Unterstützung des Submodells „Hierarchical Structures enabling Bills of Material“**
+### **<Use Case 5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
 
 | Use Case Objective | System Boundary | Precondition | Postcondition on success | Involved User | Trigger Event |
 | ------------------ | --------------- | ------------| ------------------------ | -------------| ------------- |
