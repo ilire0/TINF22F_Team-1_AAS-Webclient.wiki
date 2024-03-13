@@ -33,7 +33,7 @@ At the beginning of the project, it was discovered that the server was not worki
 
 
 # Product Usage
-## Use Cases
+
 ## Features
 
 Following Use Cases are defined for the Improvements:
@@ -96,6 +96,9 @@ There should be a link to the documentation of the nameplate-generator.
 #### **<Feature_5.1> Every asset has a hierarchical structure** 
 
 Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
+
+
+## Use Cases
 
 
 ### **<Use Case 1> Hosting of the project of the Github-Project**
