@@ -65,20 +65,26 @@ Two modes need to be implemented in the application: The user and the expert mod
 
 #### <Feature_3.1> User Mode
 In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name, the id and the nameplate-generator.
-#### <Feature_3.2> Expert Mode
+#### **<Feature_3.2> Expert Mode**
 In the Expert mode,  the user sees all information about the asset, also the materials. 
 
 
 ### **<Feature_4> Integration of the Nameplate-Generator according to IEC 63365**
 
-<Feature_4.1> The Nameplate-Generator should be successfully implemented in the AAS-Webclient project. This means, that when an asset is called, that the asset with his specifications has a prepared QR-Code. When the QR-Code is scanned it should return the graphical version of the asset.
+#### <Feature_4.1> **Implementation of the nameplate-generator**
 
-<Feature_4.2> There should be a link to the documentation of the nameplate-generator.
+The Nameplate-Generator should be successfully implemented in the AAS-Webclient project. This means, that when an asset is called, that the asset with his specifications has a prepared QR-Code. When the QR-Code is scanned it should return the graphical version of the asset.
+
+#### **<Feature_4.2> documentation**
+
+There should be a link to the documentation of the nameplate-generator.
 
 
 ### **<Feature_5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
 
-#### <Feature_5.1> Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
+#### **<Feature_5.1> Every asset has a hierarchical structure** 
+
+Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
 
 
 ### **<Use Case 1> Hosting of the project of the Github-Project**
