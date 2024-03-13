@@ -42,16 +42,19 @@ Following Use Cases are defined for the Improvements:
 The application has some lacks in the following categories:
 
 #### **<Feature_1.1> Error Handling**
+
 <Feature_.1.1.1> Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with modern design.
+
 <Feature_1.1.2> Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There need to be more error messages in the application.
 
 #### **<Feature_1.2> Structure of functions**
 <Feature_1.2.1> The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is redirected to the user mabnal of the application.
+
 <Feature_1.2.2> It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
 
 ### **<Feature_2> Support of Server-Browsing and direct URL-call**
 
-<Feature 2.1> Server Connection needs to be possible
+#### <Feature 2.1> Server Connection needs to be possible
 
 Right now there is no Server Connection possible. It should be possible, to connect to the correct server via URL-call instead of wirting it to an textfield.
 
@@ -60,10 +63,10 @@ Right now there is no Server Connection possible. It should be possible, to conn
 
 Two modes need to be implemented in the application: The user and the expert mode.
 
-<Feature_3.1> User Mode
-In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name and 
-<Feature_3.2> Expert Mode
-In the Expert mode,  the user sees all information about the asset. 
+#### <Feature_3.1> User Mode
+In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name, the id and the nameplate-generator.
+#### <Feature_3.2> Expert Mode
+In the Expert mode,  the user sees all information about the asset, also the materials. 
 
 
 ### **<Feature_4> Integration of the Nameplate-Generator according to IEC 63365**
@@ -73,10 +76,9 @@ In the Expert mode,  the user sees all information about the asset.
 <Feature_4.2> There should be a link to the documentation of the nameplate-generator.
 
 
-
 ### **<Feature_5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
 
-<Feature_5.1> Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
+#### <Feature_5.1> Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
 
 
 ### **<Use Case 1> Hosting of the project of the Github-Project**
