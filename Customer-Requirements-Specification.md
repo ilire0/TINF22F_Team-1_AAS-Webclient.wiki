@@ -69,6 +69,9 @@ Right now there is no Server Connection possible. A server connection needs to b
 
 The application has a table of contents. When the user clicks on one chapter, he will be redirected to this page.
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/8486b2de-8b13-473f-8a91-b04525e19876)
+<sub>Activity Diagram of Server Browsing</sub>
+
 #### **<Feature 2.3> Calling asset by URL**
 
 It is possible to add the assets, but there are still some issues. It accepts every url, even if this url does not exist. It should be possible, that the server successfully connects to the server, when the url is correct.
