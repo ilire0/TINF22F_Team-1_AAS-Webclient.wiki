@@ -4,7 +4,8 @@
 | ------- | ---------  | -----------  | ------- |
 |   1.0   | 03.11.23   | Ümmühan Ay   | first one      |
 |   1.1   | 04.11.23   | Ümmühan Ay, Rafael Pernas Sancho  | last for this semester      |
-|   1.2   | 08.03.24   | Ümmühan Ay  | first for this semester  |    
+|   1.2   | 08.03.24   | Ümmühan Ay  | first for this semester  |
+|   1.3   | 13.03.24   | Ümmühan Ay  | Diagrams are now in it  |      
 
 
 # Table of contents
