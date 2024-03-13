@@ -78,7 +78,9 @@ Two modes need to be implemented in the application: The user and the expert mod
 In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name, the id and the nameplate-generator.
 #### **<Feature_3.2> Expert Mode**
 In the Expert mode,  the user sees all information about the asset, also the materials. 
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/b5cbba58-9bce-483c-bf61-b4ce142b8379)
+<sub>Activity Diagram of switching modes</sub>
 
 ### **<Feature_4> Integration of the Nameplate-Generator according to IEC 63365**
 
