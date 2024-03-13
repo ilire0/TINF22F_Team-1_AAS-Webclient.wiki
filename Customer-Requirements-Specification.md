@@ -76,6 +76,9 @@ The application has a table of contents. When the user clicks on one chapter, he
 
 It is possible to add the assets, but there are still some issues. It accepts every url, even if this url does not exist. It should be possible, that the server successfully connects to the server, when the url is correct.
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f2da1dd9-5ccb-44aa-9675-92f132511623)
+<sub>Activity Diagram of the function adding new server</sub>
+
 
 ### **<Feature_3> Definition of a Default-“User“-Mode** and an "Expert-mode"
 
