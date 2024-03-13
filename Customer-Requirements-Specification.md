@@ -69,6 +69,10 @@ Right now there is no Server Connection possible. A server connection needs to b
 
 The application has a table of contents. When the user clicks on one chapter, he will be redirected to this page.
 
+#### **<Feature 2.3> Calling asset by URL**
+
+It is possible to add the assets, but there are still some issues. It accepts every url, even if this url does not exist. It should be possible, that the server successfully connects to the server, when the url is correct.
+
 
 ### **<Feature_3> Definition of a Default-“User“-Mode** and an "Expert-mode"
 
