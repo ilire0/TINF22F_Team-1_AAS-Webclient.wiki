@@ -88,9 +88,12 @@ In the Expert mode,  the user sees all information about the asset, also the mat
 
 The Nameplate-Generator should be successfully implemented in the AAS-Webclient project. This means, that when an asset is called, that the asset with his specifications has a prepared QR-Code. When the QR-Code is scanned it should return the graphical version of the asset.
 
-#### **<Feature_4.2> documentation**
+#### **<Feature_4.2> Documentation**
 
 There should be a link to the documentation of the nameplate-generator.
+
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/02cf6fc6-c9da-41d1-931a-718a6cc67358)
+<sub>Activity Diagram of using teh nameplate-generator</sub>
 
 
 ### **<Feature_5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
