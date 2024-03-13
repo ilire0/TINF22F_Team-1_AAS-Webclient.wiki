@@ -99,6 +99,9 @@ There should be a link to the documentation of the nameplate-generator.
 
 Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/3d01eef4-da5f-49ab-9ea7-71f3e5c8996e)
+<sub>Acitivity Diagram: Viewing information about the asset</sub>
+
 
 ## Use Cases
 
