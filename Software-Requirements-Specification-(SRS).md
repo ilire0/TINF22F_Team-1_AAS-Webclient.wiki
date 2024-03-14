@@ -5,6 +5,7 @@
 |   1.0   | 04.11.23   | Lara Lorke, Armin Taktar  | First Try      |
 |   1.1   | 05.11.23   | Lara Lorke, Armin Taktar  | Second Try     |
 |   1.2   | 08.03.24   | Lara Lorke
+|   1.3   | 14.03.24   | Armin Taktar
 
 # Table of contents
 
