@@ -10,16 +10,17 @@
 # Table of contents
 
 # 1. Introduction
-The purpose of this document is to provide a detailed description of the software architecture of the AAS-Webclient.
+The Software Requirements Specification (SRS) outlines the objectives and functionalities of the AAS web client project. This document delineates the improvements required to enhance the usability, functionality, and performance of the existing system. The primary goal is to address deficiencies identified in the predecessor project while incorporating additional features to meet customer requirements effectively.
 
 # 2.Scope
+The scope of the project encompasses the refinement and extension of the AAS web client. It includes enhancing usability through improved error handling, structuring functions, and supporting server browsing and direct URL calls. Additionally, the implementation of default user modes, integration of the nameplate generator, and support for hierarchical structures enabling Bills of Material are within the project scope. The software will be thoroughly tested against diverse AAS server infrastructures to ensure compatibility and robustness.
 
 # 2.1 System Overview
-The system provides the user with a graphical user interface with the possibility of sorting products and filtering them by properties. There is a possibility that the user can include his own products by adding his own server.
+The AAS web client serves as a crucial tool for Industry 4.0, facilitating access to digital twin representations of physical objects. The project builds upon the framework established by the Fraunhofer Institute, aiming to rectify existing deficiencies and incorporate new functionalities to enhance user experience and utility.
 
 # 3. Analyse of the Problems
-
-Following Problems were found:
+The predecessor project laid the foundation for the AAS web client but exhibited shortcomings in various areas, including usability, error handling, and functionality. Lack of clear error messages, unintuitive user interface design, and absence of essential features such as server browsing and URL direct calls necessitate immediate attention.
+////Following Problems were found:
 
  1. Mapping error for retrieved shells
 The application retrieves shell objects, but can not properly map and therefore show them.
@@ -30,7 +31,7 @@ When an error occurs the user is left in the dark as to why certain functions (s
  3. AAS-Call through URL is not possible
 As of now specific shells can not be displayed by simply calling them with their URL.
 
- 4. Donwloading is not possible
+ 4. Donwloading is not possible////
 
 # 4. Functional Requirements
 
