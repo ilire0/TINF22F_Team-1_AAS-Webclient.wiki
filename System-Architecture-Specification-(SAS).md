@@ -44,8 +44,8 @@ The AAS web client is a client-side single-page application developed with React
 
 # 4. Architecture
 
-## 4.1 Architecture Concept
-The AAS web client follows a client-side architecture concept, utilizing React.js for the user interface. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server. Storage is done using JSON in a specifically designated file.
+## 4.1 Architecture Origin
+The original Architecture can be found here [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/System-Architecture-Specification-(SAS)). In addition to the provided archtiecture is expanded.
 
 ## 4.2 Architecture Model
 The AAS web client is divided into several components, each fulfilling specific functions:
@@ -79,9 +79,6 @@ The data flow in the AAS web client includes the following steps:
 2.    The user interface interacts with the backend through the RESTful API to retrieve and store data.
 3.    The backend communicates with external AAS servers to retrieve asset data.
 4.    The user interface is updated to display the retrieved asset data and allow the user to select assets.
-
-# 8. Storage
-Data can be stored in a local JSON file. This file is read upon application startup and displayed in the web client. Changes made will also modify the JSON file.
 
 # Architectural Structure
 # Functionality
