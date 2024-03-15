@@ -34,11 +34,13 @@ In summary, the Software Architecture Specification (SAS) provides a comprehensi
 
 # 3. System Overview
 
-## 3.1 Environment
-The AAS web client is a client-side single-page application developed with React.js. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server.
+## 3.1 System Usage
+The AAS web client is an application to display AAS objects. The display includes information and pictures (if provided) of each shell. Additionally it is also possible to access the Nameplate Generator ([Link](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator)) and includes the display of the Hierarchical Structures enabling Bills of Material.
 
 ## 3.2 Software Environment
-The application was developed using React.js and utilizes JavaScript for logic and CSS for styling. Additionally, the Bootstrap framework was used for further styling.
+The AAS web client is a client-side single-page application developed with React.js and utilizes JavaScript for logic and CSS for styling. Additionally, the Bootstrap framework was used for further styling. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server.
+
+
 
 # 4. Architecture
 
