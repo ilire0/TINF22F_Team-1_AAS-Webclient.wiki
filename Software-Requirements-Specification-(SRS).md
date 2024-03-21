@@ -10,28 +10,74 @@
 # Table of contents
 
 # 1. Introduction
-The Software Requirements Specification (SRS) outlines the objectives and functionalities of the AAS web client project. This document delineates the improvements required to enhance the usability, functionality, and performance of the existing system. The primary goal is to address deficiencies identified in the predecessor project while incorporating additional features to meet customer requirements effectively.
+The Asset Administration Shell (AAS) Web Client aims to enhance the usability of asset administration shells by providing a human-oriented interface for managing digital twins of assets. This document outlines the functional and non-functional requirements of the AAS Web Client.
 
 # 2.Scope
-The scope of the project encompasses the refinement and extension of the AAS web client. It includes enhancing usability through improved error handling, structuring functions, and supporting server browsing and direct URL calls. Additionally, the implementation of default user modes, integration of the nameplate generator, and support for hierarchical structures enabling Bills of Material are within the project scope. The software will be thoroughly tested against diverse AAS server infrastructures to ensure compatibility and robustness.
+The primary goal of the project is to improve the usability of the AAS Web Client by addressing existing shortcomings and implementing new features. This includes support for server browsing, direct URL calls to individual AAS, improved error handling, and integration of additional functionalities such as the nameplate generator and support for hierarchical structures enabling bills of material.
 
 # 2.1 System Overview
 The AAS web client serves as a crucial tool for Industry 4.0, facilitating access to digital twin representations of physical objects. The project builds upon the framework established by the Fraunhofer Institute, aiming to rectify existing deficiencies and incorporate new functionalities to enhance user experience and utility.
 
-# 3. Analyse of the Problems
-The predecessor project laid the foundation for the AAS web client but exhibited shortcomings in various areas, including usability, error handling, and functionality. Lack of clear error messages, unintuitive user interface design, and absence of essential features such as server browsing and URL direct calls necessitate immediate attention.
-////Following Problems were found:
+# 3. Product Environment
 
- 1. Mapping error for retrieved shells
-The application retrieves shell objects, but can not properly map and therefore show them.
+The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitating the management of digital twins. It builds upon the work of previous groups and is based on a project initiated by the Fraunhofer Institute. The application should be tested against diverse AAS server infrastructures to ensure compatibility.
 
- 2. No clear error descriptions
-When an error occurs the user is left in the dark as to why certain functions (such as mapping the objects) can not be executed.
+4. Product Usage
 
- 3. AAS-Call through URL is not possible
-As of now specific shells can not be displayed by simply calling them with their URL.
+4.1 Features
 
- 4. Donwloading is not possible////
+ Feature 1.1: Error Handling
+
+    Error messages should be clear and presented in a modern UI.
+    Ensure appropriate error messages are displayed, particularly when adding a server URL.
+
+Feature 1.2: Structure of Functions
+
+    Provide a clear structure of functions within the application.
+    Include a user manual accessible via a question mark button.
+    Ensure intuitive placement of functions such as the search bar.
+
+Feature 2: Support of Server-Browsing and Direct URL-Call
+
+Feature 2.1: Server Connection
+
+    Enable establishment of server connections within the application.
+
+Feature 2.2: Server Browsing via Table of Contents
+
+    Implement server browsing functionality using a table of contents.
+
+Feature 2.3: Calling Asset by URL
+
+    Allow adding assets via URL, ensuring proper validation and connection to valid URLs.
+
+Feature 3: Definition of Default “User” Mode and “Expert Mode”
+
+Feature 3.1: User Mode
+
+    Display only relevant asset information in the user mode.
+    Include manufacturer, name, ID, and nameplate generator.
+
+Feature 3.2: Expert Mode
+
+    Provide access to comprehensive asset information including materials in the expert mode.
+
+Feature 4: Integration of Nameplate-Generator according to IEC 63365
+
+Feature 4.1: Implementation of Nameplate-Generator
+
+    Successfully implement the nameplate generator within the AAS Web Client.
+    Generate QR codes for assets with specifications.
+
+Feature 4.2: Documentation
+
+    Include documentation for the nameplate generator within the application.
+
+Feature 5: Support of Submodel “Hierarchical Structures enabling Bills of Material”
+
+Feature 5.1: Hierarchical Structure
+
+    Enable viewing hierarchical structures of assets, allowing users to explore parts and materials.
 
 # 4. Functional Requirements
 
