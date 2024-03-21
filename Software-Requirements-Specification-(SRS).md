@@ -79,6 +79,26 @@ Feature 5.1: Hierarchical Structure
 
   Enable viewing hierarchical structures of assets, allowing users to explore parts and materials.
 
+# 4. Use Cases
+
+| Use Case ID| UC01|
+| --- | --- |
+| Description | Users can access the project via a link on GitHub. |
+| Involved Roles | User, GitHub |
+| System Boundary | GitHub |
+| Precondition | The project is hosted on GitHub, and the user has access to the internet and a web browser. |
+| Postcondition on Success | Users can navigate to the GitHub link provided and access the project repository. |
+| Triggering Event | Users are informed of the project's GitHub link and decide to access it for viewing or collaboration. |
+
+| Use Case ID| UC02|
+| --- | --- |
+| Description | Ensure the application can be easily installed on the host system. |
+| Involved Roles | User, Host System |
+| System Boundary | Host System |
+| Precondition | The user has downloaded the application installation files or accessed installation instructions. |
+| Postcondition on Success | The application is successfully installed on the host system with minimal user intervention. |
+| Triggering Event | The user initiates the installation process by running the installer or following installation instructions provided. |
+
 # 4. Functional Requirements
 
 | FR ID | UC01|
