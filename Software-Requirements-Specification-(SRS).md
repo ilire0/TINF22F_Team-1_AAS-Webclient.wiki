@@ -22,63 +22,6 @@ The AAS web client serves as a crucial tool for Industry 4.0, facilitating acces
 
 The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitating the management of digital twins. It builds upon the work of previous groups and is based on a project initiated by the Fraunhofer Institute. The application should be tested against diverse AAS server infrastructures to ensure compatibility.
 
-4. Product Usage
-
-4.1 Features
-
- Feature 1.1: Error Handling
-
-   Error messages should be clear and presented in a modern UI.
-   Ensure appropriate error messages are displayed, particularly when adding a server URL.
-
-Feature 1.2: Structure of Functions
-
-   Provide a clear structure of functions within the application.
-   Include a user manual accessible via a question mark button.
-   Ensure intuitive placement of functions such as the search bar.
-
-Feature 2: Support of Server-Browsing and Direct URL-Call
-
-Feature 2.1: Server Connection
-
-   Enable establishment of server connections within the application.
-
-Feature 2.2: Server Browsing via Table of Contents
-
-   Implement server browsing functionality using a table of contents.
-
-Feature 2.3: Calling Asset by URL
-
-   Allow adding assets via URL, ensuring proper validation and connection to valid URLs.
-
-Feature 3: Definition of Default “User” Mode and “Expert Mode”
-
-Feature 3.1: User Mode
-
-   Display only relevant asset information in the user mode.
-   Include manufacturer, name, ID, and nameplate generator.
-
-Feature 3.2: Expert Mode
-
-   Provide access to comprehensive asset information including materials in the expert mode.
-
-Feature 4: Integration of Nameplate-Generator according to IEC 63365
-
-Feature 4.1: Implementation of Nameplate-Generator
-
-   Successfully implement the nameplate generator within the AAS Web Client.
-   Generate QR codes for assets with specifications.
-
-Feature 4.2: Documentation
-
-   Include documentation for the nameplate generator within the application.
-
-Feature 5: Support of Submodel “Hierarchical Structures enabling Bills of Material”
-
-Feature 5.1: Hierarchical Structure
-
-  Enable viewing hierarchical structures of assets, allowing users to explore parts and materials.
-
 # 4. Use Cases
 
 | Use Case ID| UC01|
@@ -145,8 +88,49 @@ Feature 5.1: Hierarchical Structure
 | Originator | User |
 | Fit Criterion | The user should be able to easily understand how the web application works, without looking it up. |
 
+# 5  Functional Requirements 
+These requirements aim to ensure that the AAS Web Client meets user needs effectively while adhering to standards of usability, reliability, and efficiency.
 
+| FR ID | FR01|
+| --- | --- |
+| Description | User can browse through AAS-list or look for specific AAS with an URL. |
+| Originator | User |
+| Fit Criterion | Interface shows a list of AAS-objects with which the user can interact. There is a search bar that accepts URLs, fetches objects, and displays them on the interface. |
 
+| FR ID | FR02|
+| --- | --- |
+| Description | User can switch between "expert" and "default" mode. |
+| Originator | User |
+| Fit Criterion | Expert mode displays more information when an object is clicked on, while default mode shows only the most important information. |
 
+| FR ID | FR03|
+| --- | --- |
+| Description | Nameplates can be generated with the "Nameplate Generator". |
+| Originator | User, Nameplate Generator |
+| Fit Criterion | The Nameplate Generator must be accessible within the web application, and users can create nameplates with it on the web application. |
 
+| FR ID | FR04|
+| --- | --- |
+| Description | The submodel HEBOM is supported by the web application. |
+| Originator | User, HEBOM |
+| Fit Criterion | Bills of material can be accessed or created through the application. |
 
+# 5  Non-functional Requirements 
+
+| NFR ID | NFR01|
+| --- | --- |
+| Description | The web application can be hosted with GitHub. |
+| Originator | Developer Team, GitHub |
+| Fit Criterion | Users can access and use the web application via GitHub. |
+
+| NFR ID | NFR02|
+| --- | --- |
+| Description | Source code and system should be easily installed on new host-systems. |
+| Originator | User |
+| Fit Criterion | With few commands, it should be possible to start the application on local systems. |
+
+| NFR ID | NFR03|
+| --- | --- |
+| Description | Usability should be improved. |
+| Originator | User |
+| Fit Criterion | The user should be able to easily understand how the web application works without having to look up instructions. |
