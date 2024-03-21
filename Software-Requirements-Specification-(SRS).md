@@ -33,51 +33,51 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 
 Feature 1.2: Structure of Functions
 
-    Provide a clear structure of functions within the application.
-    Include a user manual accessible via a question mark button.
-    Ensure intuitive placement of functions such as the search bar.
+ Provide a clear structure of functions within the application.
+ Include a user manual accessible via a question mark button.
+ Ensure intuitive placement of functions such as the search bar.
 
 Feature 2: Support of Server-Browsing and Direct URL-Call
 
 Feature 2.1: Server Connection
 
-    Enable establishment of server connections within the application.
+ Enable establishment of server connections within the application.
 
 Feature 2.2: Server Browsing via Table of Contents
 
-    Implement server browsing functionality using a table of contents.
+ Implement server browsing functionality using a table of contents.
 
 Feature 2.3: Calling Asset by URL
 
-    Allow adding assets via URL, ensuring proper validation and connection to valid URLs.
+ Allow adding assets via URL, ensuring proper validation and connection to valid URLs.
 
 Feature 3: Definition of Default “User” Mode and “Expert Mode”
 
 Feature 3.1: User Mode
 
-    Display only relevant asset information in the user mode.
-    Include manufacturer, name, ID, and nameplate generator.
+ Display only relevant asset information in the user mode.
+ Include manufacturer, name, ID, and nameplate generator.
 
 Feature 3.2: Expert Mode
 
-    Provide access to comprehensive asset information including materials in the expert mode.
+ Provide access to comprehensive asset information including materials in the expert mode.
 
 Feature 4: Integration of Nameplate-Generator according to IEC 63365
 
 Feature 4.1: Implementation of Nameplate-Generator
 
-    Successfully implement the nameplate generator within the AAS Web Client.
-    Generate QR codes for assets with specifications.
+ Successfully implement the nameplate generator within the AAS Web Client.
+ Generate QR codes for assets with specifications.
 
 Feature 4.2: Documentation
 
-    Include documentation for the nameplate generator within the application.
+ Include documentation for the nameplate generator within the application.
 
 Feature 5: Support of Submodel “Hierarchical Structures enabling Bills of Material”
 
 Feature 5.1: Hierarchical Structure
 
-    Enable viewing hierarchical structures of assets, allowing users to explore parts and materials.
+ Enable viewing hierarchical structures of assets, allowing users to explore parts and materials.
 
 # 4. Functional Requirements
 
