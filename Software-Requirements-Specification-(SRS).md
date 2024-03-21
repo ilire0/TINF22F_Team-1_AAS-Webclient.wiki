@@ -28,8 +28,8 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 
  Feature 1.1: Error Handling
 
-   Error messages should be clear and presented in a modern UI.
-   Ensure appropriate error messages are displayed, particularly when adding a server URL.
+    Error messages should be clear and presented in a modern UI.
+    Ensure appropriate error messages are displayed, particularly when adding a server URL.
 
 Feature 1.2: Structure of Functions
 
