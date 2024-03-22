@@ -53,7 +53,7 @@ Some error messages don't appear in the way they should, f.e. when a user tries 
 #### **<Feature_1.2> Structure of functions**
 
 ##### **<Feature_1.2.1>**
-The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is redirected to the user mabnal of the application.
+The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is redirected to the user manual of the application.
 
 ##### **<Feature_1.2.2>**
 It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
