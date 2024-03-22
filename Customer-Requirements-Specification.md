@@ -48,7 +48,7 @@ The application has some lacks in the following categories:
 Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with modern design.
 
 ##### **<Feature_1.1.2>**
-Some error messages don't appear in the way they should, f.e. when a user tries to add a seever url, which is not correct, no error appears. There need to be more error messages in the application.
+Some error messages don't appear in the way they should, f.e. when a user tries to add a server url, which is not correct, an error appears. There need to be more error messages in the application.
 
 #### **<Feature_1.2> Structure of functions**
 
