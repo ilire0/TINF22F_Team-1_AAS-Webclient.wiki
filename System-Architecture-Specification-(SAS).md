@@ -108,12 +108,24 @@ The data flow for standard activities in the AAS web client includes the followi
 
 The data flow for access to the nameplate generator includes the following steps:
 
-1.    The user accesses the user interface via a web browser,
+1.    The user accesses the user interface via a web browser.
 2.    The user interface displayes a button to interact with the backend through the RESTful API to recieve access to the nameplate generator.
 3.    The backend communicates with the external nameplate generator API to provide it's functions.
 4.    The user interface is updated to display the nameplate generator.
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/78b1196c-86c9-4c61-9d5d-6c78b5b1c710)
+
+The data flow for invalid URLs (Server or specific AAS object) includes flowing steps:
+
+1. The user accesses the user interface via a web browser and types in an invalid URL.
+2. The user interfaces communicates the incalid URL to the backend.
+3. The backend requests invalid URL from server / requests invalid server URL.
+4. The backend recieves error or awaits 10 seconds request time.
+5. The backend returns error to user interface.
+6. The user interface displayes error message.
+
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/9f6d4d3d-3386-43c2-acfc-a29fd85f022f)
+
 
 
 # Architectural Structure
