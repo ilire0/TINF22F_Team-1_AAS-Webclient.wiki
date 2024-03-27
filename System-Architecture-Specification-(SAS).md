@@ -97,14 +97,23 @@ The user interface of the AAS web client is accessible via a web browser, allowi
 The backend of the AAS web client provides a RESTful API through which users can interact with the system. The backend is implemented with JavaScript. Data is stored in a JSON file.
 
 # 7. Data Flow
-The data flow in the AAS web client includes the following steps:
+The data flow for standard activities in the AAS web client includes the following steps:
 
 1.    The user accesses the user interface via a web browser.
-2.    The user interface interacts with the backend through the RESTful API to retrieve and store data.
+2.    The user interface proviedes a searchbar and a server selection to interact with the backend through the RESTful API to retrieve and store data.
 3.    The backend communicates with external AAS servers to retrieve asset data.
 4.    The user interface is updated to display the retrieved asset data and allow the user to select assets.
 
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/27bca529-9529-4510-aef1-502752a1062f)
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/5d17131e-ec7b-442a-8eb2-4c7c0ecdcef3)
+
+The data flow for access to the nameplate generator includes the following steps:
+
+1.    The user accesses the user interface via a web browser,
+2.    The user interface displayes a button to interact with the backend through the RESTful API to recieve access to the nameplate generator.
+3.    The backend communicates with the external nameplate generator API to provide it's functions.
+4.    The user interface is updated to display the nameplate generator.
+
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/78b1196c-86c9-4c61-9d5d-6c78b5b1c710)
 
 
 # Architectural Structure
