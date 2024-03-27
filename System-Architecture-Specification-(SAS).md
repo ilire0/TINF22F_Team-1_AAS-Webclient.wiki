@@ -1,5 +1,10 @@
 # Changelog
 
+https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
+
+https://github.com/admin-shell-io 
+
+https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
@@ -64,7 +69,11 @@ The AAS web client is divided into several components, each fulfilling specific 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/d7e331b7-332d-4297-927e-a79d9de0ddb1)
 
 •    ItemView: Displays a list of assets and allows users to select an asset. (Already implemented)
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/42c44a5b-0f07-4544-a3ae-f4ba5bae480b)
+
 •    AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/844d500a-3af4-4478-b206-25ef427fee81)
+
 •    ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/f94fffc4-aa11-4b87-b373-11ba06054712)
 
