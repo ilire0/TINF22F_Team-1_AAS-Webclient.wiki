@@ -35,7 +35,14 @@ In summary, the Software Architecture Specification (SAS) provides a comprehensi
 # 3. System Overview
 
 ## 3.1 System Usage
-The AAS web client is an application to display AAS objects. The display includes information and pictures (if provided) of each shell. Additionally it is also possible to access the Nameplate Generator ([Link](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator)) and includes the display of the Hierarchical Structures enabling Bills of Material.
+The AAS web client is an application to display AAS objects. The display includes information and pictures (if provided) of each shell. Additionally it is also possible to access the Nameplate Generator ([Link](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator)) and includes the display of the Hierarchical Structures enabling Bills of Material. 
+
+## 3.2 System Scope
+The AAS client does not allow creating, editing, deleting or downloading AAS objects and/or Hierarchical Structures enabeling Bills of Material. 
+It ONLY displays information!
+
+## 3.2 Adressed User
+The AAS web client was developed for people working with AAS objects. 
 
 ## 3.2 Software Environment
 The AAS web client is a client-side single-page application developed with React.js and utilizes JavaScript for logic and CSS for styling. Additionally, the Bootstrap framework was used for further styling. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server.
@@ -45,16 +52,22 @@ The AAS web client is a client-side single-page application developed with React
 # 4. Architecture
 
 ## 4.1 Architecture Origin
-The original Architecture can be found here [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/System-Architecture-Specification-(SAS)). In addition to the provided archtiecture is expanded.
+The original architecture can be found here [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/System-Architecture-Specification-(SAS)). In addition to the provided archtiecture is expanded by the following points.
 
 ## 4.2 Architecture Model
 The AAS web client is divided into several components, each fulfilling specific functions:
 
 •    Header: Contains the header element of the application with the name and the current server. (Already implemented)
-•    Filter: Allows users to filter assets based on certain criteria. (Implementation required)
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/32a466fe-39f1-448c-a9f7-a278fd259e62)
+
+•    Searchbar: Allows users to access specific assets based on a provided link. (Implementation required)
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/d7e331b7-332d-4297-927e-a79d9de0ddb1)
+
 •    ItemView: Displays a list of assets and allows users to select an asset. (Already implemented)
-•    AssetBody: Displays detailed information about a selected asset. (Already implemented)
+•    AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
 •    ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/f94fffc4-aa11-4b87-b373-11ba06054712)
+
 
 # 5. System Design
 
