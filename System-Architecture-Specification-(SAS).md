@@ -39,10 +39,10 @@ In summary, the Software Architecture Specification (SAS) provides a comprehensi
 
 # 3. System Overview
 
-## 3.1 System Usage
+## 3.1 Scope of the System
 The AAS web client is an application to display AAS objects. The display includes information and pictures (if provided) of each shell. Additionally it is also possible to access the Nameplate Generator ([Link](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator)) and includes the display of the Hierarchical Structures enabling Bills of Material. 
 
-## 3.2 System Scope
+## 3.2 Not in Scope
 The AAS client does not allow creating, editing, deleting or downloading AAS objects and/or Hierarchical Structures enabeling Bills of Material. 
 It ONLY displays information!
 
@@ -64,6 +64,8 @@ The AAS web client is divided into several components, each fulfilling specific 
 
 •    Header: Contains the header element of the application with the name and the current server. (Already implemented)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/32a466fe-39f1-448c-a9f7-a278fd259e62)
+
+Additionally the header should allow the acces to the nameplate generator through a button.
 
 •    Searchbar: Allows users to access specific assets based on a provided link. (Implementation required)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/d7e331b7-332d-4297-927e-a79d9de0ddb1)
@@ -89,7 +91,7 @@ The system design encompasses the following aspects:
 # 6. Interfaces
 
 ## 6.1 User Interface
-The user interface of the AAS web client is accessible via a web browser, allowing users to interact with the application.
+The user interface of the AAS web client is accessible via a web browser, allowing users to interact with the application. The frontend is developed with HTML, JavaScript, React and BootStrap.
 
 ## 6.2 Backend Interface
 The backend of the AAS web client provides a RESTful API through which users can interact with the system. The backend is implemented with JavaScript. Data is stored in a JSON file.
@@ -101,6 +103,9 @@ The data flow in the AAS web client includes the following steps:
 2.    The user interface interacts with the backend through the RESTful API to retrieve and store data.
 3.    The backend communicates with external AAS servers to retrieve asset data.
 4.    The user interface is updated to display the retrieved asset data and allow the user to select assets.
+
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/27bca529-9529-4510-aef1-502752a1062f)
+
 
 # Architectural Structure
 # Functionality
