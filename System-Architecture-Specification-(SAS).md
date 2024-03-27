@@ -85,9 +85,9 @@ Additionally the header should allow the acces to the nameplate generator throug
 
 The system design encompasses the following aspects:
 
-* User Interface: The user interface is intuitively designed, allowing users to interact with the application. (Partially implemented)
+## User Interface: ## The user interface is intuitively designed, allowing users to interact with the application. (Partially implemented)
 
-* Data Processing: The application processes data entered by users as well as data retrieved from external AAS servers to generate digital nameplates. (Implementation required)
+## Data Processing: ## The application processes data entered by users as well as data retrieved from external AAS servers to generate digital nameplates. (Implementation required)
 
 * Communication: The application communicates via HTTP(S) with an external AAS server to retrieve and store asset data. (Partially implemented)
 
