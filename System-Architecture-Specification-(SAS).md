@@ -63,21 +63,21 @@ The original architecture can be found here [Link](https://github.com/mercal03/T
 ## 4.2 Architecture Model
 The AAS web client is divided into several components, each fulfilling specific functions:
 
-*     Header: Contains the header element of the application with the name and the current server. (Already implemented)
+*Header: Contains the header element of the application with the name and the current server. (Already implemented)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/32a466fe-39f1-448c-a9f7-a278fd259e62)
 
 Additionally the header should allow the acces to the nameplate generator through a button.
 
-*    Searchbar: Allows users to access specific assets based on a provided link. (Implementation required)
+*Searchbar: Allows users to access specific assets based on a provided link. (Implementation required)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/d7e331b7-332d-4297-927e-a79d9de0ddb1)
 
-*    ItemView: Displays a list of assets and allows users to select an asset. (Already implemented)
+*ItemView: Displays a list of assets and allows users to select an asset. (Already implemented)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/42c44a5b-0f07-4544-a3ae-f4ba5bae480b)
 
-*     AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
+*AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/844d500a-3af4-4478-b206-25ef427fee81)
 
-* ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
+*ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/f94fffc4-aa11-4b87-b373-11ba06054712)
 
 
