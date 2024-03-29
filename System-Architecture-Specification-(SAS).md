@@ -47,12 +47,14 @@ The AAS web client is an application to display AAS objects. The display include
 The AAS client does not allow creating, editing, deleting or downloading AAS objects and/or Hierarchical Structures enabeling Bills of Material. 
 It ONLY displays information!
 
-## 3.2 Adressed User
+## 3.3 Adressed User
 The AAS web client was developed for people working with AAS objects. 
 
-## 3.2 Software Environment
-The AAS web client is a client-side single-page application developed with React.js and utilizes JavaScript for logic and CSS for styling. Additionally, the Bootstrap framework was used for further styling. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server.
+## 3.4 System Environment
+The application is a webapplication that runs locally on the user's computer. The client can be accessed via browser. A connection to an AAS server is needed to access AAS objects. Theses objects are retrived using REST.
 
+## 3.5 Software Environment
+The AAS web client is a client-side single-page application developed with React.js and utilizes JavaScript for logic and CSS for styling. Additionally, the Bootstrap framework was used for further styling. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server.
 
 
 # 4. Architecture
