@@ -1,11 +1,5 @@
 # Changelog
 
-https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
-
-https://github.com/admin-shell-io 
-
-https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
-
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
 |   1.0   | 04.11.23   | Lara Lorke   |         |
@@ -13,6 +7,7 @@ https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarc
 |   1.2   | 07.11.23   | Lara Lorke   |         |
 |   1.3   | 08.03.24   | Lara Lorke   |         |
 |   1.4   | 27.03.24   | Lara Lorke   |         |
+|   1.5   | 29.03.24   | Lara Lorke   |         |
 
 deployment diagramm!!!!
 
@@ -145,7 +140,14 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/9f6d4d3d-3386-43c2-acfc-a29fd85f022f)
 
+#8. Submodel
 
+The Hierarchical Structure Enabeling Bill (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
+https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
+
+https://github.com/admin-shell-io 
+
+https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
 
 # Architectural Structure
 # Functionality
