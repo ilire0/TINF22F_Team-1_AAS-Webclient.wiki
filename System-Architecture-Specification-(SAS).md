@@ -68,6 +68,11 @@ For the additional implementation the following concept will be used:
 
 
 ## 4.3 Architecture Model
+The layered architecture diagram illustrates the logical structure, describing the technical processes based on system objectives and user requirements. The presentation layer manages interactions between users and the software. The business layer houses objects responsible for executing business processes, reflecting the project's objectives. To obtain the necessary information for the business layer, the persistence layer contains AAS-Server requests to retrieve AAS data from an external AAS Server.
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/7229af7e-b46a-4c63-8f8f-355b1cceabcd)
+
+## 4.4 Architecture Components
+
 The AAS web client is divided into several components, each fulfilling specific functions:
 
 Header: Contains the header element of the application with the name and the current server. (Already implemented)
