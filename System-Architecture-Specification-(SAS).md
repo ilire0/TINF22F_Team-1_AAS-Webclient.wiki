@@ -140,7 +140,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/9f6d4d3d-3386-43c2-acfc-a29fd85f022f)
 
-#8. Submodel
+# 8. Submodel
 
 The Hierarchical Structure Enabeling Bill (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
 https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
@@ -149,9 +149,6 @@ https://github.com/admin-shell-io
 
 https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
 
-# Architectural Structure
-# Functionality
-# Dependencies and Interface
-# Non-functional requirements
-# Development and Maintenance
-# Documentation and Communication
+To display the hierarchical structure of an AAS object the user needs to provide the data containing the structure.
+
+# 9. Technical Concept
