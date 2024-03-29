@@ -12,6 +12,38 @@
 deployment diagramm!!!!
 
 # Table of contents
+1. [Introduction](#introduction)
+2. [Scope](#scope)
+    - [Architectural Structure](#architectural-structure)
+    - [Functionality](#functionality)
+    - [Dependencies and Interfaces](#dependencies-and-interfaces)
+    - [Non-functional Requirements](#non-functional-requirements)
+    - [Development and Maintenance](#development-and-maintenance)
+    - [Documentation and Communication](#documentation-and-communication)
+3. [System Overview](#system-overview)
+    - [Scope of the System](#scope-of-the-system)
+    - [Not in Scope](#not-in-scope)
+    - [Adressed User](#addressed-user)
+    - [System Environment](#system-environment)
+    - [Software Environment](#software-environment)
+4. [Architecture](#architecture)
+    - [Architecture Origin](#architecture-origin)
+    - [Architectural Concept](#architectural-concept)
+    - [Architecture Model](#architecture-model)
+    - [Architecture Components](#architecture-components)
+5. [System Design](#system-design)
+    - [User Interface](#user-interface)
+    - [Data Processing](#data-processing)
+    - [Communication](#communication)
+6. [Interfaces](#interfaces)
+    - [User Interface](#user-interface-1)
+    - [Backend Interface](#backend-interface)
+7. [Data Flow](#data-flow)
+    - [Standard Activities](#standard-activities)
+    - [Accessing the Nameplate Generator](#accessing-the-nameplate-generator)
+    - [Error Handling of invalid URLs](#error-handling-of-invalid-urls)
+8. [Submodel](#submodel)
+9. [Technical Concept](#technical-concept)
 
 # 1. Introduction
 This document describes the architecture of the AAS web client, a web application for managing assets and generating digital nameplates according to DIN standards. The architecture was developed to meet the quality assurance attributes of maintainability, performance, compatibility, and reliability.
