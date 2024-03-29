@@ -107,6 +107,8 @@ The user interface of the AAS web client is accessible via a web browser, allowi
 The backend of the AAS web client provides a RESTful API through which users can interact with the system. The backend is implemented with JavaScript. Data is stored in a JSON file.
 
 # 7. Data Flow
+
+## 7.1 Standard Activities
 The data flow for standard activities in the AAS web client includes the following steps:
 
 1.    The user accesses the user interface via a web browser.
@@ -116,6 +118,7 @@ The data flow for standard activities in the AAS web client includes the followi
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/5d17131e-ec7b-442a-8eb2-4c7c0ecdcef3)
 
+## 7.2 Accessing the Nameplate Generator
 The data flow for access to the nameplate generator includes the following steps:
 
 1.    The user accesses the user interface via a web browser.
@@ -125,6 +128,7 @@ The data flow for access to the nameplate generator includes the following steps
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/78b1196c-86c9-4c61-9d5d-6c78b5b1c710)
 
+## 7.3 Error Handling of invalid URLs
 The data flow for invalid URLs (Server or specific AAS object) includes flowing steps:
 
 1. The user accesses the user interface via a web browser and types in an invalid URL.
