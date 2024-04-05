@@ -116,6 +116,8 @@ ItemView: Displays a list of assets and allows users to select an asset. (Alread
 AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/844d500a-3af4-4478-b206-25ef427fee81)
 
+HEBOM: If a AAS objects consists of several AAS objects it should be displayable as the Hierarchical Structures Enabling Bills of Material submodel implies. (Implementation required)
+
 ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/f94fffc4-aa11-4b87-b373-11ba06054712)
 
@@ -174,7 +176,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 
 # 8. Submodel
 
-The Hierarchical Structure Enabeling Bill (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
+The Hierarchical Structures Enabling Bills of Material (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
 https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
 
 https://github.com/admin-shell-io 
