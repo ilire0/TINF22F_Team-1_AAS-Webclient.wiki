@@ -10,10 +10,10 @@
 # Table of contents
 
 # 1. Introduction
-The Asset Administration Shell (AAS) Web Client aims to enhance the usability of asset administration shells by providing a human-oriented interface for managing digital twins of assets. This document outlines the functional and non-functional requirements of the AAS Web Client.
+The purpose of this document is to delineate the intricate requirements essential for the progressive evolution of the AAS-Webclient. It serves as a comprehensive guide for developers, stakeholders, and project managers to understand the project's objectives and the desired outcomes. By clearly defining the goals and functionalities, this document aims to streamline the development process, foster effective communication among team members, and ensure alignment with the project's overarching vision. Furthermore, it provides a reference point for evaluating the success and effectiveness of the implemented solutions, ultimately contributing to the enhancement of asset administration in the context of Industry 4.0.
 
 # 2.Scope
-The primary goal of the project is to improve the usability of the AAS Web Client by addressing existing shortcomings and implementing new features. This includes support for server browsing, direct URL calls to individual AAS, improved error handling, and integration of additional functionalities such as the nameplate generator and support for hierarchical structures enabling bills of material.
+The scope of the AAS-Webclient project encompasses both the frontend and backend enhancements aimed at augmenting the usability, functionality, and reliability of the application. It spans the development, testing, and deployment phases, encompassing various aspects such as user interaction, data management, error handling, and system performance. Additionally, the scope extends to addressing specific deficiencies identified in the predecessor group's project, including the improvement of server browsing, error handling, mode differentiation, and integration of the nameplate generator. The project also entails ensuring compatibility with diverse AAS server infrastructures and facilitating user-friendly installation on the host system. Furthermore, the scope encompasses the creation of structured online user documentation to facilitate user adoption and support. Overall, the project seeks to deliver a robust, intuitive, and feature-rich asset administration shell tailored to meet the needs of both novice users and experts in the field of asset management.
 
 # 2.1 System Overview
 The AAS web client serves as a crucial tool for Industry 4.0, facilitating access to digital twin representations of physical objects. The project builds upon the framework established by the Fraunhofer Institute, aiming to rectify existing deficiencies and incorporate new functionalities to enhance user experience and utility.
@@ -43,7 +43,11 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 | Triggering Event | The user initiates the installation process by running the installer or following installation instructions provided. |
 
 # 5  Functional Requirements 
-These requirements aim to ensure that the AAS Web Client meets user needs effectively while adhering to standards of usability, reliability, and efficiency.
+These requirements aim to ensure that the AAS Web Client meets user needs effectively while adhering to standards of usability, reliability, and efficiency. The requirements are divided in two categories frontend and backend.
+
+The frontend of the AAS-Webclient serves as the user-facing interface, responsible for presenting information, facilitating user interactions, and delivering an intuitive user experience. It encompasses various components and features aimed at enabling users to efficiently access, visualize, and manage digital twins of assets.
+The backend of the AAS-Webclient constitutes the underlying infrastructure responsible for processing user requests, managing data, and orchestrating interactions with external servers and resources. It encompasses server-side logic, databases, APIs, and other components essential for the seamless operation of the application. The backend plays a crucial role in ensuring the reliability, security, and performance of the system, handling tasks such as server validation, asset retrieval, error handling, and mode differentiation.
+
 
 | FR ID | FR01|
 | --- | --- |
@@ -83,8 +87,3 @@ These requirements aim to ensure that the AAS Web Client meets user needs effect
 | Originator | User |
 | Fit Criterion | With few commands, it should be possible to start the application on local systems. |
 
-| NFR ID | NFR03|
-| --- | --- |
-| Description | Usability should be improved. |
-| Originator | User |
-| Fit Criterion | The user should be able to easily understand how the web application works without having to look up instructions. |
