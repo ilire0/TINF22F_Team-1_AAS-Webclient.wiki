@@ -89,6 +89,9 @@ The user wants an user mode, where he only sees the relevant information of the 
 #### **<Use Case 3.2> Expert Mode**
 The user wants an expert mode, where he sees all information about the asset, also the materials and the url for the asset (s. Use Case 4).
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/4ef23a22-a68a-42a0-a637-7848beabe22e)
+<sub> Too much information for the default user. </sub>
+
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/96cc4b52-bd26-4709-9abe-ae272972a825)
 <sub>Switch Function: how the user should switch to User or Expert Mode</sub>
 
