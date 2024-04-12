@@ -67,7 +67,11 @@ https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate
 
 #### **<Feature_2.2> Documentation**
 
-There manual has to be updated about the namepate-generator, which has to be defined in a chapter. //Link zur Doku hier
+There manual has to be updated about the namepate-generator, which has to be defined in a chapter. 
+
+Here can you find the repository for the nameplate-generator: 
+
+https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator
 
 
 ### **<Feature_3> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
