@@ -68,7 +68,7 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Originator | User, Nameplate Generator |
 | Fit Criterion | The Nameplate Generator must be accessible within the web application, and users can create nameplates with it on the web application. |
 
-##Backend
+## Backend
 | FR ID | FR04|
 | --- | --- |
 | Description | The submodel HEBOM is supported by the web application. |
@@ -77,7 +77,7 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 
 # 5  Non-functional Requirements 
 
-##Frontend
+## Frontend
 | NFR ID | NFR01|
 | --- | --- |
 | Description | The web application can be hosted with GitHub. |
