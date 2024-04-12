@@ -74,8 +74,10 @@ The AAS web client is a client-side single-page application developed with React
 The original architecture can be found here [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/System-Architecture-Specification-(SAS)). In addition to the provided archtiecture is expanded by the following points.
 
 ## 4.2 Architectural Concept
-For the additional implementation the following concept will be used:
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/08b2e6b9-cea1-46b3-833d-53842878237e)
+For the additional implementation the following concept will be used which is based on the previouse projekt. Therefore the concept decision can be found there:  [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/System-Architecture-Specification-(SAS))
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/4e33091e-184b-4e6c-a6d9-c88c2afd8739)
+
+
 
 
 ## 4.3 Architecture Model
