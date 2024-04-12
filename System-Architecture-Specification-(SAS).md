@@ -103,13 +103,22 @@ HEBOM: If a AAS objects consists of several AAS objects it should be displayable
 ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 
 ## [MOD01: Server connection](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection)
-# Scope
+### Scope
 The module "Server connection" is responsible for retreiving AAS objects from a selected server. 
 
-# Implementation 
-The modul is based on trhe previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection)
+### Implementation 
+The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
+
 ## [MOD02 Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
+### Scope
+The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
+
+### Implementation
+The module is based on the previous project which can be found here: [Link] (https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation)
+
 ## [MOD03: Filter&Search](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search)
+### Scope
+
 ## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
 
 
