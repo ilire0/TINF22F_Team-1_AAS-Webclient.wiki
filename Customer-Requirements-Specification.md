@@ -109,6 +109,9 @@ The user wants a context-senisitive navigation in the application. All component
 
 The user wants to use a table of contents. When the user clicks on one chapter, he will be redirected to this page.
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/369f7ea1-30a4-45c8-8800-077d6f7e5d1e)
+<sub> The table of contents could be designed somewhere under the searchbar e.g. </sub>
+
 #### **<Use Case 4.2> Calling asset by URL**
 
 The user wants to call the asset by an url. The whole url should be only available in the expert mode. The url istself shall the response the JSON Formatation of the assets.
