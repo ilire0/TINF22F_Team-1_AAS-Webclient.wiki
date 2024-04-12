@@ -105,15 +105,18 @@ The user wants an user mode, where he only sees the relevant information of the 
 The user wants an expert mode, where he sees all information about the asset, also the materials and the url for the asset (s. Use Case 4).
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d72ae9ac-1d7e-4618-9780-1094b617bbec)
+
 <sub> Too much information for the default user. In User mode only the most important information should be seen. </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/96cc4b52-bd26-4709-9abe-ae272972a825)
+
 <sub> Switch Function: how the user should switch to User or Expert Mode </sub>
 
 #### **<Use Case 3.3> Menu Navigation**
 The user wants a context-senisitive navigation in the application. All components should appear in the form they should. This is not the case e.g., the filter function is not shown is some cases, when the server-url is given.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/691c2f3e-75aa-496b-a8ce-7e3844bb2628)
+
 <sub> This is the  general way the header should look like. In some cases, this structure does not appear e.g. the filter function for the year are not seen when an asset is called. </sub>
 
 
@@ -125,6 +128,7 @@ The user wants a context-senisitive navigation in the application. All component
 The user wants to use a table of contents. When the user clicks on one chapter, he will be redirected to this page.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/369f7ea1-30a4-45c8-8800-077d6f7e5d1e)
+
 <sub> The table of contents could be designed somewhere under the searchbar e.g. </sub>
 
 #### **<Use Case 4.2> Calling asset by URL**
@@ -132,6 +136,7 @@ The user wants to use a table of contents. When the user clicks on one chapter, 
 The user wants to call the asset by an url. The whole url should be only available in the expert mode. The url istself shall the response the JSON Formatation of the assets.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/95c2c943-0689-4f2c-ae1d-33c6f338fa97)
+
 <sub> In the expert mode: Here should be the url,where the assets can be downloaded as a JSON file </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/4833f1da-fd51-4f2d-94e1-b0ce11a6b278)
