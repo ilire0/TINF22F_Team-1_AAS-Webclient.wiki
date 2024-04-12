@@ -109,12 +109,18 @@ The module "Server connection" is responsible for retreiving AAS objects from a 
 ### Implementation 
 The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
 
+## Further Implementation
+No further implementation is required.
+
 ## [MOD02 Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
 ### Scope
 The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
 
 ### Implementation
 The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation)
+
+## Further Implementation
+No further implementation is required.
 
 ## [MOD03: Filter&Search](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search)
 ### Scope
@@ -128,6 +134,15 @@ The module is based on the previous project and can be found here: [Link](https:
 
 
 ## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
+
+## [MOD05: Expert/User Mode]
+### Scope
+The module "Expert/User Mode" is responsible for altering the displayed information of an AAS Object.
+
+### Implementation
+The default display is the "user mode" whcih displays only the relevant information. When the switch button is clicked the toggle event changes the mode to "expert mode". This mode will stay until the mode is changed again or as long as the session is active.
+
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/4d97435d-ddba-4be2-8443-b3fc8fcf3b4b)
 
 
 # 5. System Design
