@@ -88,11 +88,11 @@ The layered architecture diagram illustrates the logical structure, describing t
 
 The AAS web client is divided into several components, each fulfilling specific functions:
 
-Header: Contains the header element of the application with the name and the current server. (Already implemented)
+Header: Contains the header element of the application with the name and the current selected server. The serachbar is also located here. Additionally the header should allow the acces to the nameplate generator through a button. 
 
-Additionally the header should allow the acces to the nameplate generator through a button.
+Searchbar: Allows users to access specific assets based on a provided link.
 
-Searchbar: Allows users to access specific assets based on a provided link. (Implementation required)
+Body: The body containes the displayable objects and is the main
 
 ItemView: Displays a list of assets and allows users to select an asset. (Already implemented)
 
