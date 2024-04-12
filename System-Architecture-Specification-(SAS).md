@@ -2,9 +2,9 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Lara Lorke   |         |
-|   1.1   | 05.11.23   | Lara Lorke   |         |
-|   1.2   | 07.11.23   | Lara Lorke   |         |
+|   1.0   | 04.11.23   | Lara Lorke   |   Old Version Fix      |
+|   1.1   | 05.11.23   | Lara Lorke   |   Old Version Fix      |
+|   1.2   | 07.11.23   | Lara Lorke   |   Old Version Fix      |
 |   1.3   | 08.03.24   | Lara Lorke   | Erasing old SAS, creating new one, added Introduction, Scope, System Overview, Architecture and System Design        |
 |   1.4   | 27.03.24   | Lara Lorke   | Updated Scope, System Overview, added diagrams and pictures     |
 |   1.5   | 29.03.24   | Lara Lorke   | Interfaces, Dateflow and Submodel        |
