@@ -144,7 +144,7 @@ The default display is the "user mode". When the switch button is clicked the to
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/4d97435d-ddba-4be2-8443-b3fc8fcf3b4b) (Implementation in filter.js)
 
 Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/462d0c23-9935-4373-b283-c69d24e72de9)
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/462d0c23-9935-4373-b283-c69d24e72de9) (Implementation in backend.js)
 
 
 
