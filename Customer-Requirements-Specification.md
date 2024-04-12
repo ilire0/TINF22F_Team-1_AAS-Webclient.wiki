@@ -89,6 +89,9 @@ The user wants an user mode, where he only sees the relevant information of the 
 #### **<Use Case 3.2> Expert Mode**
 The user wants an expert mode, where he sees all information about the asset, also the materials and the url for the asset (s. Use Case 4).
 
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/96cc4b52-bd26-4709-9abe-ae272972a825)
+<sub>Switch Function: how the user should switch to User or Expert Mode</sub>
+
 #### **<Use Case 3.3> Menu Navigation**
 The user wants a context-senisitive navigation in the application. All components should appear in the form they should. This is not the case e.g., the filter function is not shown is some cases, when the server-url is given.
 
