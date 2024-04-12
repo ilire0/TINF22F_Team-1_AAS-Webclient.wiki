@@ -109,7 +109,6 @@ The module "Server connection" is responsible for retreiving AAS objects from a 
 ### Implementation 
 The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
 
-## Further Implementation
 No further implementation is required.
 
 ## [MOD02 Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
@@ -117,10 +116,14 @@ No further implementation is required.
 The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
 
 ### Implementation
-The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation)
+The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation). In addition it is also responsible for altering the displayed information of an AAS Object.
 
 ## Further Implementation
-No further implementation is required.
+The default display mode is the "user mode". A switch button is responsible for changing the selceted modes [Link](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L418C17-L430C19)
+
+
+Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/462d0c23-9935-4373-b283-c69d24e72de9) (Implementation in backend.js)
 
 ## [MOD03: Filter&Search](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search)
 ### Scope
@@ -135,16 +138,6 @@ The module is based on the previous project and can be found here: [Link](https:
 
 ## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
 
-## [MOD05: Expert/User Mode]
-### Scope
-The module "Expert/User Mode" is responsible for altering the displayed information of an AAS Object.
-
-### Implementation
-The default display is the "user mode". When the switch button is clicked the toggle event changes the mode to "expert mode". This mode will stay until the mode is changed again or as long as the session is active.
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/4d97435d-ddba-4be2-8443-b3fc8fcf3b4b) (Implementation in filter.js)
-
-Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/462d0c23-9935-4373-b283-c69d24e72de9) (Implementation in backend.js)
 
 
 
