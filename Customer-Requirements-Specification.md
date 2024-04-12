@@ -45,10 +45,7 @@ The application has some lacks in the following categories:
 #### **<Feature_.1.1> Clear Error Messages**
 Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with modern design.
 
-#### **<Feature_1.2> Errors appear in the right place**
-Some error messages don't appear in the way they should, f.e. when a user tries to add a server url, which is not correct, an error appears. There need to be more error messages in the application.
-
-#### **<Feature_1.3> Some Error Cases are Missing**
+#### **<Feature_1.2> Error Cases are Missing**
 Not every Error Case is catched or defined. For example, if a server-url is not available, the site is still loading, although it won`t show any results.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d6aa344f-9058-44c7-9de5-32ce12673127)
