@@ -49,7 +49,7 @@ The frontend of the AAS-Webclient serves as the user-facing interface, responsib
 
 The backend of the AAS-Webclient constitutes the underlying infrastructure responsible for processing user requests, managing data, and orchestrating interactions with external servers and resources. It encompasses server-side logic, databases, APIs, and other components essential for the seamless operation of the application. The backend plays a crucial role in ensuring the reliability, security, and performance of the system, handling tasks such as server validation, asset retrieval, error handling, and mode differentiation.
 
-##Frontend
+## Frontend
 | FR ID | FR01|
 | --- | --- |
 | Description | User can browse through AAS-list or look for specific AAS with an URL. |
@@ -84,7 +84,7 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Originator | Developer Team, GitHub |
 | Fit Criterion | Users can access and use the web application via GitHub. |
 
-##Backend
+## Backend
 | NFR ID | NFR02|
 | --- | --- |
 | Description | Source code and system should be easily installed on new host-systems. |
