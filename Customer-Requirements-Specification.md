@@ -128,9 +128,10 @@ The user wants to use a table of contents. When the user clicks on one chapter, 
 The user wants to call the asset by an url. The whole url should be only available in the expert mode. The url istself shall the response the JSON Formatation of the assets.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/95c2c943-0689-4f2c-ae1d-33c6f338fa97)
-<sub> In the expert mode: Here should be the url,w here the assets can be downloaded as a JSON file </sub>
+<sub> In the expert mode: Here should be the url,where the assets can be downloaded as a JSON file </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/4833f1da-fd51-4f2d-94e1-b0ce11a6b278)
+
 <sub> What the downloaded asset should show for example </sub>
 
 
