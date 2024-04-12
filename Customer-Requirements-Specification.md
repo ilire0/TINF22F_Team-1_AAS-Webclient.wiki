@@ -89,8 +89,8 @@ The user wants an user mode, where he only sees the relevant information of the 
 #### **<Use Case 3.2> Expert Mode**
 The user wants an expert mode, where he sees all information about the asset, also the materials and the url for the asset (s. Use Case 4).
 
-![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/4ef23a22-a68a-42a0-a637-7848beabe22e)
-<sub> Too much information for the default user. </sub>
+![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d72ae9ac-1d7e-4618-9780-1094b617bbec)
+<sub> Too much information for the default user. In User mode only the most important information should be seen. </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/96cc4b52-bd26-4709-9abe-ae272972a825)
 <sub>Switch Function: how the user should switch to User or Expert Mode</sub>
@@ -108,7 +108,6 @@ The user wants a context-senisitive navigation in the application. All component
 #### **<Use Case 4.1> Server Browsing via the table of contents**
 
 The user wants to use a table of contents. When the user clicks on one chapter, he will be redirected to this page.
-
 
 #### **<Use Case 4.2> Calling asset by URL**
 
