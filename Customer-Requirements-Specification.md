@@ -49,7 +49,7 @@ Error Handling is not clear in its description for the user and its UI is not mo
 Not every Error Case is catched or defined. For example, if a server-url is not available, the site is still loading, although it won`t show any results.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d6aa344f-9058-44c7-9de5-32ce12673127)
-<sub> Page is loading n unavailable url. And no error appears, although it should. </sub>
+<sub> Page is loading without an end, because the url is not available. And no error appears, although it should. </sub>
 
 
 ### **<Feature_2> Integration of the Nameplate-Generator according to IEC 63365**
