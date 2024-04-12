@@ -57,7 +57,12 @@ Not every Error Case is catched or defined. For example, if a server-url is not 
 
 #### <Feature_2.1> **Implementation of the nameplate-generator**
 
-The Nameplate-Generator should be successfully implemented in the AAS-Webclient project. This means, that when an asset is selected, the QR is Immediately displayed. When the QR-Code is scanned it has to return information about the asset.
+The Nameplate-Generator should be successfully implemented in the AAS-Webclient project. This means, that when an asset is selected, the QR is Immediately displayed. When the QR-Code is scanned it has to return information about the asset. 
+
+For more information about the namaplate-generator, follow this link:
+
+https://github.com/mk28/TINF21C_Team2_AAS_digital_nameplate
+
 
 #### **<Feature_2.2> Documentation**
 
@@ -67,6 +72,10 @@ There manual has to be updated about the namepate-generator, which has to be def
 ### **<Feature_3> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
 
 Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object. //Verlinkungen hier
+
+For more information, follow this link:
+
+https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
 
 
 
@@ -94,7 +103,7 @@ The user wants an expert mode, where he sees all information about the asset, al
 <sub> Too much information for the default user. In User mode only the most important information should be seen. </sub>
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/96cc4b52-bd26-4709-9abe-ae272972a825)
-<sub>Switch Function: how the user should switch to User or Expert Mode</sub>
+<sub> Switch Function: how the user should switch to User or Expert Mode </sub>
 
 #### **<Use Case 3.3> Menu Navigation**
 The user wants a context-senisitive navigation in the application. All components should appear in the form they should. This is not the case e.g., the filter function is not shown is some cases, when the server-url is given.
