@@ -38,25 +38,18 @@ At the beginning of the project, it was discovered that the server was not worki
 
 Following Use Cases are defined for the Improvements:
 
-### **<Feature_1> Improved Usability**
+### **<Feature_1> Error Handling**
 
 The application has some lacks in the following categories:
 
-#### **<Feature_1.1> Error Handling**
-
-##### **<Feature_.1.1.1>**
+#### **<Feature_.1.1> Clear Error Messages**
 Error Handling is not clear in its description for the user and its UI is not modern. It should be clear, that the user sees a clear error message with modern design.
 
-##### **<Feature_1.1.2>**
+#### **<Feature_1.2> Errors appear in the right place**
 Some error messages don't appear in the way they should, f.e. when a user tries to add a server url, which is not correct, an error appears. There need to be more error messages in the application.
 
-#### **<Feature_1.2> Structure of functions**
-
-##### **<Feature_1.2.1>**
-The user should have a clear structure of the function in the application. there should be a button in form of a question mark, where the user is redirected to the user manual of the application.
-
-##### **<Feature_1.2.2>**
-It has to be clear for the user, where the functions can be found, f.e. the searchbar should be there, where the asset should be seen.
+#### **<Feature_1.3> Some Error Cases are Missing**
+Not every Error Case is catched or defined. For example, if a server-url is not available, the site is still loading, although it won`t show any results.
 
 
 ### **<Feature_2> Support of Server-Browsing and direct URL-call**
@@ -74,20 +67,24 @@ The application has a table of contents. When the user clicks on one chapter, he
 
 #### **<Feature 2.3> Calling asset by URL**
 
-It is possible to add the assets, but there are still some issues. It accepts every url, even if this url does not exist. It should be possible, that the server successfully connects to the server, when the url is correct.
+It is possible to call the assets by the url. The whole url should be only available in the expert mode. The url istself shall the response the JSON Formatation of the assets.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/f2da1dd9-5ccb-44aa-9675-92f132511623)
 <sub>Activity Diagram of the function adding new server</sub>
 
 
-### **<Feature_3> Definition of a Default-“User“-Mode** and an "Expert-mode"
+### **<Feature_3> Improved Userbility
 
 Two modes need to be implemented in the application: The user and the expert mode.
 
 #### <Feature_3.1> User Mode
-In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name, the id and the nameplate-generator.
+In the User Mode, only the relevant information can be seen of the assets, such as the manufcaturer, the name, the id and the nameplate-generator. It should be like taht, that the default user sees a clear, structured design of the page and that the user knows here to find these information. 
+
 #### **<Feature_3.2> Expert Mode**
-In the Expert mode,  the user sees all information about the asset, also the materials. 
+In the Expert mode,  the user sees all information about the asset, also the materials.
+
+#### **<Feature_3.3> All Components appear in the way they should**
+The design of the documents should be clear. All components should appear in teh form they should. This is not the case e.g., the filter function is not shown is some cases, when the server-url is given.
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/d1e74387-07e7-4795-8bbe-5c4df0e0f232)
 <sub>Activity Diagram of switching modes</sub>
@@ -100,15 +97,13 @@ The Nameplate-Generator should be successfully implemented in the AAS-Webclient 
 
 #### **<Feature_4.2> Documentation**
 
-There should be a link to the documentation of the nameplate-generator.
+There should be a link to the documentation of the nameplate-generator. 
 
 ![image](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/87496107/02cf6fc6-c9da-41d1-931a-718a6cc67358)
 <sub>Activity Diagram of using teh nameplate-generator</sub>
 
 
 ### **<Feature_5> Support of the Submodel „Hierarchical Structures enabling Bills of Material“**
-
-#### **<Feature_5.1> Every asset has a hierarchical structure** 
 
 Every asset has a structure in its building. The first object is the asset itself (for example a car). When an user clicks on it, a birghter table should be opened, where the parts of the object can be clicked on (wheel, backmirror, and so on). When the user clicks on the parted pieces of the objects he can see the scope of materials, which are needed for each part of the object.
 
