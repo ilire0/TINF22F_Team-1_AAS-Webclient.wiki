@@ -46,9 +46,10 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 These requirements aim to ensure that the AAS Web Client meets user needs effectively while adhering to standards of usability, reliability, and efficiency. The requirements are divided in two categories frontend and backend.
 
 The frontend of the AAS-Webclient serves as the user-facing interface, responsible for presenting information, facilitating user interactions, and delivering an intuitive user experience. It encompasses various components and features aimed at enabling users to efficiently access, visualize, and manage digital twins of assets.
+
 The backend of the AAS-Webclient constitutes the underlying infrastructure responsible for processing user requests, managing data, and orchestrating interactions with external servers and resources. It encompasses server-side logic, databases, APIs, and other components essential for the seamless operation of the application. The backend plays a crucial role in ensuring the reliability, security, and performance of the system, handling tasks such as server validation, asset retrieval, error handling, and mode differentiation.
 
-
+##Frontend
 | FR ID | FR01|
 | --- | --- |
 | Description | User can browse through AAS-list or look for specific AAS with an URL. |
@@ -67,6 +68,7 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Originator | User, Nameplate Generator |
 | Fit Criterion | The Nameplate Generator must be accessible within the web application, and users can create nameplates with it on the web application. |
 
+##Backend
 | FR ID | FR04|
 | --- | --- |
 | Description | The submodel HEBOM is supported by the web application. |
@@ -75,12 +77,14 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 
 # 5  Non-functional Requirements 
 
+##Frontend
 | NFR ID | NFR01|
 | --- | --- |
 | Description | The web application can be hosted with GitHub. |
 | Originator | Developer Team, GitHub |
 | Fit Criterion | Users can access and use the web application via GitHub. |
 
+##Backend
 | NFR ID | NFR02|
 | --- | --- |
 | Description | Source code and system should be easily installed on new host-systems. |
