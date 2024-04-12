@@ -140,7 +140,7 @@ The module is based on the previous project and can be found here: [Link](https:
 The module "Expert/User Mode" is responsible for altering the displayed information of an AAS Object.
 
 ### Implementation
-The default display is the "user mode" whcih displays only the relevant information. When the switch button is clicked the toggle event changes the mode to "expert mode". This mode will stay until the mode is changed again or as long as the session is active.
+The default display is the "user mode" which displays only the relevant information. When the switch button is clicked the toggle event changes the mode to "expert mode". This mode will stay until the mode is changed again or as long as the session is active.
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/4d97435d-ddba-4be2-8443-b3fc8fcf3b4b)
 
