@@ -53,34 +53,18 @@ The Software Architecture Specification (SAS) for the AAS web client provides a 
 
 * Architectural Structure: The SAS describes the basic structure of the AAS web client, including its components, modules, and their interactions. This provides a clear understanding of how the software is structured and how the various parts are interconnected.
 
-* Functionality: The SAS clearly outlines the functions offered by the AAS web client and how they are implemented within the architecture. Developers and other stakeholders can understand the capabilities of the web client and how they are technically implemented.
-
 * Dependencies and Interfaces: The specification includes information about external systems, libraries, or services on which the AAS web client depends, as well as the interfaces used for communication between different components. This provides a clear understanding of how the web client interacts with other systems.
-
-* Non-functional Requirements: The SAS may also include non-functional requirements such as performance, scalability, security, and maintainability. These aspects are crucial for the quality and reliability of the software and are defined in the architectural specification.
 
 * Development and Maintenance: Developers can use the SAS to understand and develop or maintain the code of the AAS web client accordingly. The clear architectural description makes it easier for developers to get involved in the project and make changes without compromising the overall structure.
 
-* Documentation and Communication: The SAS also serves as an important source of documentation for the entire development team and other stakeholders. It ensures that all parties have a common understanding of the architecture and operation of the AAS web client.
-
-In summary, the Software Architecture Specification (SAS) provides a comprehensive insight into the architecture of the AAS web client, facilitating development, maintenance, and communication within the team.
+In summary, the Software Architecture Specification (SAS) provides a comprehensive insight into the architecture of the AAS web client, development and maintenance.
 
 # 3. System Overview
 
-## 3.1 Scope of the System
-The AAS web client is an application to display AAS objects. The display includes information and pictures (if provided) of each shell. Additionally it is also possible to access the Nameplate Generator ([Link](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator)) and includes the display of the Hierarchical Structures enabling Bills of Material. 
-
-## 3.2 Not in Scope
-The AAS client does not allow creating, editing, deleting or downloading AAS objects and/or Hierarchical Structures enabeling Bills of Material. 
-It ONLY displays information!
-
-## 3.3 Adressed User
-The AAS web client was developed for people working with AAS objects. 
-
-## 3.4 System Environment
+## 3.1 System Environment
 The application is a webapplication that runs locally on the user's computer. The client can be accessed via browser. A connection to an AAS server is needed to access AAS objects. Theses objects are retrived using REST.
 
-## 3.5 Software Environment
+## 3.2 Software Environment
 The AAS web client is a client-side single-page application developed with React.js and utilizes JavaScript for logic and CSS for styling. Additionally, the Bootstrap framework was used for further styling. The application communicates via HTTP(S) with a RESTful API backend, which retrieves the required data from an external AAS server.
 
 
@@ -89,7 +73,7 @@ The AAS web client is a client-side single-page application developed with React
 ## 4.1 Architecture Origin
 The original architecture can be found here [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/System-Architecture-Specification-(SAS)). In addition to the provided archtiecture is expanded by the following points.
 
-## Architectural Concept
+## 4.2 Architectural Concept
 For the additional implementation the following concept will be used:
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/08b2e6b9-cea1-46b3-833d-53842878237e)
 
