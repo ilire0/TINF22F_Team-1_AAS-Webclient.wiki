@@ -133,7 +133,7 @@ The module "Filter & Search" is responsible for searching for specific AAS objec
 The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
 
 ### Further implementation
-
+AAS Object search
 
 ## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
 
@@ -204,4 +204,3 @@ https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarc
 
 To display the hierarchical structure of an AAS object the user needs to provide the data containing the structure.
 
-# 9. Technical Concept
