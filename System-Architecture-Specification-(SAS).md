@@ -102,6 +102,13 @@ HEBOM: If a AAS objects consists of several AAS objects it should be displayable
 
 ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 
+### 5. System Design
+
+Model 5.1 below showcases the technical architecture, delineating the realization of the logical architecture. It serves as a blueprint for implementing the system, detailing its components, classes, and data storage. The diagram, presented as a class diagram, illustrates the classes within the system and their interconnections. Certain components, which serve solely a design purpose, are excluded from the diagram to maintain clarity. Following the diagram, a table offers the class names alongside brief descriptions of their functionalities, augmenting the comprehension of the diagram.
+
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/872feff0-76c1-4ee7-bfc7-ab2d49f3ab81)
+
+
 ## [MOD01: Server connection](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection)
 ### Scope
 The module "Server connection" is responsible for retreiving AAS objects from a selected server. 
