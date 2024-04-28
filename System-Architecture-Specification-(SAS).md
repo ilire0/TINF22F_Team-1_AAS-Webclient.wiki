@@ -140,6 +140,10 @@ AAS Object search
 The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user
 
 ### Implementation
+
+The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
+
+### Further Implementation
 The displayed errors occure when no assests can be found, an URL is invalid or a server does not answer a request. Then the modul will be active.
 The react component "Error" is responsible for displaying the information ([Error Component in errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/errorMessage.js#L1C1-L14C22)). This error message will be renderd in the header ([refernece to errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/header.js#L11C24-L11C51))
 To actually activate the error message an error needs to occure. If this is the case the "error-container" in "header.js" will be overwritten by the "errorMessage.js" component and the error message will be displayed ([example from backend.js if request does not return shells](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/backend.js#L107C9-L117C10))
