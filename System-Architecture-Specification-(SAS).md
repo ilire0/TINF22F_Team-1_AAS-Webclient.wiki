@@ -103,54 +103,6 @@ HEBOM: If a AAS objects consists of several AAS objects it should be displayable
 ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 
 
-## [MOD01: Server connection](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection)
-### Scope
-The module "Server connection" is responsible for retreiving AAS objects from a selected server. 
-
-### Implementation 
-The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
-
-No further implementation is required.
-
-## [MOD02 Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
-### Scope
-The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
-
-### Implementation
-The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation). In addition it is also responsible for altering the displayed information of an AAS Object and displaying the hierarchical structure of enabeling bill if provided.
-
-## Further Implementation
-The default display mode is the "user" mode. The function toggleMode() ([Function in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L26C5-L46C1)) changes the defined prop ([Prop definition in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L14C1-L24C6)) from one mode to the other. A switch button is responsible for changing the selceted modes ([Button in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L418C17-L430C19)).   
-
-Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/462d0c23-9935-4373-b283-c69d24e72de9) (Implementation in backend.js)
-
-## [MOD03: Filter&Search](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search)
-### Scope
-The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link.
-
-
-### Implementation
-The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
-
-### Further implementation
-AAS Object search
-
-## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
-
-The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user
-
-### Implementation
-
-The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
-
-### Further Implementation
-The displayed errors occure when no assests can be found, an URL is invalid or a server does not answer a request. Then the modul will be active.
-The react component "Error" is responsible for displaying the information ([Error Component in errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/errorMessage.js#L1C1-L14C22)). This error message will be renderd in the header ([refernece to errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/header.js#L11C24-L11C51))
-To actually activate the error message an error needs to occure. If this is the case the "error-container" in "header.js" will be overwritten by the "errorMessage.js" component and the error message will be displayed ([example from backend.js if request does not return shells](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/backend.js#L107C9-L117C10))
-
-
-
 # 5. System Design
 
 The system design encompasses the following aspects:
@@ -225,4 +177,53 @@ https://github.com/admin-shell-io
 https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
 
 To display the hierarchical structure of an AAS object the user needs to provide the data containing the structure.
+
+
+## [MOD01: Server connection](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection)
+### Scope
+The module "Server connection" is responsible for retreiving AAS objects from a selected server. 
+
+### Implementation 
+The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
+
+No further implementation is required.
+
+## [MOD02 Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
+### Scope
+The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
+
+### Implementation
+The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation). In addition it is also responsible for altering the displayed information of an AAS Object and displaying the hierarchical structure of enabeling bill if provided.
+
+## Further Implementation
+The default display mode is the "user" mode. The function toggleMode() ([Function in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L26C5-L46C1)) changes the defined prop ([Prop definition in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L14C1-L24C6)) from one mode to the other. A switch button is responsible for changing the selceted modes ([Button in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L418C17-L430C19)).   
+
+Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
+![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/462d0c23-9935-4373-b283-c69d24e72de9) (Implementation in backend.js)
+
+## [MOD03: Filter&Search](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search)
+### Scope
+The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link.
+
+
+### Implementation
+The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
+
+### Further implementation
+AAS Object search
+
+## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
+
+The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user
+
+### Implementation
+
+The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection#6-Implementation)
+
+### Further Implementation
+The displayed errors occure when no assests can be found, an URL is invalid or a server does not answer a request. Then the modul will be active.
+The react component "Error" is responsible for displaying the information ([Error Component in errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/errorMessage.js#L1C1-L14C22)). This error message will be renderd in the header ([refernece to errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/header.js#L11C24-L11C51))
+To actually activate the error message an error needs to occure. If this is the case the "error-container" in "header.js" will be overwritten by the "errorMessage.js" component and the error message will be displayed ([example from backend.js if request does not return shells](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/backend.js#L107C9-L117C10))
+
+
 
