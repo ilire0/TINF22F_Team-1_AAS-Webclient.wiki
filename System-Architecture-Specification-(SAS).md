@@ -219,6 +219,7 @@ https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarc
 
 To display the hierarchical structure of an AAS object the user needs to provide the data containing the structure.
 
+# 9. Modules
 
 ## [MOD01: Server connection](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD01:-Server-connection)
 ### Scope
@@ -274,10 +275,10 @@ The modul "Support of Bill of Material" is responsible for processing and displa
 
 The modul "Support of Nameplate Generator" is responsible for accessing the namplate generator which can be found here: ([Nameplate Generator](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator))
 
-# 9. Technical Concept
-## 9.1 Deployment
+# 10. Technical Concept
+## 10.1 Deployment
 The compiled project will be hosted on a http(s) server, providing a JAVASCRIPT Runtime Environment.
 
-## 9.3 Exception handling
+## 10.2 Exception handling
 In order to avoid errors stemming from user input, we validate the input before proceeding with processing. Should an error arise, such as the AAS server failing to respond or the requested data containing inaccuracies, the user will promptly be informed of the issue. For this the module MOD04 is responsible.
 
