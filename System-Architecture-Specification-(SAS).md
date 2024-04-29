@@ -2,9 +2,6 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Lara Lorke   |   Old Version Fix      |
-|   1.1   | 05.11.23   | Lara Lorke   |   Old Version Fix      |
-|   1.2   | 07.11.23   | Lara Lorke   |   Old Version Fix      |
 |   1.3   | 08.03.24   | Lara Lorke   | Erasing old SAS, creating new one, added Introduction, Scope, System Overview, Architecture and System Design        |
 |   1.4   | 27.03.24   | Lara Lorke   | Updated Scope, System Overview, added diagrams and pictures     |
 |   1.5   | 29.03.24   | Lara Lorke   | Interfaces, Dateflow and Submodel        |
@@ -14,16 +11,7 @@ deployment diagramm!!!!
 # Table of contents
 1. [Introduction](#introduction)
 2. [Scope](#scope)
-    - [Architectural Structure](#architectural-structure)
-    - [Functionality](#functionality)
-    - [Dependencies and Interfaces](#dependencies-and-interfaces)
-    - [Non-functional Requirements](#non-functional-requirements)
-    - [Development and Maintenance](#development-and-maintenance)
-    - [Documentation and Communication](#documentation-and-communication)
 3. [System Overview](#system-overview)
-    - [Scope of the System](#scope-of-the-system)
-    - [Not in Scope](#not-in-scope)
-    - [Adressed User](#addressed-user)
     - [System Environment](#system-environment)
     - [Software Environment](#software-environment)
 4. [Architecture](#architecture)
