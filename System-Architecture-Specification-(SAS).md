@@ -158,10 +158,9 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 # 8. Subsystem Specification
 
 | Subsystem specification ID |    MOD02    |
-| System requirements covered | FR01
-FR02
-  | 
-|   Service   | The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.  | 
+| ------- | ---------  | 
+| System requirements covered | FR01, FR02 | 
+|Service| The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.| 
 |   Module documentation  | !Link!   |
 
 
