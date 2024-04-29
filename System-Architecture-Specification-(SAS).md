@@ -155,7 +155,15 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/9f6d4d3d-3386-43c2-acfc-a29fd85f022f)
 
-# 8. Submodel
+# 8. Subsystem Specification
+
+| Subsystem specification ID |    MOD02    |
+| System requirements covered | FR01
+FR02
+  | 
+|   Service   | The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.  | 
+|   Module documentation  | !Link!   |
+
 
 The Hierarchical Structures Enabling Bills of Material (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
 https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
@@ -176,7 +184,7 @@ The module is based on the previous project which can be found here: [Link](http
 
 No further implementation is required.
 
-## [MOD02 Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
+## [MOD02: Display Assets](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets)
 ### Scope
 The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
 
