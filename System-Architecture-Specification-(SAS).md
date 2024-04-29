@@ -163,6 +163,26 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 |Service| The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.| 
 |   Module documentation  | !Link!   |
 
+| Subsystem specification ID |    MOD03   |
+| ------- | ---------  | 
+| System requirements covered | FR01 | 
+|Service| The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link.| 
+|   Module documentation  | !Link!   |
+
+| Subsystem specification ID |    MOD04   |
+| ------- | ---------  | 
+| System requirements covered |  | 
+|Service| The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user| 
+|   Module documentation  | !Link!   |
+
+
+| Subsystem specification ID |    MOD05  |
+| ------- | ---------  | 
+| System requirements covered |  | 
+|Service| The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user| 
+|   Module documentation  | !Link!   |
+
+
 
 The Hierarchical Structures Enabling Bills of Material (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
 https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
@@ -220,5 +240,11 @@ The displayed errors occure when no assests can be found, an URL is invalid or a
 The react component "Error" is responsible for displaying the information ([Error Component in errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/errorMessage.js#L1C1-L14C22)). This error message will be renderd in the header ([refernece to errorMessage.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/header.js#L11C24-L11C51))
 To actually activate the error message an error needs to occure. If this is the case the "error-container" in "header.js" will be overwritten by the "errorMessage.js" component and the error message will be displayed ([example from backend.js if request does not return shells](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/99dfa8c38cee38d01f7308747940eb2b93a5bd6a/SOURCE/aas-webclient/src/backend.js#L107C9-L117C10))
 
+## [MOD05: Support of Bill of Material]
 
+The modul "Support of Bill of Material" is responsible for processing and displaying the Hierarchical Structures enabling Bills of Material concerning a AAS object.
+
+## [MOD06: Support of Nameplate Generator]
+
+The modul "Support of Nameplate Generator" is responsible for accessing the namplate generator which can be found here: ([Nameplate Generator](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator))
 
