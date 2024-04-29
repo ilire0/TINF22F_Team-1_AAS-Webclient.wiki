@@ -274,3 +274,10 @@ The modul "Support of Bill of Material" is responsible for processing and displa
 
 The modul "Support of Nameplate Generator" is responsible for accessing the namplate generator which can be found here: ([Nameplate Generator](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator))
 
+# 9. Technical Concept
+## 9.1 Deployment
+The compiled project will be hosted on a http(s) server, providing a JAVASCRIPT Runtime Environment.
+
+# 9.3 Exception handling
+In order to avoid errors stemming from user input, we validate the input before proceeding with processing. Should an error arise, such as the AAS server failing to respond or the requested data containing inaccuracies, the user will promptly be informed of the issue. For this the module MOD04 is responsible.
+
