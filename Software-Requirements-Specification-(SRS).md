@@ -29,18 +29,12 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 | Description | Project hosting on Github-pages |
 | Involved Roles | User, GitHub |
 | System Boundary | GitHub |
-| Precondition | The project is hosted on GitHub, and the user has access to the internet and a web browser. |
-| Postcondition on Success | Users can navigate to the GitHub link provided and access the project repository. |
-| Triggering Event | Users are informed of the project's GitHub link and decide to access it for viewing or collaboration. |
+| Precondition | None |
+| Postcondition on Success | None|
+| Triggering Event | By clicking on a specific link the project will get opened |
 
-| Use Case ID| UC02|
-| --- | --- |
-| Description | ser-friendly Installation of the Webapplication to the Host-System |
-| Involved Roles | User, Host System |
-| System Boundary | Host System |
-| Precondition | The user has downloaded the application installation files or accessed installation instructions. |
-| Postcondition on Success | The application is successfully installed on the host system with minimal user intervention. |
-| Triggering Event | The user initiates the installation process by running the installer or following installation instructions provided. |
+
+
 
 # 5  Functional Requirements 
 These requirements aim to ensure that the AAS Web Client meets user needs effectively while adhering to standards of usability, reliability, and efficiency. The requirements are divided in two categories frontend and backend.
