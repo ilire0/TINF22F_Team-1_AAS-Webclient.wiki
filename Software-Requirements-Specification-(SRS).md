@@ -26,7 +26,7 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 
 | Use Case ID| UC01|
 | --- | --- |
-| Description | Users can access the project via a link on GitHub. |
+| Description | Project hosting on Github-pages |
 | Involved Roles | User, GitHub |
 | System Boundary | GitHub |
 | Precondition | The project is hosted on GitHub, and the user has access to the internet and a web browser. |
@@ -35,7 +35,7 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 
 | Use Case ID| UC02|
 | --- | --- |
-| Description | Ensure the application can be easily installed on the host system. |
+| Description | ser-friendly Installation of the Webapplication to the Host-System |
 | Involved Roles | User, Host System |
 | System Boundary | Host System |
 | Precondition | The user has downloaded the application installation files or accessed installation instructions. |
