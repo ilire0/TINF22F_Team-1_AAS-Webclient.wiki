@@ -91,3 +91,10 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Originator | User |
 | Fit Criterion | With few commands, it should be possible to start the application on local systems. |
 
+## Backend
+| NFR ID | NFR03|
+| --- | --- |
+| Description |  Upon the occurrence of a server error, the user is presented with a popup notification message. |
+| Originator | User |
+| Fit Criterion | The popup notification appears promptly upon detection of a server error. |
+
