@@ -61,7 +61,9 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Description | User can switch between "expert" and "default" mode. |
 | Originator | User |
 | Fit Criterion | Expert mode displays more information when an object is clicked on, while default mode shows only the most important information. |
-![All Components appear in the way they should](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/0f9e8c51-af7a-47e8-b300-b0e37deece7e)
+
+![All Components appear in the way they should](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/7078d455-2256-420d-a206-25c87f2fd824)
+
 
 
 
