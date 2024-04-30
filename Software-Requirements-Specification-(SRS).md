@@ -56,6 +56,12 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Originator | User |
 | Fit Criterion | Interface shows a list of AAS-objects with which the user can interact. There is a search bar that accepts URLs, fetches objects, and displays them on the interface. |
 
+![Calling asset by URL](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/f3c16aa0-f5a5-4018-8343-23e165693726)
+
+
+
+
+
 | FR ID | FR02|
 | --- | --- |
 | Description | User can switch between "expert" and "default" mode. |
@@ -63,6 +69,8 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Fit Criterion | Expert mode displays more information when an object is clicked on, while default mode shows only the most important information. |
 
 ![All Components appear in the way they should](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/7078d455-2256-420d-a206-25c87f2fd824)
+
+
 
 
 
