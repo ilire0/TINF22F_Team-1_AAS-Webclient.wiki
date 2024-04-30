@@ -86,7 +86,7 @@ https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarc
 
 ## Use Cases
 
-### **<Use Case 1> Hosting of the project of the Github-Project**
+### **<Use Case 1> Project hosting on Github-pages**
 
 The user is able to use the project by clicking on a link in GitHub.
 
