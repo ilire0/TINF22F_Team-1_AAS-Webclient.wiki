@@ -85,8 +85,12 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | FR ID | FR04|
 | --- | --- |
 | Description | The submodel HEBOM is supported by the web application. |
-| Originator | User, HEBOM |
+| Originator | User, BOM |
 | Fit Criterion | Bills of material can be accessed or created through the application. |
+
+![Support of the Submodel „Hierarchical Structures enabling Bills of Material“](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/7a76b610-47b9-4478-82cd-92de0f02e97f)
+
+
 
 # 5  Non-functional Requirements 
 
