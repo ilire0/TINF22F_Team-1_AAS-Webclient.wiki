@@ -81,6 +81,10 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | Originator | User, Nameplate Generator |
 | Fit Criterion | The Nameplate Generator must be accessible within the web application, and users can create nameplates with it on the web application. |
 
+![Documentation](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/1b146efb-4f1f-4d01-b1c4-31c359b52bc0)
+
+
+
 ## Backend
 | FR ID | FR04|
 | --- | --- |
