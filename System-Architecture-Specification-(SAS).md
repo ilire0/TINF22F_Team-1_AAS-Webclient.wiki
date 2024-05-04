@@ -264,6 +264,10 @@ To actually activate the error message an error needs to occure. If this is the 
 
 The modul "Support of Bill of Material" is responsible for processing and displaying the Hierarchical Structures enabling Bills of Material concerning a AAS object.
 
+### Implementation
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/d60a5eff-7aa3-4e3c-a616-ee4bf1a0402d)
+
+
 ## MOD06: Support of Nameplate Generator
 
 The modul "Support of Nameplate Generator" is responsible for accessing the namplate generator which can be found here: ([Nameplate Generator](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator))
