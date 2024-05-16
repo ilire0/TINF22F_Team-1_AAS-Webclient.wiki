@@ -192,7 +192,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 | Subsystem specification ID |    MOD06 |
 | ------- | ---------  | 
 | System requirements covered | FR03 | 
-|Service| | 
+|Service| Suppports the Nameplate Generator ([Link GitHub](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator))| 
 |   Module documentation  | [MOD06](#mod06-support-of-nameplate-generator) |
 
 
