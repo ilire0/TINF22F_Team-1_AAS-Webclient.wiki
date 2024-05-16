@@ -84,7 +84,7 @@ For the additional implementation the following concept will be used which is ba
 
 ## 4.3 Architecture Model
 The layered architecture diagram illustrates the logical structure, describing the technical processes based on system objectives and user requirements. The presentation layer manages interactions between users and the software. The business layer houses objects responsible for executing business processes, reflecting the project's objectives. To obtain the necessary information for the business layer, the persistence layer contains AAS-Server requests to retrieve AAS data from an external AAS Server.
-![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/7229af7e-b46a-4c63-8f8f-355b1cceabcd)
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/1649cd18-50a7-4e18-a4f6-a230971d8dd3)
 
 ## 4.4 Architecture Components
 
@@ -118,7 +118,7 @@ Communication: The application communicates via HTTP(S) with an external AAS ser
 
 Model 5.1 below showcases the technical architecture, delineating the realization of the logical architecture. It serves as a blueprint for implementing the system, detailing its components, classes, and data storage. The diagram, presented as a class diagram, illustrates the classes within the system and their interconnections. Certain components, which serve solely a design purpose, are excluded from the diagram to maintain clarity. Following the diagram, a table offers the class names alongside brief descriptions of their functionalities, augmenting the comprehension of the diagram.
 
-![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/872feff0-76c1-4ee7-bfc7-ab2d49f3ab81)
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/b7cdaecd-37e2-4499-8835-5813fd44c718)
 
 # 6. Interfaces
 
