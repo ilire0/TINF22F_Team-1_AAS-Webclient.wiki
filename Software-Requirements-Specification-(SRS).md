@@ -2,11 +2,11 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Armin Taktar  | First Try      |
-|   1.1   | 05.11.23   | Armin Taktar  | Second Try     |
-|   1.2   | 08.03.24   | Armin Taktar
-|   1.3   | 14.03.24   | Armin Taktar
-
+|   1.0   | 04.11.23   | Armin Taktar  |  First Session      |
+|   1.1   | 05.11.23   | Armin Taktar  |  Second Session     |
+|   1.2   | 08.03.24   | Armin Taktar |   third Session     |
+|   1.3   | 14.03.24   | Armin Taktar |   fourth Session     |
+  
 # Table of contents
 
 # 1. Introduction
