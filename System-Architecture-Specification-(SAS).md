@@ -258,7 +258,7 @@ To actually activate the error message an error needs to occure. If this is the 
 The modul "Support of Bill of Material" is responsible for processing and displaying the Hierarchical Structures enabling Bills of Material concerning a AAS object.
 
 ### Implementation
-The function "getSubmodel(value)" in the assetBody receives the asset's submodelid and creates an URL witch consist of the chosen server url +"/submodels"+ the submodelid in base64. 
+The function "getSubmodel(value)" ([getSubmodel(value) in assetBody.js](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/76c48c4c81b5e97866180ca4db7ff99ee2aeb62a/SOURCE/aas-webclient/src/assetBody.js#L119-L173)) in the assetBody receives the asset's submodelid and creates an URL witch consist of the chosen server url +"/submodels"+ the submodelid in base64. The passed value is the already displayed submodelId value from the HTML ([value for getSubmodel(value)](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/76c48c4c81b5e97866180ca4db7ff99ee2aeb62a/SOURCE/aas-webclient/src/assetBody.js#L105))
 
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/15080d0a-763e-43c2-a8bd-f6ab3a9834e9)
 
@@ -267,8 +267,8 @@ With a fetch the data is retrived.
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/c6b47c11-764e-446e-a58f-3ae3eb2ec4e8)
 
 After that the HTML paragraph for the submodel is located and filled with the fitting idShort of the submodel. If the idShort is a Bill of Material, for each submodel element a paragraph is created and filled with the elements idShort.
-![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/d60a5eff-7aa3-4e3c-a616-ee4bf1a0402d)
 
+([Füllen des HTML Elements](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/76c48c4c81b5e97866180ca4db7ff99ee2aeb62a/SOURCE/aas-webclient/src/assetBody.js#L162-L167))
 
 ## MOD06: Support of Nameplate Generator
 
