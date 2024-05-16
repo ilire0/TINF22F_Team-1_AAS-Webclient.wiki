@@ -17,9 +17,9 @@ In the course of a graded project in the lecture "Software engineering" we got t
 - Reliability
 - Efficiency
 ## Designed and Developed by ...
-- Ilir Emini (Project Leader)
+- (Ilir Emini (Project Leader))
 - Lara Lorke (System Architect)
-- Armin Taktar (System Architect)
+- Armin Taktar (Projekct Leader)
 - David Bauer (Product Manager)
 - Ümmühan Ay (Documentation)
 - Rafael Sancho Pernas (Developer)
