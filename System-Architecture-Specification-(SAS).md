@@ -106,13 +106,6 @@ Model 5.1 below showcases the technical architecture, delineating the realizatio
 
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/872feff0-76c1-4ee7-bfc7-ab2d49f3ab81)
 
-
-| Class name |    Description    |
-| ------- | ---------  | 
-|   1.0   | 04.11.23   | 
-|   1.1   | 05.11.23   |
-|   1.2   | 07.11.23   |
-
 # 6. Interfaces
 
 ## 6.1 User Interface
@@ -265,6 +258,15 @@ To actually activate the error message an error needs to occure. If this is the 
 The modul "Support of Bill of Material" is responsible for processing and displaying the Hierarchical Structures enabling Bills of Material concerning a AAS object.
 
 ### Implementation
+The function "getSubmodel(value)" in the assetBody receives the asset's submodelid and creates an URL witch consist of the chosen server url +"/submodels"+ the submodelid in base64. 
+
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/15080d0a-763e-43c2-a8bd-f6ab3a9834e9)
+
+With a fetch the data is retrived. 
+
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/c6b47c11-764e-446e-a58f-3ae3eb2ec4e8)
+
+After that the HTML paragraph for the submodel is located and filled with the fitting idShort of the submodel. If the idShort is a Bill of Material, for each submodel element a paragraph is created and filled with the elements idShort.
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/d60a5eff-7aa3-4e3c-a616-ee4bf1a0402d)
 
 
