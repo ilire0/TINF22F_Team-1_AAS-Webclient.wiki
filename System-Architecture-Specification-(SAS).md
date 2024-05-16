@@ -224,8 +224,7 @@ The module "Filter & Search" is responsible for searching for specific AAS objec
 The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
 
 ### Further implementation
-AAS Object search
-
+It is possible to select a specific AAS object and download this object
 ## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
 
 The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user
