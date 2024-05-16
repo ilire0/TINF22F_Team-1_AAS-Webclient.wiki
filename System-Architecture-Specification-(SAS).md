@@ -196,16 +196,6 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 |   Module documentation  | [MOD06](#mod06-support-of-nameplate-generator) |
 
 
-
-The Hierarchical Structures Enabling Bills of Material (HEBOM) is a submodell to structure the hierarchical part order of an AAS object. Find out more about this here:
-https://aasrepo.digitaltwin-vdma.org/viewer/aHR0cHM6Ly9hYXMuZGlnaXRhbHR3aW4tdmRtYS5vcmcvYWFzL1ZkbWFSb2JvdGljcw
-
-https://github.com/admin-shell-io 
-
-https://github.com/admin-shell-io/submodel-templates/tree/main/published/Hierarchical%20Structures%20enabling%20Bills%20of%20Material/1/0
-
-To display the hierarchical structure of an AAS object the user needs to provide the data containing the structure.
-
 # 9. Modules
 
 ## MOD01: Server connection
