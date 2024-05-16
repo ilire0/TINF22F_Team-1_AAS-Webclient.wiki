@@ -100,7 +100,7 @@ ItemView: Displays a list of assets and allows users to select an asset. (Alread
 
 AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
 
-HEBOM: If a AAS objects consists of several AAS objects it should be displayable as the Hierarchical Structures Enabling Bills of Material submodel implies. (Implementation required)
+BOM: If a AAS objects consists of several AAS objects it should be displayable as the Hierarchical Structures Enabling Bills of Material submodel implies. (Implementation required)
 
 ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
 
