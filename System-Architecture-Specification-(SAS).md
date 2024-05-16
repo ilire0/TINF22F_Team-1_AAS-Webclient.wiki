@@ -161,7 +161,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 |   Module documentation  | [MOD02 short](#mod02-display-assets) [MOD02 long](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD02_Team_1_AAS-Webclient.pdf)   |
 
 
-## 8.3 Filter&Search
+## 8.3 Filter&Search&Download
 | Subsystem specification ID |    MOD03   |
 | ------- | ---------  | 
 | System requirements covered | FR01 | 
@@ -217,14 +217,24 @@ Depending on the selected mode different information is displayed. As the defaul
 
 ## MOD03: Filter&Search
 ### Scope
-The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link.
+The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
 
 
 ### Implementation
 The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
 
 ### Further implementation
-It is possible to select a specific AAS object and download this object
+A button is available for downloading the AAS object. The format which the object will be available in is JSON. The function "jsonDownload()"([jsonDownload()](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L31C5-L50C6)) downloads JSON data from shellBody.hide.assetJSON by converting it into a data.json file, creating a download link in the browser, clicking the link to start the download, and then removing the temporary link and revoking the URL..
+The code accesses a variable named shellBody.hide.assetJSON which contains the JSON data to be downloaded.
+
+The JSON data is converted into a Blob. A Blob is a binary large object used for storing data. Here, JSON.stringify is used to convert the JSON data into a string. The option null, 2 formats the JSON string with indentation for better readability. The Blob is created with the MIME type 'application/json'. [Here](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L32)
+
+A URL for the Blob is created, which can be used in the browser to download the Blob. [Here](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L35)
+
+An a element (link) is created, and the Blob URL is set as the href attribute. The download attribute of the link is set to 'data.json', which is the name of the file to be downloaded. The link is then appended to the document and automatically clicked to start the download. [Here](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L41-L45)
+
+The link is removed from the document, and the URL for the Blob is revoked to free up memory and avoid potential memory leaks. [Here](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L48-L49)
+
 ## [MOD04: Errorhandling](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD04:-Errorhandling)
 
 The modul "Errorhandling" is responsible for displaying proper erroro messages for the user. If an error occures while using the AAS Webclient, this modul takes code occuring error messages and makes them visible and understandable for the user
@@ -255,7 +265,7 @@ The modul "Support of Nameplate Generator" is responsible for accessing the namp
 
 ### Further Implementation
 The "Nameplate Generator" provides a RestAPI to create a namplate for an asset. To access the namplate of an asset simply an api call is needed. Therefore the nameplate generator must run on a (local) server. To make an api call the server which provides the asset and the assetID of the asset is needed. 
-The URL lokes like this: _server where namplate is running_ + "/NameplateGenerateByReference?" + _server from asset_ + "/?shells/ + _asset_
+The URL lokes like this: _server where namplate is running_ + "/NameplateGenerateByReference?" + _server from asset_ + "/?shells/ + _asset_ [Here](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L51C5-L62C6)
 
 
 # 10. Technical Concept
