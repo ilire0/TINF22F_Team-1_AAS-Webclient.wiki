@@ -60,6 +60,15 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 | Postcondition on Success | Improved accessibility to assets through server browsing and direct URL calls and having a button to click on to download JSON code |
 | Triggering Event | User's need for efficient access to assets |
 
+| Use Case ID| UC03|
+| --- | --- |
+| Description | Support of Server-Browsing and Direct URL Call: The web application provides functionality for server browsing and direct URL calls to assets. This includes features such as Server Browsing via the Table of Contents and Calling Assets by URL. Additionally, users can navigate servers efficiently using a table of contents, and access asset information through URLs, with full URLs accessible only in Expert Mode. Creating a button "JSON Download" to download the JASON data of the object |
+| Involved Roles | User |
+| System Boundary | Web Application |
+| Precondition | The button should exist and have the right JSON information of the object|
+| Postcondition on Success | Improved accessibility to assets through server browsing and direct URL calls and having a button to click on to download JSON code |
+| Triggering Event | Button |
+
 
 
 # 5  Functional Requirements 
