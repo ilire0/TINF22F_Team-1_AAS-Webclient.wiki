@@ -83,7 +83,7 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 | --- | --- |
 | Description | User can browse through AAS-list or look for specific AAS with an URL. |
 | Originator | User |
-| Fit Criterion | Interface shows a list of AAS-objects with which the user can interact. There is a search bar that accepts URLs, fetches objects, and displays them on the interface. |
+| Fit Criterion | Interface shows a list of AAS-objects with which the user can interact. There is a search bar that accepts URLs, fetches objects, and displays them on the interface. There should be a button for downloading the assets in JSON Format |
 
 ![Calling asset by URL](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/137303068/f3c16aa0-f5a5-4018-8343-23e165693726)
 
