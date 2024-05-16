@@ -118,7 +118,7 @@ Communication: The application communicates via HTTP(S) with an external AAS ser
 
 Model 5.1 below showcases the technical architecture, delineating the realization of the logical architecture. It serves as a blueprint for implementing the system, detailing its components, classes, and data storage. The diagram, presented as a class diagram, illustrates the classes within the system and their interconnections. Certain components, which serve solely a design purpose, are excluded from the diagram to maintain clarity. Following the diagram, a table offers the class names alongside brief descriptions of their functionalities, augmenting the comprehension of the diagram.
 
-![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/b7cdaecd-37e2-4499-8835-5813fd44c718)
+![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/164fcde0-bb54-4181-91ac-20938f1762a6)
 
 # 6. Interfaces
 
