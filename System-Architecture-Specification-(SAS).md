@@ -278,8 +278,10 @@ After that the HTML paragraph for the submodel is located and filled with the fi
 
 The modul "Support of Nameplate Generator" is responsible for accessing the namplate generator which can be found here: ([Nameplate Generator](https://github.com/TTRSF/TINF22F-Team2-Nameplate-Generator))
 
-### Implementation
-The "Nameplate Generator" provides a RestAPI to create a namplate for an asset. To access the namplate of an asset simply an api call is needed
+### Further Implementation
+The "Nameplate Generator" provides a RestAPI to create a namplate for an asset. To access the namplate of an asset simply an api call is needed. Therefore the nameplate generator must run on a (local) server. To make an api call the server which provides the asset and the assetID of the asset is needed. 
+The URL lokes like this: _server where namplate is running_ + "/NameplateGenerateByReference?" + _server from asset_ + "/?shells/ + _asset_
+
 
 # 10. Technical Concept
 ## 10.1 Deployment
