@@ -2,9 +2,9 @@
 
 | Version |    Date    |    Author    | Comment |
 | ------- | ---------  | -----------  | ------- |
-|   1.0   | 04.11.23   | Lara Lorke, Armin Taktar  | First Try      |
-|   1.1   | 05.11.23   | Lara Lorke, Armin Taktar  | Second Try     |
-|   1.2   | 08.03.24   | Lara Lorke
+|   1.0   | 04.11.23   | Armin Taktar  | First Try      |
+|   1.1   | 05.11.23   | Armin Taktar  | Second Try     |
+|   1.2   | 08.03.24   | Armin Taktar
 |   1.3   | 14.03.24   | Armin Taktar
 
 # Table of contents
@@ -26,13 +26,39 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 
 | Use Case ID| UC01|
 | --- | --- |
-| Description | Project hosting on Github-pages |
+| Description | The user can access the project by clicking on a link within GitHub. |
 | Involved Roles | User, GitHub |
 | System Boundary | GitHub |
-| Precondition | None |
-| Postcondition on Success | None|
+| Precondition | The project must already exist. |
+| Postcondition on Success | The project is successfully published on GitHub. |
 | Triggering Event | By clicking on a specific link the project will get opened |
 
+| Use Case ID| UC02|
+| --- | --- |
+| Description | Installing the web application onto the host system is made user-friendly, ensuring a straightforward installation process. |
+| Involved Roles | User, System Administrator |
+| System Boundary | Host System |
+| Precondition | None |
+| Postcondition on Success | Successful installation of the web application onto the host system |
+| Triggering Event | Initiated by the user requesting installation of the web application |
+
+| Use Case ID| UC03|
+| --- | --- |
+| Description | Improved Usability: The user seeks a more intuitive and user-friendly experience within the web application. This includes providing options for both User Mode and Expert Mode to cater to different user preferences. In User Mode, users desire a simplified interface displaying only essential asset information, while Expert Mode offers access to comprehensive asset details. Additionally, users request context-sensitive navigation for smoother interaction, ensuring all components are appropriately displayed based on the user's context and requirements. |
+| Involved Roles | User |
+| System Boundary | Web Application |
+| Precondition | None |
+| Postcondition on Success | Enhanced user experience through improved usability features |
+| Triggering Event | User's desire for enhanced usability features |
+
+| Use Case ID| UC03|
+| --- | --- |
+| Description | Support of Server-Browsing and Direct URL Call: The web application provides functionality for server browsing and direct URL calls to assets. This includes features such as Server Browsing via the Table of Contents and Calling Assets by URL. Additionally, users can navigate servers efficiently using a table of contents, and access asset information through URLs, with full URLs accessible only in Expert Mode. |
+| Involved Roles | User |
+| System Boundary | Web Application |
+| Precondition | None |
+| Postcondition on Success | Improved accessibility to assets through server browsing and direct URL calls |
+| Triggering Event | User's need for efficient access to assets |
 
 
 
