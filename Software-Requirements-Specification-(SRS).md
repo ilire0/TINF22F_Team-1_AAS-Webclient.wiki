@@ -47,8 +47,8 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 | Description | Improved Usability: The user seeks a more intuitive and user-friendly experience within the web application. This includes providing options for both User Mode and Expert Mode to cater to different user preferences. In User Mode, users desire a simplified interface displaying only essential asset information, while Expert Mode offers access to comprehensive asset details. Additionally, users request context-sensitive navigation for smoother interaction, ensuring all components are appropriately displayed based on the user's context and requirements. |
 | Involved Roles | User |
 | System Boundary | Web Application |
-| Precondition | None |
-| Postcondition on Success | Enhanced user experience through improved usability features |
+| Precondition | Toggle Button with expert and user mode existing|
+| Postcondition on Success | By clicking on the toggle Button the Mode will switch. |
 | Triggering Event | User's desire for enhanced usability features |
 
 | Use Case ID| UC03|
@@ -57,7 +57,7 @@ The AAS Web Client is a crucial tool in the context of Industry 4.0, facilitatin
 | Involved Roles | User |
 | System Boundary | Web Application |
 | Precondition | None |
-| Postcondition on Success | Improved accessibility to assets through server browsing and direct URL calls |
+| Postcondition on Success | Improved accessibility to assets through server browsing and direct URL calls and having a button to click on to download JSON code |
 | Triggering Event | User's need for efficient access to assets |
 
 
