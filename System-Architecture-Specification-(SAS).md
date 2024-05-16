@@ -31,7 +31,7 @@ deployment diagramm!!!!
     - [Standard Activities](#standard-activities)
     - [Accessing the Nameplate Generator](#accessing-the-nameplate-generator)
     - [Error Handling of invalid URLs](#error-handling-of-invalid-urls)
-8. [Models](#models)
+8. [Modules](#modules)
 9. [Technical Concept](#technical-concept)
 
 # 1. Introduction
