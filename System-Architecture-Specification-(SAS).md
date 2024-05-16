@@ -4,7 +4,8 @@
 | ------- | ---------  | -----------  | ------- |
 |   1.3   | 08.03.24   | Lara Lorke   | Erasing old SAS, creating new one, added Introduction, Scope, System Overview, Architecture and System Design        |
 |   1.4   | 27.03.24   | Lara Lorke   | Updated Scope, System Overview, added diagrams and pictures     |
-|   1.5   | 29.03.24   | Lara Lorke   | Interfaces, Dateflow and Submodel        |
+|   1.5   | 29.03.24   | Lara Lorke   | Interfaces, Dateflow and Submodel fertig       |
+|  1.6    | 16.05.24   | Lara Lorke   | Fehler beseitigt|
 
 deployment diagramm!!!!
 
