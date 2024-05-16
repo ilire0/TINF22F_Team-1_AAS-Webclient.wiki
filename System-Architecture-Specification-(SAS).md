@@ -17,7 +17,6 @@
     - [Architecture Origin](#41-architecture-origin)
     - [Architectural Concept](#42-architectural-concept)
     - [Architecture Model](#43-architecture-model)
-    - [Architecture Components](#44-architecture-components)
 5. [System Design](#5-system-design)
     - [User Interface](#user-interface)
     - [Data Processing](#data-processing)
@@ -45,7 +44,10 @@
     - [MOD06: Support of Nameplate Generator](#mod06-support-of-nameplate-generator)
 10. [Technical Concept](#10-technical-concept)
     - [Deployment](#101-deployment)
-    - [Exception handling](#102-exception-handling)
+    - [Modularization](#102-modularization)
+    - [Data Validation](#103-data-validation)
+    - [Exception handling](#142-exception-handling)
+
 
 # 1. Introduction
 This document describes the architecture of the AAS web client, a web application for managing assets and generating digital nameplates according to DIN standards. The architecture was developed to meet the quality assurance attributes of maintainability, performance, compatibility, and reliability.
@@ -85,25 +87,6 @@ For the additional implementation the following concept will be used which is ba
 ## 4.3 Architecture Model
 The layered architecture diagram illustrates the logical structure, describing the technical processes based on system objectives and user requirements. The presentation layer manages interactions between users and the software. The business layer houses objects responsible for executing business processes, reflecting the project's objectives. To obtain the necessary information for the business layer, the persistence layer contains AAS-Server requests to retrieve AAS data from an external AAS Server.
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/1649cd18-50a7-4e18-a4f6-a230971d8dd3)
-
-## 4.4 Architecture Components
-
-The AAS web client is divided into several components, each fulfilling specific functions:
-
-Header: Contains the header element of the application with the name and the current selected server. The serachbar is also located here. Additionally the header should allow the acces to the nameplate generator through a button. 
-
-Searchbar: Allows users to access specific assets based on a provided link.
-
-Body: The body containes the displayable objects and is the main
-
-ItemView: Displays a list of assets and allows users to select an asset. (Already implemented)
-
-AssetBody: Displays detailed information about a selected asset. (Already implemented, but needs to be improved) 
-
-BOM: If a AAS objects consists of several AAS objects it should be displayable as the Hierarchical Structures Enabling Bills of Material submodel implies. (Implementation required)
-
-ServerMenu: Provides a dropdown list for selecting the AAS server. (Already implemented)
-
 
 # 5. System Design
 
@@ -287,6 +270,17 @@ The URL lokes like this: _server where namplate is running_ + "/NameplateGenerat
 ## 10.1 Deployment
 The compiled project will be hosted on a http(s) server, providing a JAVASCRIPT Runtime Environment.
 
-## 10.2 Exception handling
+
+## 10.2 Modularization
+
+JavaScript enables an application to be segmented into multiple modules. This should be used to partition the application into independent modules with distinct purposes. The modules should be loosely coupled, allowing them to be replaced without affecting other modules. Circular dependencies must be addressed as outlined in the interface chapter. To ensure modularization and loose coupling, modules must conceal their internal details and only offer general methods to other modules.
+
+## 10.3 Data validation
+To retrive data a fetch is send. If this fetch fails the user sould be informed about the reason this error occured
+
+## 10.4 Exception handling
 In order to avoid errors stemming from user input, we validate the input before proceeding with processing. Should an error arise, such as the AAS server failing to respond or the requested data containing inaccuracies, the user will promptly be informed of the issue. For this the module MOD04 is responsible.
+
+
+
 
