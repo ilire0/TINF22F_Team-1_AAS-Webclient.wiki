@@ -12,6 +12,15 @@
 2. [Scope](#2-Scope)
 -[System Overview](#21-System-Overview)
 3. [Product Environment](#3-Product-Environment)
+4. [Use Cases](#4-Use-Cases)
+5. [Functional Requirements](#5-Functional-Requirements)
+-[Frontend](#51-Frontend)
+-[Backend](#52-Backend)
+6. [Non-functional Requirements](#6-Non-functional-Requirements
+-[Frontend](#61-Frontend)
+-[Backend](#62-Backend)
+-[Backend](#63-Backend)
+
 
 # 1. Introduction
 The purpose of this document is to delineate the intricate requirements essential for the progressive evolution of the AAS-Webclient. It serves as a comprehensive guide for developers, stakeholders, and project managers to understand the project's objectives and the desired outcomes. By clearly defining the goals and functionalities, this document aims to streamline the development process, foster effective communication among team members, and ensure alignment with the project's overarching vision. Furthermore, it provides a reference point for evaluating the success and effectiveness of the implemented solutions, ultimately contributing to the enhancement of asset administration in the context of Industry 4.0.
@@ -74,7 +83,7 @@ The frontend of the AAS-Webclient serves as the user-facing interface, responsib
 
 The backend of the AAS-Webclient constitutes the underlying infrastructure responsible for processing user requests, managing data, and orchestrating interactions with external servers and resources. It encompasses server-side logic, databases, APIs, and other components essential for the seamless operation of the application. The backend plays a crucial role in ensuring the reliability, security, and performance of the system, handling tasks such as server validation, asset retrieval, error handling, and mode differentiation.
 
-## Frontend
+# 5.1 Frontend
 | FR ID | FR01|
 | --- | --- |
 | Description | User can browse through AAS-list or look for specific AAS with an URL. |
@@ -110,7 +119,7 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 
 
 
-## Backend
+# 5.2 Backend
 | FR ID | FR04|
 | --- | --- |
 | Description | The submodel HEBOM is supported by the web application. |
@@ -121,23 +130,23 @@ The backend of the AAS-Webclient constitutes the underlying infrastructure respo
 
 
 
-# 5  Non-functional Requirements 
+# 6  Non-functional Requirements 
 
-## Frontend
+# 6.1 Frontend
 | NFR ID | NFR01|
 | --- | --- |
 | Description | The web application can be hosted with GitHub. |
 | Originator | Developer Team, GitHub |
 | Fit Criterion | Users can access and use the web application via GitHub. |
 
-## Backend
+# 6.2 Backend
 | NFR ID | NFR02|
 | --- | --- |
 | Description | Source code and system should be easily installed on new host-systems. |
 | Originator | User |
 | Fit Criterion | With few commands, it should be possible to start the application on local systems. |
 
-## Backend
+# 6.3 Backend
 | NFR ID | NFR03|
 | --- | --- |
 | Description |  Upon the occurrence of a server error, the user is presented with a popup notification message. |
