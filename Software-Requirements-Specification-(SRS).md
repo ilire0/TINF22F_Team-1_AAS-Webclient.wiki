@@ -16,7 +16,7 @@
 5. [Functional Requirements](#5-Functional-Requirements)
 -[Frontend](#51-Frontend)
 -[Backend](#52-Backend)
-6. [Non-functional Requirements](#6-Non-functional-Requirements
+6. [Non-functional Requirements](#6-Non-functional-Requirements)
 -[Frontend](#61-Frontend)
 -[Backend](#62-Backend)
 -[Backend](#63-Backend)
