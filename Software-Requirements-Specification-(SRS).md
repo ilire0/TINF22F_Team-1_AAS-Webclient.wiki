@@ -8,6 +8,10 @@
 |   1.3   | 14.03.24   | Armin Taktar |   fourth Session     |
   
 # Table of contents
+1. [Introduction](#1-Introduction)
+2. [Scope](#2-Scope)
+-[System Overview](#21-System-Overview)
+3. [Product Environment](#3-Product-Environment)
 
 # 1. Introduction
 The purpose of this document is to delineate the intricate requirements essential for the progressive evolution of the AAS-Webclient. It serves as a comprehensive guide for developers, stakeholders, and project managers to understand the project's objectives and the desired outcomes. By clearly defining the goals and functionalities, this document aims to streamline the development process, foster effective communication among team members, and ensure alignment with the project's overarching vision. Furthermore, it provides a reference point for evaluating the success and effectiveness of the implemented solutions, ultimately contributing to the enhancement of asset administration in the context of Industry 4.0.
