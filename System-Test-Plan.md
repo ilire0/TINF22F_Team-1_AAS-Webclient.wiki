@@ -5,9 +5,12 @@ https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/T
 
 # System Test Plan
 
-## 1. TINF22F Software-Engineering | Practical Project 2023/2024
+**TINF22F Software-Engineering**  
+**Practical Project 2023/2024**  
+  
 
-### 1.1 Project: AAS Webclient
+
+**Project:** AAS Webclient
 
 **Customer:**
 Markus Rentschler, Ivan Bogicevic  
@@ -21,7 +24,7 @@ Rotebühlstraße 133, 70197 Stuttgart
 - **Developer:** Rafael Sancho Pernas (inf22078@lehre.dhbw-stuttgart.de)
 - **Test Manager:** Kyle Zieher (inf22210@lehre.dhbw-stuttgart.de)
 
-### 1.2 Version History
+**Version History:**
 
 | Version | Date       | Author     | Comments                                          |
 |---------|------------|------------|---------------------------------------------------|
@@ -35,31 +38,31 @@ Rotebühlstraße 133, 70197 Stuttgart
 
 ## Table of Contents
 1. [Introduction](#2-introduction)
-   1. [Purpose](#21-purpose)
-   2. [Scope](#22-scope)
-   3. [Product names and attributes](#23-product-names-and-attributes)
+   1.1. [Purpose](#21-purpose)
+   1.2. [Scope](#22-scope)
+   1.3. [Product names and attributes](#23-product-names-and-attributes)
 2. [Features](#3-features)
 3. [Overall strategy and approach](#4-overall-strategy-and-approach)
-   1. [Testing strategy](#41-testing-strategy)
-   2. [System testing entrance criteria](#42-system-testing-entrance-criteria)
-   3. [Test preparation](#43-test-preparation)
-   4. [Testing Types](#44-testing-types)
-      1. [Usability testing](#441-usability-testing)
-      2. [Functional testing](#442-functional-testing)
-   5. [Suspension Criteria and Resumption Requirements](#45-suspension-criteria-and-resumption-requirements)
-      1. [Suspension Criteria](#451-suspension-criteria)
-      2. [Resumption Requirements](#452-resumption-requirements)
+   3.1. [Testing strategy](#41-testing-strategy)
+   3.2. [System testing entrance criteria](#42-system-testing-entrance-criteria)
+   3.3. [Test preparation](#43-test-preparation)
+   3.4. [Testing Types](#44-testing-types)
+      3.4.1. [Usability testing](#441-usability-testing)
+      3.4.2. [Functional testing](#442-functional-testing)
+   3.5. [Suspension Criteria and Resumption Requirements](#45-suspension-criteria-and-resumption-requirements)
+      3.5.1. [Suspension Criteria](#451-suspension-criteria)
+      3.5.2. [Resumption Requirements](#452-resumption-requirements)
 4. [Test equipment](#5-test-equipment)
 5. [Test data](#6-test-data)
 6. [Test specifications](#7-test-specifications)
-   1. [Naming Conventions](#71-naming-conventions)
-   2. [Test cases <TC-ASSET>](#72-test-cases-tc-asset)
-      1. [Test case <001-TC-ASSET-SERVER>](#721-test-case-001-tc-asset-server)
-      2. [Test case <002-TC-ASSET-ERROR>](#722-test-case-002-tc-asset-error)
-      3. [Test case <003-TC-ASSET-BROWSING>](#723-test-case-003-tc-asset-browsing)
-      4. [Test case <004-TC-ASSET-MODE>](#724-test-case-004-tc-asset-mode)
-      5. [Test case <005-TC-ASSET-BOM>](#725-test-case-005-tc-asset-bom)
-      6. [Test case <006-TC-ASSET-BACKEND>](#726-test-case-006-tc-asset-backend)
+   6.1. [Naming Conventions](#71-naming-conventions)
+   6.2. [Test cases <TC-ASSET>](#72-test-cases-tc-asset)
+      6.2.1. [Test case <001-TC-ASSET-SERVER>](#721-test-case-001-tc-asset-server)
+      6.2.2. [Test case <002-TC-ASSET-ERROR>](#722-test-case-002-tc-asset-error)
+      6.2.3. [Test case <003-TC-ASSET-BROWSING>](#723-test-case-003-tc-asset-browsing)
+      6.2.4. [Test case <004-TC-ASSET-MODE>](#724-test-case-004-tc-asset-mode)
+      6.2.5. [Test case <005-TC-ASSET-BOM>](#725-test-case-005-tc-asset-bom)
+      6.2.6. [Test case <006-TC-ASSET-BACKEND>](#726-test-case-006-tc-asset-backend)
 
 ---
 
@@ -154,7 +157,7 @@ Testing will resume when the functionality causing the suspension has been fixed
 
 
 
-## 5. Test Equipment
+## 4. Test Equipment
 
 The following prerequisites are required for testing:
 - A computer with a browser supporting HTML5 standards
@@ -182,16 +185,15 @@ All the data for the application is provided by AAS-Servers through REST-calls. 
 Test cases and test suites will be named using the following structure:
 - **Test case:** SEQNR-TC-TCFUNC  
   - **SEQNR:** Sequential numbering of the test case (e.g., 001)
-  - **TCFUNC:** Abbreviation for the related requirement
+  - **TCFUNC:** Abbreviation for the related requirement  
+
 
 ### 6.2 Test cases <TC-ASSET>
 
 #### 6.2.1 Test case <001-TC-ASSET-SERVER>
 
 | Test case ID | 001-TC-ASSET-SERVER |
-|--------------|----------------
-
-------|
+|--------------|----------------------|
 | Name         | Server Data Display  |
 | Req.-ID      | REQ10                |
 | Description  | The test case verifies the correct functionality of the connection between AASX-Server and the AAS-Webclient. It displays an error message if the given URL is incorrect. The test setup consists of a computer with an active internet connection and a working browser. |
