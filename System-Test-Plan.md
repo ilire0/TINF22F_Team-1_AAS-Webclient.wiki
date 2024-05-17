@@ -3,13 +3,9 @@ https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/T
 
 ---
 
-# System Test Plan
-
 **TINF22F Software-Engineering**  
 **Practical Project 2023/2024**  
   
-
-
 **Project:** AAS Webclient
 
 **Customer:**
