@@ -1,7 +1,7 @@
 Link to the original pdf in git:
 https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/TINF22F_STP_Team_1_1v0.pdf
 
-
+---
 
 # System Test Plan
 
