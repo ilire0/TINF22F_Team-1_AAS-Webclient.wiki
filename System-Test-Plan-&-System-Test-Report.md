@@ -1,8 +1,3 @@
-Link to the original pdf in git:
-https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/TINF22F_STP_Team_1_1v0.pdf
-
----
-
 **TINF22F Software-Engineering**  
 **Practical Project 2023/2024**  
   
@@ -33,32 +28,58 @@ Rotebühlstraße 133, 70197 Stuttgart
 
 
 ## Table of Contents
-1. [Introduction](#2-introduction)
-   1.1. [Purpose](#21-purpose)
-   1.2. [Scope](#22-scope)
-   1.3. [Product names and attributes](#23-product-names-and-attributes)
-2. [Features](#3-features)
-3. [Overall strategy and approach](#4-overall-strategy-and-approach)
-   3.1. [Testing strategy](#41-testing-strategy)
-   3.2. [System testing entrance criteria](#42-system-testing-entrance-criteria)
-   3.3. [Test preparation](#43-test-preparation)
-   3.4. [Testing Types](#44-testing-types)
-      3.4.1. [Usability testing](#441-usability-testing)
-      3.4.2. [Functional testing](#442-functional-testing)
-   3.5. [Suspension Criteria and Resumption Requirements](#45-suspension-criteria-and-resumption-requirements)
-      3.5.1. [Suspension Criteria](#451-suspension-criteria)
-      3.5.2. [Resumption Requirements](#452-resumption-requirements)
-4. [Test equipment](#5-test-equipment)
-5. [Test data](#6-test-data)
-6. [Test specifications](#7-test-specifications)
-   6.1. [Naming Conventions](#71-naming-conventions)
-   6.2. [Test cases <TC-ASSET>](#72-test-cases-tc-asset)
-      6.2.1. [Test case <001-TC-ASSET-SERVER>](#721-test-case-001-tc-asset-server)
-      6.2.2. [Test case <002-TC-ASSET-ERROR>](#722-test-case-002-tc-asset-error)
-      6.2.3. [Test case <003-TC-ASSET-BROWSING>](#723-test-case-003-tc-asset-browsing)
-      6.2.4. [Test case <004-TC-ASSET-MODE>](#724-test-case-004-tc-asset-mode)
-      6.2.5. [Test case <005-TC-ASSET-BOM>](#725-test-case-005-tc-asset-bom)
-      6.2.6. [Test case <006-TC-ASSET-BACKEND>](#726-test-case-006-tc-asset-backend)
+1. [Introduction](#2-introduction)  
+
+   1.1. [Purpose](#21-purpose)  
+
+   1.2. [Scope](#22-scope)  
+
+   1.3. [Product names and attributes](#23-product-names-and-attributes)  
+
+2. [Features](#3-features)  
+
+3. [Overall strategy and approach](#4-overall-strategy-and-approach)  
+
+   3.1. [Testing strategy](#41-testing-strategy)  
+
+   3.2. [System testing entrance criteria](#42-system-testing-entrance-criteria)  
+
+   3.3. [Test preparation](#43-test-preparation)  
+
+   3.4. [Testing Types](#44-testing-types)  
+
+      3.4.1. [Usability testing](#441-usability-testing)  
+
+      3.4.2. [Functional testing](#442-functional-testing)  
+
+   3.5. [Suspension Criteria and Resumption Requirements](#45-suspension-criteria-and-resumption-requirements)  
+
+      3.5.1. [Suspension Criteria](#451-suspension-criteria)  
+
+      3.5.2. [Resumption Requirements](#452-resumption-requirements)  
+
+4. [Test equipment](#5-test-equipment)  
+
+5. [Test data](#6-test-data)  
+
+6. [Test specifications](#7-test-specifications)  
+
+   6.1. [Naming Conventions](#71-naming-conventions)  
+
+   6.2. [Test cases <TC-ASSET>](#72-test-cases-tc-asset)  
+
+      6.2.1. [Test case <001-TC-ASSET-SERVER>](#721-test-case-001-tc-asset-server)  
+
+      6.2.2. [Test case <002-TC-ASSET-ERROR>](#722-test-case-002-tc-asset-error)  
+
+      6.2.3. [Test case <003-TC-ASSET-BROWSING>](#723-test-case-003-tc-asset-browsing)  
+
+      6.2.4. [Test case <004-TC-ASSET-MODE>](#724-test-case-004-tc-asset-mode)  
+
+      6.2.5. [Test case <005-TC-ASSET-BOM>](#725-test-case-005-tc-asset-bom)  
+
+      6.2.6. [Test case <006-TC-ASSET-BACKEND>](#726-test-case-006-tc-asset-backend)  
+
 
 ---
 
@@ -193,10 +214,13 @@ Test cases and test suites will be named using the following structure:
 | Name         | Server Data Display  |
 | Req.-ID      | REQ10                |
 | Description  | The test case verifies the correct functionality of the connection between AASX-Server and the AAS-Webclient. It displays an error message if the given URL is incorrect. The test setup consists of a computer with an active internet connection and a working browser. |
-| **Step** | **Action** | **Expected Result** |
-| 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens providing an input field for a server URL as well as some predefined AAS-server URLs |
-| 2 | Click on one of the predefined Server URLs | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images) |
-| **Status** | **Passed** |
+
+| **Step** | **Action**                                        | **Expected Result**                                                                                            |
+|----------|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| 1        | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens providing an input field for a server URL as well as some predefined AAS-server URLs |
+| 2        | Click on one of the predefined Server URLs        | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images) |
+| **Status** | **Passed** |  
+
 
 #### 6.2.2 Test case <002-TC-ASSET-ERROR>
 
@@ -205,10 +229,13 @@ Test cases and test suites will be named using the following structure:
 | Name         | Error Handling       |
 | Req.-ID      | REQ20                |
 | Description  | The test case verifies code functionality and quality along with better user experience. It verifies the display of an error message if the server is not available. The test setup consists of a computer with an active internet connection and a working browser. |
-| **Step** | **Action** | **Expected Result** |
-| 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens providing an input field for a server URL as well as some predefined AAS-server URLs |
-| 2 | Click on one of the predefined Server URLs | The selected URL is not reachable and the server data can’t be accessed. It displays the error: “Server not available”. |
-| **Status** | **Passed** |
+
+| **Step** | **Action**                                        | **Expected Result**                                                                                            |
+|----------|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| 1        | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens providing an input field for a server URL as well as some predefined AAS-server URLs |
+| 2        | Click on one of the predefined Server URLs        | The selected URL is not reachable and the server data can’t be accessed. It displays the error: “Server not available”. |
+| **Status** | **Passed** |  
+
 
 #### 6.2.3 Test case <003-TC-ASSET-BROWSING>
 
@@ -217,11 +244,14 @@ Test cases and test suites will be named using the following structure:
 | Name         | Support of Server browsing and direct URL-call |
 | Req.-ID      | REQ30                  |
 | Description  | The test case verifies the successful download of all the asset information of the selected asset. The test setup consists of a computer with an active internet connection and a working browser. |
-| **Step** | **Action** | **Expected Result** |
-| 1 | Select “Expert Mode”. | Toggled switch “Expert Mode”. |
-| 2 | Select an asset listed from the left side. | The selected asset is shown with detailed information. |
-| 3 | Click on the button “JSON download”. | The asset with all its information should be downloaded. Visible on the top right side of your browser. |
-| **Status** | **Passed** |
+
+| **Step** | **Action**                        | **Expected Result**                                              |
+|----------|-----------------------------------|------------------------------------------------------------------|
+| 1        | Select “Expert Mode”.             | Toggled switch “Expert Mode”.                                    |
+| 2        | Select an asset listed from the left side. | The selected asset is shown with detailed information.            |
+| 3        | Click on the button “JSON download”. | The asset with all its information should be downloaded. Visible on the top right side of your browser. |
+| **Status** | **Passed** |  
+
 
 #### 6.2.4 Test case <004-TC-ASSET-MODE>
 
@@ -230,10 +260,13 @@ Test cases and test suites will be named using the following structure:
 | Name         | User-/Expert-Mode   |
 | Req.-ID      | REQ40               |
 | Description  | The test case verifies the functionality of the “User Mode” and “Expert Mode” switch on the AAS-Webclient Navbar. It should validate the difference of shown information for each mode. The test setup consists of a computer with an active internet connection and a working browser. |
-| **Step** | **Action** | **Expected Result** |
-| 1 | “User Mode” is set as default. Click on an asset. | Normal information of the selected asset is shown. |
-| 2 | Select “Expert Mode” and click on the same asset or any other asset again. | Detailed information is shown of the selected asset. |
-| **Status** | **Passed** |
+
+| **Step** | **Action**                     | **Expected Result**                                        |
+|----------|--------------------------------|------------------------------------------------------------|
+| 1        | “User Mode” is set as default. Click on an asset. | Normal information of the selected asset is shown.         |
+| 2        | Select “Expert Mode” and click on the same asset or any other asset again. | Detailed information is shown of the selected asset.       |
+| **Status** | **Passed** |  
+
 
 #### 6.2.5 Test case <005-TC-ASSET-BOM>
 
@@ -242,10 +275,13 @@ Test cases and test suites will be named using the following structure:
 | Name         | Hierarchical Structures enabling Bills of Material |
 | Req.-ID      | REQ50             |
 | Description  | The test case verifies the correct visualization of the sub models of a selected asset. The test setup consists of a computer with an active internet connection and a working browser. |
-| **Step** | **Action** | **Expected Result** |
-| 1 | Select “Expert Mode” and select an asset. | Switch changes to “Expert Mode” and the asset shows detailed information. |
-| 2 | Click on the “Assetsubmodels” button. | The dedicated sub models of the selected asset should be shown in numerical order with a link. |
-| **Status** | **Passed** |
+
+| **Step** | **Action**                      | **Expected Result**                                        |
+|----------|---------------------------------|------------------------------------------------------------|
+| 1        | Select “Expert Mode” and select an asset. | Switch changes to “Expert Mode” and the asset shows detailed information. |
+| 2        | Click on the “Assetsubmodels” button. | The dedicated sub models of the selected asset should be shown in numerical order with a link. |
+| **Status** | **Passed** |  
+
 
 #### 6.2.6 Test case <006-TC-ASSET-BACKEND>
 
@@ -254,7 +290,16 @@ Test cases and test suites will be named using the following structure:
 | Name         | Backend server connection |
 | Req.-ID      | REQ60                 |
 | Description  | The test case verifies the use of the application without a server connection to the AASX-Server. The test setup consists of a computer with an active internet connection and a working browser. |
-| **Step** | **Action** | **Expected Result** |
-| 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens providing an input field for a server URL as well as some predefined AAS-server URLs |
-| 2 | Click on the last URL in the list where it says “localhost” | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images). It imitates the real Server just for demonstration purposes because the AASX-Server doesn’t run successfully. |
+
+| **Step** | **Action**                                        | **Expected Result**                                                                                 |
+|----------|---------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| 1        | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens providing an input field for a server URL as well as some predefined AAS-server URLs |
+| 2        | Click on the last URL in the list where it says “localhost” | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images). It imitates the real Server just for demonstration purposes because the AASX-Server doesn’t run successfully. |
 | **Status** | **Passed** |
+
+
+---
+
+Link to the original pdf in git:
+https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/TINF22F_STP_Team_1_1v0.pdf
+
