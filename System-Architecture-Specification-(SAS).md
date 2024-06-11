@@ -166,7 +166,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 | ------- | ---------  | 
 | System requirements covered | FR01 | 
 |Service| The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link and download the object.| 
-|   Module documentation  | [MOD03](#mod03-filter&search)    |
+|   Module documentation  | [MOD03](#mod03-filter&search&donwload)    |
 
 ## 8.4 Errorhandling
 
@@ -215,7 +215,7 @@ The default display mode is the "user" mode. The function toggleMode() ([Functio
 
 Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
 
-## MOD03: Filter&Search
+## MOD03: Filter&Search&Download
 ### Scope
 The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
 
