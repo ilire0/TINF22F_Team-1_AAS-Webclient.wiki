@@ -159,12 +159,12 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 |   Module documentation  | [MOD02](#mod02-display-assets) |
 
 
-## 8.3 Filter & Search & Download
+## 8.3 Filter and Search and Download
 | Subsystem specification ID |    MOD03   |
 | ------- | ---------  | 
 | System requirements covered | FR01 | 
-|Service| The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link and download the object.| 
-|   Module documentation  | [MOD03](#mod03-filter-&-search-&-download)    |
+|Service| The module "Filter and Search and Download" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link and download the object.| 
+|   Module documentation  | [MOD03](#mod03-filter-and-search-and-download)   |
 
 ## 8.4 Errorhandling
 
@@ -180,7 +180,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 | ------- | ---------  | 
 | System requirements covered | FR04 | 
 |Service| The modul "Support of Bill of Material" is responsible for processing and displaying the Hierarchical Structures enabling Bills of Material concerning a AAS object.| 
-|   Module documentation  | [MOD05](#mod05-support-of-bill-of-material) [|
+|   Module documentation  | [MOD05](#mod05-support-of-bill-of-material) |
 
 ## 8.6 Support of Namplate Generator
 | Subsystem specification ID |    MOD06 |
@@ -213,9 +213,9 @@ The default display mode is the "user" mode. The function toggleMode() ([Functio
 
 Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
 
-## MOD03: Filter & Search & Download
+## MOD03: Filter and Search and Download
 ### Scope
-The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
+The module "Filter and Search and Download" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
 
 
 ### [Implementation](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD03_Team_1_AAS-Webclient.pdf)
