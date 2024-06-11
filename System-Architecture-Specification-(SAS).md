@@ -151,14 +151,14 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 | ------- | ---------  | 
 | System requirements covered | FR01, FR02 | 
 |Service| This module is repsonsible for creating aconnection to a AAS server.| 
-|   Module documentation  | [MOD01 short](#mod01-server-connection) [MOD01 long] (https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD01_Team_1_AAS-Webclient.pdf)  |
+|   Module documentation  | [MOD01](#mod01-server-connection)   |
 
 ## 8.2 Display Assets
 | Subsystem specification ID |   MOD02   |
 | ------- | ---------  | 
 | System requirements covered | FR01, FR02 | 
 |Service| The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.| 
-|   Module documentation  | [MOD02 short](#mod02-display-assets) [MOD02 long](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD02_Team_1_AAS-Webclient.pdf)   |
+|   Module documentation  | [MOD02](#mod02-display-assets) |
 
 
 ## 8.3 Filter&Search&Download
@@ -166,7 +166,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 | ------- | ---------  | 
 | System requirements covered | FR01 | 
 |Service| The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link and download the object.| 
-|   Module documentation  | [MOD03 short](#mod03-filter&search) [MOD03 long](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD03_Team_1_AAS-Webclient.pdf)   |
+|   Module documentation  | [MOD03](#mod03-filter&search)    |
 
 ## 8.4 Errorhandling
 
@@ -182,7 +182,7 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 | ------- | ---------  | 
 | System requirements covered | FR04 | 
 |Service| The modul "Support of Bill of Material" is responsible for processing and displaying the Hierarchical Structures enabling Bills of Material concerning a AAS object.| 
-|   Module documentation  | [MOD05 short](#mod05-support-of-bill-of-material) [MOD05 long](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD05_Team_1_AAS-Webclient.pdf) |
+|   Module documentation  | [MOD05](#mod05-support-of-bill-of-material) [|
 
 ## 8.6 Support of Namplate Generator
 | Subsystem specification ID |    MOD06 |
@@ -204,25 +204,23 @@ The module is based on the previous project which can be found here: [Link](http
 No further implementation is required.
 
 ## MOD02: Display Assets
-https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD02_Team_1_AAS-Webclient.pdf
 ### Scope
 The module "Display Assets" is responsible for the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server.
 
 ### Implementation
 The module is based on the previous project which can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD02-Display-Assets#6-Implementation). In addition it is also responsible for altering the displayed information of an AAS Object.
 
-## Further Implementation
+## [Further Implementation](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD02_Team_1_AAS-Webclient.pdf)
 The default display mode is the "user" mode. The function toggleMode() ([Function in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L26C5-L46C1)) changes the defined prop ([Prop definition in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L14C1-L24C6)) from one mode to the other. A switch button is responsible for changing the selceted modes ([Button in filter.js](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/blob/041b485713668fabd7e9a8b73bd5926985536566/SOURCE/aas-webclient/src/filter.js#L418C17-L430C19)).   
 
 Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
 
 ## MOD03: Filter&Search
-https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD03_Team_1_AAS-Webclient.pdf
 ### Scope
 The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
 
 
-### Implementation
+### [Implementation](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD03_Team_1_AAS-Webclient.pdf)
 The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
 
 ### Further implementation
