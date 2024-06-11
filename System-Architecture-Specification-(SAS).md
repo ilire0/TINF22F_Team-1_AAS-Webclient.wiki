@@ -82,8 +82,6 @@ For the additional implementation the following concept will be used which is ba
 ![grafik](https://github.com/DerAlbaner180/TINF22F_Team-1_AAS-Webclient/assets/125368894/4e33091e-184b-4e6c-a6d9-c88c2afd8739)
 
 
-
-
 ## 4.3 Architecture Model
 The layered architecture diagram illustrates the logical structure, describing the technical processes based on system objectives and user requirements. The presentation layer manages interactions between users and the software. The business layer houses objects responsible for executing business processes, reflecting the project's objectives. To obtain the necessary information for the business layer, the persistence layer contains AAS-Server requests to retrieve AAS data from an external AAS Server.
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/1649cd18-50a7-4e18-a4f6-a230971d8dd3)
@@ -161,12 +159,12 @@ The data flow for invalid URLs (Server or specific AAS object) includes flowing 
 |   Module documentation  | [MOD02](#mod02-display-assets) |
 
 
-## 8.3 Filter&Search&Download
+## 8.3 Filter & Search & Download
 | Subsystem specification ID |    MOD03   |
 | ------- | ---------  | 
 | System requirements covered | FR01 | 
 |Service| The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support the search of specific AAS objects via a specific link and download the object.| 
-|   Module documentation  | [MOD03](#mod03-filter&search&donwload)    |
+|   Module documentation  | [MOD03](#mod03-filter-&-search-&-download)    |
 
 ## 8.4 Errorhandling
 
@@ -215,7 +213,7 @@ The default display mode is the "user" mode. The function toggleMode() ([Functio
 
 Depending on the selected mode different information is displayed. As the default mode is "user mode" it is only check if the mode has changed to "expert". If this is the case all the available information of an AAS object is displayed. Is this not the case only the most relevant information is displayed.
 
-## MOD03: Filter&Search&Download
+## MOD03: Filter & Search & Download
 ### Scope
 The module "Filter & Search" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
 
