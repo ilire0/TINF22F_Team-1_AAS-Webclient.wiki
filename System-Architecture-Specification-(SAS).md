@@ -218,10 +218,10 @@ Depending on the selected mode different information is displayed. As the defaul
 The module "Filter and Search and Download" is responsible for searching for specific AAS objects with the searchbar and filtering objects based on year or manifacture date. Based on the already existing search module, further implementation is required to support downloading a specific AAS object
 
 
-### [Implementation](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD03_Team_1_AAS-Webclient.pdf)
+### Implementation
 The module is based on the previous project and can be found here: [Link](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/wiki/MOD03:-Filter&Search#6-Implementation).
 
-### Further implementation
+### [Further implementation](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/main/Documentation/MOD/TINF22F_MOD03_Team_1_AAS-Webclient.pdf)
 A button is available for downloading the AAS object. The format which the object will be available in is JSON. The function "jsonDownload()"([jsonDownload()](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/blob/2dd40d250d08d697c1eec57b487badcd1418dc6b/SOURCE/aas-webclient/src/assetBody.js#L31C5-L50C6)) downloads JSON data from shellBody.hide.assetJSON by converting it into a data.json file, creating a download link in the browser, clicking the link to start the download, and then removing the temporary link and revoking the URL..
 The code accesses a variable named shellBody.hide.assetJSON which contains the JSON data to be downloaded.
 
