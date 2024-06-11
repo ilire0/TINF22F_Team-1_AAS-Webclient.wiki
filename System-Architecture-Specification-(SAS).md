@@ -84,6 +84,7 @@ For the additional implementation the following concept will be used which is ba
 
 ## 4.3 Architecture Model
 The layered architecture diagram illustrates the logical structure, describing the technical processes based on system objectives and user requirements. The presentation layer manages interactions between users and the software. The business layer houses objects responsible for executing business processes, reflecting the project's objectives. To obtain the necessary information for the business layer, the persistence layer contains AAS-Server requests to retrieve AAS data from an external AAS Server.
+
 ![grafik](https://github.com/ilire0/TINF22F_Team-1_AAS-Webclient/assets/125368894/1649cd18-50a7-4e18-a4f6-a230971d8dd3)
 
 # 5. System Design
